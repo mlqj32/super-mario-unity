@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101728">
+  <meta name="application-name" content="超级马里奥Toy选关版">
+  <meta name="apple-mobile-web-app-title" content="超级马里奥Toy选关版">
+  <title>超级马里奥Toy选关版</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="gamepad.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="toy.css">
+</head>
+<body>
+  <header><div class="brand"><img class="brand-icon" src="gamepad.svg" alt="像素游戏手柄" width="36" height="36"><span><span class="brand-name">超级马里奥<span class="brand-edition">Toy选关版</span></span><small>三部作品 · 68关自由选择</small></span></div>
+    <nav aria-label="游戏工具">
+      <button data-bit="128" aria-label="选择关卡" title="选择关卡">▦<span>选关</span></button>
+      <button data-bit="64" aria-label="暂停或继续" title="暂停 / 继续">Ⅱ<span>暂停</span></button>
+      <button data-bit="256" aria-label="切换静音" title="静音 / 声音">♫<span>声音</span></button>
+      <button id="fullscreen" aria-label="切换全屏" title="全屏">⛶<span>全屏</span></button>
+    </nav>
+  </header>
+  <main id="stage">
+    <canvas id="unity-canvas" width="768" height="720" tabindex="0" aria-label="超级马里奥Toy选关版游戏画面"></canvas>
+    <section id="loading" aria-live="polite">
+      <div class="loading-art"><span>?</span><span>★</span><span>?</span></div>
+      <p class="eyebrow">THREE WORLDS · ONE ADVENTURE</p>
+      <h1>每一次起跳<br><em>都是新的冒险。</em></h1>
+      <p>初代 · 日版二代 · 猫里奥</p>
+      <div class="progress"><div id="progress"></div></div>
+      <p id="status">正在准备 68 个关卡…</p>
+      <button id="retry" hidden>重新加载</button>
+    </section>
+  </main>
+  <aside id="touch-controls" aria-label="触控手柄" hidden>
+    <div class="pad-group">
+      <div id="dpad" aria-label="方向键，可滑动和同时按住">
+        <button class="up" data-bit="4" aria-label="向上，攀爬">▲</button>
+        <button class="left" data-bit="1" aria-label="向左移动">◀</button>
+        <div class="pad-center"><span></span></div>
+        <button class="right" data-bit="2" aria-label="向右移动">▶</button>
+        <button class="down" data-bit="8" aria-label="向下，蹲下或进水管">▼</button>
+      </div>
+      <p class="control-caption">MOVE <span>移动 / 攀爬</span></p>
+    </div>
+    <div class="action-group">
+      <button class="action fire" data-bit="32" aria-label="加速和开火"><b>B</b><span id="fire-label">加速 / 开火</span></button>
+      <button class="action jump" data-bit="16" aria-label="跳跃和游泳"><b>A</b><span id="jump-label">跳跃 / 游泳</span></button>
+      <p class="control-caption" id="touch-hint">长按跳得更高 · 支持多指同时操作</p>
+    </div>
+  </aside>
+  <footer><span class="live-dot"></span> 68 关，随时出发 <span class="keyboard-help">方向键移动 · Z 跳跃 · X 加速 / 开火 · Esc 暂停</span><span class="mobile-help">横屏体验更佳</span></footer>
+  <div id="notice" role="status"></div>
+  <script src="toy-input.js"></script>
+  <script src="toy.js"></script>
+  <script>
+    const canvas = document.getElementById('unity-canvas');
+    const script = document.createElement('script');
+    script.src = 'Build/{{{ LOADER_FILENAME }}}';
+    script.onerror = () => MarioToy.fail('游戏文件加载失败，请检查网络后重试。');
+    script.onload = () => createUnityInstance(canvas, {
+      dataUrl: 'Build/{{{ DATA_FILENAME }}}', frameworkUrl: 'Build/{{{ FRAMEWORK_FILENAME }}}',
+      codeUrl: 'Build/{{{ CODE_FILENAME }}}', streamingAssetsUrl: 'StreamingAssets',
+      companyName: 'Local Projects', productName: '超级马里奥Toy选关版', productVersion: '{{{ PRODUCT_VERSION }}}',
+      autoSyncPersistentDataPath: true,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+      showBanner: (message, type) => { if(type === 'error') MarioToy.fail(message); }
+    }, progress => {
+      document.getElementById('progress').style.width = Math.round(progress * 100) + '%';
+      document.getElementById('status').textContent = '正在加载冒险 ' + Math.round(progress * 100) + '%';
+    }).then(instance => MarioToy.ready(instance)).catch(error => MarioToy.fail(String(error)));
+    if (location.protocol === 'file:') {
+      MarioToy.fail('不能直接双击 HTML 运行。请双击工程根目录的「启动超级马里奥Toy选关版.cmd」，或将 ZIP 上传至 B站 Toy 后打开平台预览。');
+      document.getElementById('retry').hidden = true;
+    } else {
+      document.body.appendChild(script);
+    }
+  </script>
+</body>
+</html>

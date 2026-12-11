@@ -91,7 +91,12 @@ namespace Mario
             else if(phase==GamePhase.Title)
             {
                 Fill(new Rect(24,45,208,50),new Color32(180,55,22,255));Fill(new Rect(24,45,208,2),new Color32(255,188,128,255));
+#if UNITY_WEBGL && !UNITY_EDITOR
+                const string toyTitle="超级马里奥Toy选关版";
+                Text(toyTitle,(256-TextWidth(toyTitle)*1.25f)/2,61,1.25f);
+#else
                 Text("超级马里奥",68,60,2);
+#endif
                 Text("三部作品 / 68关",52,98);
             }
             else if(phase==GamePhase.Paused)

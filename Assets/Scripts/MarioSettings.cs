@@ -51,6 +51,10 @@ namespace Mario
         void SetDisplayMode(bool fullscreen){desiredFullscreen=fullscreen;SaveSettings();ApplyDisplayMode();}
         void ApplyDisplayMode()
         {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // The hosting page owns canvas sizing and user-gesture fullscreen.
+            return;
+#else
             if(Application.isEditor)return;
             if(desiredFullscreen)
                 Screen.SetResolution(Display.main.systemWidth,Display.main.systemHeight,FullScreenMode.FullScreenWindow);
@@ -61,6 +65,7 @@ namespace Mario
                 float fit=Mathf.Min(1,Mathf.Min(Display.main.systemWidth*.9f/size.x,Display.main.systemHeight*.85f/size.y));
                 Screen.SetResolution(Mathf.RoundToInt(size.x*fit),Mathf.RoundToInt(size.y*fit),FullScreenMode.Windowed);
             }
+#endif
         }
         void OpenSettings(){menuSettings=true;ClearRestartInput();}
         void CloseSettings(){menuSettings=false;ClearRestartInput();}

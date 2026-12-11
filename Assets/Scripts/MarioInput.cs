@@ -55,6 +55,7 @@ namespace Mario
                 f.campaign+=(pad.rightShoulder.wasPressedThisFrame?1:0)-(pad.leftShoulder.wasPressedThisFrame?1:0);
                 f.padActivity=direction.sqrMagnitude>.25f||jump||fire||pad.startButton.isPressed||pad.selectButton.isPressed||pad.leftShoulder.isPressed||pad.rightShoulder.isPressed;
             }
+            ReadWebInput(ref f);
             return f;
         }
         Controls GameplayControls(MarioInputFrame input)

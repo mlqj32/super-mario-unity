@@ -96,6 +96,7 @@ namespace Mario
         {
             WindowsWindowPolicy.EnsureInstalled();
             if(validationMode || Error!=null)return;
+            PublishWebState();
             var input=ReadInputFrame();TrackInputDevice(input);
             if(input.fullscreen){SetDisplayMode(!Screen.fullScreen);ClearRestartInput();return;}
             if(input.mute)ToggleMute();

@@ -5,6 +5,7 @@
 /UserSettings/
 /_zcode_tmp/
 /Builds/
+/Validation/toy-*.log
 *.csproj
 *.sln
 .vs/

@@ -1,0 +1,46 @@
+// Exercise the production DOM event adapter without requiring a phone or a browser.
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
+const ToyInput=require('../Assets/WebGLTemplates/MarioToy/toy-input.js');
+let checks=0;
+function eq(actual,expected,label){assert.equal(actual,expected,label);checks++;}
+class Element {
+  constructor(bit){this.dataset={bit};this.handlers={};this.classes=new Set();this.attributes={};this.classList={toggle:(name,on)=>on?this.classes.add(name):this.classes.delete(name),add:name=>this.classes.add(name),remove:name=>this.classes.delete(name)};}
+  addEventListener(name,handler){(this.handlers[name]??=[]).push(handler);}
+  emit(name,data={}){for(const handler of this.handlers[name]||[])handler({button:0,preventDefault(){},...data});}
+  setPointerCapture(){} focus(){} setAttribute(key,value){this.attributes[key]=value;}
+  getBoundingClientRect(){return {left:0,top:0,width:156,height:156};}
+}
+function setup(navigator){
+  const ids=Object.fromEntries(['unity-canvas','dpad','touch-controls','notice','fullscreen','jump-label','fire-label','touch-hint','loading','status','retry'].map(id=>[id,new Element()]));
+  const buttons=[1,2,4,8,16,32,64,128,256].map(bit=>new Element(bit)),body=new Element();
+  ids.dpad.contains=button=>Number(button.dataset.bit)<16;
+  const document=new Element();Object.assign(document,{body,hidden:false,getElementById:id=>ids[id],querySelectorAll:()=>buttons,querySelector:selector=>buttons.find(button=>button.dataset.bit===(selector==='.jump'?16:32))});
+  const window=new Element(),context={window,document,navigator,ToyInput,matchMedia:()=>({matches:false}),setTimeout:()=>0,clearTimeout(){},location:{reload(){}}};
+  vm.runInNewContext(fs.readFileSync(require.resolve('../Assets/WebGLTemplates/MarioToy/toy.js'),'utf8'),context);
+  return {api:window.MarioToy,ids,buttons,body,document,window,button:bit=>buttons.find(button=>button.dataset.bit===bit)};
+}
+const t=setup({userAgent:'Android Mobile',maxTouchPoints:5,platform:'Linux'});
+eq(t.ids['touch-controls'].hidden,false,'Phone shows gamepad');
+eq(setup({userAgent:'Windows NT',maxTouchPoints:0,platform:'Win32'}).ids['touch-controls'].hidden,true,'Desktop hides gamepad');
+eq(setup({userAgent:'Macintosh Safari',maxTouchPoints:5,platform:'MacIntel'}).ids['touch-controls'].hidden,false,'Desktop-UA iPad shows gamepad');
+t.api.setMode(0);
+t.ids.dpad.emit('pointerdown',{pointerId:1,clientX:148,clientY:78});
+t.button(32).emit('pointerdown',{pointerId:2});t.button(16).emit('pointerdown',{pointerId:3});
+eq(t.api.held(),50,'DOM multi-touch reaches bridge');eq(t.api.consume(),50,'Bridge receives one edge per action');
+eq(t.button(16).classes.has('pressed'),true,'A has visible pressed feedback');eq(t.button(2).classes.has('pressed'),true,'D-pad has visible pressed feedback');
+t.button(16).emit('pointercancel',{pointerId:3});eq(t.api.held(),34,'OS touch cancellation releases only cancelled finger');
+t.ids.dpad.emit('pointermove',{pointerId:1,clientX:5,clientY:78});eq(t.api.held(),33,'Captured drag changes direction');
+t.ids.dpad.emit('lostpointercapture',{pointerId:1});eq(t.api.held(),32,'Lost capture releases direction');
+t.button(32).emit('lostpointercapture',{pointerId:2});eq(t.api.held(),0,'Lost action capture releases action');
+t.api.consume();t.api.setMode(3);eq(t.ids['fire-label'].textContent,'暂停','Cat B has useful pause label');
+t.button(32).emit('pointerdown',{pointerId:4});eq(t.api.consume(),64,'Cat B pauses instead of unused fire');
+eq(t.button(32).classes.has('pressed'),true,'Cat B still has pressed feedback');
+t.button(32).emit('pointerup',{pointerId:4});t.api.setMode(1);
+t.button(32).emit('pointerdown',{pointerId:5});eq(t.api.consume(),32,'Menu B returns');t.button(32).emit('pointerup',{pointerId:5});
+t.button(16).emit('pointerdown',{pointerId:6});t.button(16).emit('pointerup',{pointerId:6});eq(t.api.consume(),16,'Tap between engine frames reaches confirmation');
+let suspends=0;t.api.ready({SendMessage:(object,method)=>{eq(object,'Super Mario Bros. / Native Unity','Correct scene root');eq(method,'WebSuspend','Correct focus callback');suspends++;}});
+t.button(16).emit('pointerdown',{pointerId:7});t.document.hidden=true;t.document.emit('visibilitychange');
+eq(t.api.held(),0,'Hidden page releases all input');eq(t.api.consume(),0,'Hidden page drops stale edges');eq(suspends,1,'Hidden page pauses simulation');
+t.ids.dpad.emit('pointerdown',{pointerId:9,clientX:148,clientY:78});t.window.emit('resize');
+t.ids.dpad.emit('pointermove',{pointerId:9,clientX:148,clientY:78});eq(t.api.held(),0,'Rotation does not reactivate an old pointer');
+console.log(`TOY_BROWSER_EVENTS_PASS checks=${checks}`);

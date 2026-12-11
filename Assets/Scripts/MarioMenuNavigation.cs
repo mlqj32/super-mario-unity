@@ -37,7 +37,10 @@ namespace Mario
                     Add("start",new Rect(64,134,128,18),"开始游戏",StartCampaign);
                     Add("courses",new Rect(64,156,128,18),"选择关卡",()=>PauseGame(true));
                     Add("settings",new Rect(64,178,128,18),"设置",OpenSettings);
-                    Add("exit",new Rect(64,200,128,18),"退出游戏",()=>RequestExit(true));break;
+#if !UNITY_WEBGL || UNITY_EDITOR
+                    Add("exit",new Rect(64,200,128,18),"退出游戏",()=>RequestExit(true));
+#endif
+                    break;
                 case MenuPage.Pause:
                     Add("resume",new Rect(56,63,144,22),"继续游戏",ResumeGame);
                     Add("courses",new Rect(56,91,144,22),"选择关卡",()=>PauseGame(true));
@@ -64,14 +67,18 @@ namespace Mario
                 case MenuPage.Settings:
                     Add("volume",new Rect(24,80,208,23),"",null,adjust:d=>SetVolume(masterVolume+d*.05f));
                     Add("mute",new Rect(24,108,96,18),muted?"已静音":"声音开启",ToggleMute,muted);
+#if !UNITY_WEBGL || UNITY_EDITOR
                     Add("display",new Rect(136,108,96,18),desiredFullscreen?"全屏":"窗口",()=>SetDisplayMode(!desiredFullscreen));
+#endif
                     Add("aspect",new Rect(88,132,144,20),fillScreen?"铺满":"原始比例",()=>{fillScreen=!fillScreen;SaveSettings();});
                     Add("autoRun",new Rect(24,156,208,18),"自动加速 "+(autoRun?"开启":"关闭"),()=>SetAutoRun(!autoRun),autoRun,enabled:!SyobonActive,adjust:d=>SetAutoRun(d>0));
+#if !UNITY_WEBGL || UNITY_EDITOR
                     for(int i=0;i<3;i++)
                     {
                         int preset=i;
                         Add("size"+i,new Rect(24+i*72,180,64,18),i==0?"小窗":i==1?"标准":"大窗",()=>{windowPreset=preset;SaveSettings();ApplyDisplayMode();},windowPreset==i,!desiredFullscreen);
                     }
+#endif
                     Add("back",new Rect(64,207,128,18),"返回",CloseSettings);break;
                 case MenuPage.Restart:
                     Add("cancel",new Rect(24,147,96,22),"取消",CancelRestart);
@@ -188,7 +195,11 @@ namespace Mario
                 case MenuPage.Exit:CancelExit();break;
                 case MenuPage.Pause:ResumeGame();break;
                 case MenuPage.End:ReturnToTitle();break;
-                case MenuPage.Title:RequestExit(true);break;
+                case MenuPage.Title:
+#if !UNITY_WEBGL || UNITY_EDITOR
+                    RequestExit(true);
+#endif
+                    break;
             }
         }
         void CloseCourses()
