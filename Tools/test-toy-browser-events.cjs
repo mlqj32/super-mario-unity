@@ -5,7 +5,7 @@ let checks=0;
 function eq(actual,expected,label){assert.equal(actual,expected,label);checks++;}
 class Element {
   constructor(bit){this.dataset={bit};this.handlers={};this.classes=new Set();this.attributes={};this.classList={toggle:(name,on)=>on?this.classes.add(name):this.classes.delete(name),add:name=>this.classes.add(name),remove:name=>this.classes.delete(name)};}
-  addEventListener(name,handler){(this.handlers[name]??=[]).push(handler);}
+  addEventListener(name,handler,options){(this.handlers[name]??=[]).push(handler);(this.listenerOptions??={})[name]=options;}
   emit(name,data={}){for(const handler of this.handlers[name]||[])handler({button:0,preventDefault(){},...data});}
   setPointerCapture(){} focus(){} setAttribute(key,value){this.attributes[key]=value;}
   getBoundingClientRect(){return {left:0,top:0,width:156,height:156};}
@@ -22,6 +22,16 @@ function setup(navigator,width=1280,height=720){
 }
 const t=setup({userAgent:'Android Mobile',maxTouchPoints:5,platform:'Linux'});
 eq(t.ids['touch-controls'].hidden,false,'Phone shows gamepad');
+for(const name of ['touchstart','touchmove','contextmenu','selectstart','dragstart']){
+  let prevented=false;
+  t.ids['touch-controls'].emit(name,{cancelable:true,preventDefault(){prevented=true;}});
+  eq(prevented,true,`${name} cancels native long-press defaults`);
+}
+eq(t.ids['touch-controls'].listenerOptions.touchstart.passive,false,'Touch start cancellation is not passive');
+eq(t.ids['touch-controls'].listenerOptions.touchmove.passive,false,'Touch move cancellation is not passive');
+let nonCancelablePrevented=false;
+t.ids['touch-controls'].emit('touchstart',{cancelable:false,preventDefault(){nonCancelablePrevented=true;}});
+eq(nonCancelablePrevented,false,'Non-cancelable touch avoids invalid preventDefault');
 eq(setup({userAgent:'Windows NT',maxTouchPoints:0,platform:'Win32'}).ids['touch-controls'].hidden,true,'Desktop hides gamepad');
 eq(setup({userAgent:'Macintosh Safari',maxTouchPoints:5,platform:'MacIntel'}).ids['touch-controls'].hidden,false,'Desktop-UA iPad shows gamepad');
 const preview=setup({userAgent:'Windows NT',maxTouchPoints:0,platform:'Win32'},375);
@@ -37,6 +47,8 @@ t.ids.dpad.emit('pointerdown',{pointerId:1,clientX:148,clientY:78});
 t.button(32).emit('pointerdown',{pointerId:2});t.button(16).emit('pointerdown',{pointerId:3});
 eq(t.api.held(),50,'DOM multi-touch reaches bridge');eq(t.api.consume(),50,'Bridge receives one edge per action');
 eq(t.button(16).classes.has('pressed'),true,'A has visible pressed feedback');eq(t.button(2).classes.has('pressed'),true,'D-pad has visible pressed feedback');
+t.ids['touch-controls'].emit('touchstart',{cancelable:true});t.ids['touch-controls'].emit('touchmove',{cancelable:true});
+eq(t.api.held(),50,'Native gesture suppression preserves held multi-touch input');
 t.button(16).emit('pointercancel',{pointerId:3});eq(t.api.held(),34,'OS touch cancellation releases only cancelled finger');
 t.ids.dpad.emit('pointermove',{pointerId:1,clientX:5,clientY:78});eq(t.api.held(),33,'Captured drag changes direction');
 t.ids.dpad.emit('lostpointercapture',{pointerId:1});eq(t.api.held(),32,'Lost capture releases direction');

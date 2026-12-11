@@ -13,6 +13,14 @@
     document.getElementById('touch-controls').hidden=!mobile;
   }
   updateLayout();
+  // Cancel native long-press gestures before a WebView opens a callout or
+  // supplies haptic feedback. Pointer events remain the only game input path.
+  const touchControls=document.getElementById('touch-controls');
+  const preventNativeGesture=event=>{if(event.cancelable)event.preventDefault();};
+  for(const name of ['touchstart','touchmove'])
+    touchControls.addEventListener(name,preventNativeGesture,{passive:false});
+  for(const name of ['contextmenu','selectstart','dragstart'])
+    touchControls.addEventListener(name,preventNativeGesture);
   const actionBit=button=>mode===3&&Number(button.dataset.bit)===32?64:Number(button.dataset.bit);
   function paint(){const bits=input.held();for(const button of buttons){const down=!!(bits&actionBit(button));button.classList.toggle('pressed',down);button.setAttribute('aria-pressed',String(down));}}
   function clear(){input.clear();paint();}
