@@ -69,7 +69,7 @@ namespace Mario
             {
                 Fill(new Rect(0,0,256,18),new Color32(12,16,30,210));
                 Text("猫里奥",8,3);Text("关卡 "+syobon.Stage+"/4",94,3);Text("x"+syobon.Remaining,202,5);
-                if(syobon.Waiting)Text(usingGamepad?"按A继续":"按跳跃键继续",84,205);
+                if(syobon.Waiting)Text(webTouchUI?"A继续":usingGamepad?"按A继续":"按跳跃键继续",84,205);
             }
             else
             {
@@ -105,12 +105,12 @@ namespace Mario
                 if(menuLevels)
                 {
                     Text("选择关卡",104,40);
-                    Text(usingGamepad?(PlayStationPad?"L1/R1 切换作品":"LB/RB 切换作品"):"Q/E 切换作品",64,187,.75f);
+                    if(!webTouchUI)Text(usingGamepad?(PlayStationPad?"L1/R1 切换作品":"LB/RB 切换作品"):"Q/E 切换作品",64,187,.75f);
                 }
                 else
                 {
                     Text("已暂停",110,45);
-                    Text(SyobonActive?"方向移动 跳跃确认 暂停可重玩":GameplayInputHint,12,207,.75f);
+                    if(!webTouchUI)Text(SyobonActive?"方向移动 跳跃确认 暂停可重玩":GameplayInputHint,12,207,.75f);
                 }
             }
             else if(phase==GamePhase.GameOver||phase==GamePhase.Victory)
@@ -127,12 +127,12 @@ namespace Mario
                 Fill(new Rect(72,58,112,26),new Color32(12,16,30,240));
                 Text(remaining,(256-TextWidth(remaining))/2,65);
                 Fill(new Rect(24,178,208,51),new Color32(12,16,30,240));
-                Text(usingGamepad?(PlayStationPad?"叉 / OPTIONS":"A / START"):"回车 / 空格 / Z / R",34,211);
+                if(!webTouchUI)Text(usingGamepad?(PlayStationPad?"叉 / OPTIONS":"A / START"):"回车 / 空格 / Z / R",34,211);
             }
             if(CurrentMenu!=MenuPage.None)
             {
                 DrawMenuItems();
-                if(CurrentMenu!=MenuPage.Death)
+                if(CurrentMenu!=MenuPage.Death&&!webTouchUI)
                 {
                     Fill(new Rect(0,227,256,13),new Color32(12,16,30,250));
                     Text(MenuInputHint,5,230,.65f);

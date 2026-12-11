@@ -10,19 +10,28 @@ class Element {
   setPointerCapture(){} focus(){} setAttribute(key,value){this.attributes[key]=value;}
   getBoundingClientRect(){return {left:0,top:0,width:156,height:156};}
 }
-function setup(navigator){
+function setup(navigator,width=1280,height=720){
   const ids=Object.fromEntries(['unity-canvas','dpad','touch-controls','notice','fullscreen','jump-label','fire-label','touch-hint','loading','status','retry'].map(id=>[id,new Element()]));
   const buttons=[1,2,4,8,16,32,64,128,256].map(bit=>new Element(bit)),body=new Element();
   ids.dpad.contains=button=>Number(button.dataset.bit)<16;
   const document=new Element();Object.assign(document,{body,hidden:false,getElementById:id=>ids[id],querySelectorAll:()=>buttons,querySelector:selector=>buttons.find(button=>button.dataset.bit===(selector==='.jump'?16:32))});
-  const window=new Element(),context={window,document,navigator,ToyInput,matchMedia:()=>({matches:false}),setTimeout:()=>0,clearTimeout(){},location:{reload(){}}};
+  const viewport={width,height};
+  const window=new Element(),context={window,document,navigator,ToyInput,matchMedia:query=>({matches:query==='(max-width: 600px)'?viewport.width<=600:query==='(max-width: 1024px) and (max-height: 500px)'?viewport.width<=1024&&viewport.height<=500:false}),setTimeout:()=>0,clearTimeout(){},location:{reload(){}}};
   vm.runInNewContext(fs.readFileSync(require.resolve('../Assets/WebGLTemplates/MarioToy/toy.js'),'utf8'),context);
-  return {api:window.MarioToy,ids,buttons,body,document,window,button:bit=>buttons.find(button=>button.dataset.bit===bit)};
+  return {api:window.MarioToy,ids,buttons,body,document,window,viewport,button:bit=>buttons.find(button=>button.dataset.bit===bit)};
 }
 const t=setup({userAgent:'Android Mobile',maxTouchPoints:5,platform:'Linux'});
 eq(t.ids['touch-controls'].hidden,false,'Phone shows gamepad');
 eq(setup({userAgent:'Windows NT',maxTouchPoints:0,platform:'Win32'}).ids['touch-controls'].hidden,true,'Desktop hides gamepad');
 eq(setup({userAgent:'Macintosh Safari',maxTouchPoints:5,platform:'MacIntel'}).ids['touch-controls'].hidden,false,'Desktop-UA iPad shows gamepad');
+const preview=setup({userAgent:'Windows NT',maxTouchPoints:0,platform:'Win32'},375);
+eq(preview.api.mobile,true,'Toy narrow preview uses clean mobile UI despite desktop UA');
+eq(preview.ids['touch-controls'].hidden,false,'Narrow preview retains necessary touch controls');
+preview.viewport.width=844;preview.viewport.height=390;preview.window.emit('resize');eq(preview.api.mobile,true,'Landscape Toy preview also keeps the mobile layout with desktop UA');
+preview.viewport.width=1280;preview.window.emit('resize');eq(preview.api.mobile,false,'Widening a desktop preview restores desktop UI');
+preview.window.emit('pointerdown',{pointerType:'touch'});eq(preview.api.mobile,true,'Real touch enables mobile controls in unknown WebViews');
+preview.window.emit('resize');eq(preview.api.mobile,true,'Touch mode survives landscape rotation');
+t.button(64).emit('pointerdown',{pointerId:100});eq(t.api.consume(),64,'Mobile pause remains available without desktop toolbar');t.button(64).emit('pointerup',{pointerId:100});
 t.api.setMode(0);
 t.ids.dpad.emit('pointerdown',{pointerId:1,clientX:148,clientY:78});
 t.button(32).emit('pointerdown',{pointerId:2});t.button(16).emit('pointerdown',{pointerId:3});

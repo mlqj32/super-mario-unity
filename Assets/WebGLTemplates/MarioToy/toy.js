@@ -3,10 +3,16 @@
   const input=new ToyInput(),buttons=[...document.querySelectorAll('[data-bit]')];
   const canvas=document.getElementById('unity-canvas'),pad=document.getElementById('dpad');
   let instance=null,mode=-1,noticeTimer;
-  const mobile=/Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(navigator.userAgent)||
+  const mobileDevice=/Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(navigator.userAgent)||
     (navigator.maxTouchPoints>1&&(navigator.platform==='MacIntel'||matchMedia('(pointer: coarse)').matches));
-  document.body.classList.toggle('mobile',mobile);
-  document.getElementById('touch-controls').hidden=!mobile;
+  let mobile=false,touchDetected=false;
+  function updateLayout(){
+    // Toy's phone preview can use a desktop UA inside a narrow iframe.
+    mobile=mobileDevice||touchDetected||matchMedia('(max-width: 600px)').matches||matchMedia('(max-width: 1024px) and (max-height: 500px)').matches;
+    document.body.classList.toggle('mobile',mobile);
+    document.getElementById('touch-controls').hidden=!mobile;
+  }
+  updateLayout();
   const actionBit=button=>mode===3&&Number(button.dataset.bit)===32?64:Number(button.dataset.bit);
   function paint(){const bits=input.held();for(const button of buttons){const down=!!(bits&actionBit(button));button.classList.toggle('pressed',down);button.setAttribute('aria-pressed',String(down));}}
   function clear(){input.clear();paint();}
@@ -37,7 +43,8 @@
   window.addEventListener('blur',suspend);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)suspend();});
   window.addEventListener('pagehide',suspend);
-  window.addEventListener('resize',()=>{clear();padPointers.clear();});
+  window.addEventListener('resize',()=>{clear();padPointers.clear();updateLayout();});
+  window.addEventListener('pointerdown',event=>{if(event.pointerType==='touch'&&!mobile){touchDetected=true;updateLayout();}});
   document.addEventListener('contextmenu',event=>event.preventDefault());
   const fullscreen=document.getElementById('fullscreen');
   async function toggleFullscreen(){
@@ -47,6 +54,7 @@
   fullscreen.addEventListener('click',toggleFullscreen);
   document.addEventListener('keydown',event=>{if(event.code==='F11'||event.code==='Enter'&&event.altKey){event.preventDefault();toggleFullscreen();}});
   window.MarioToy={
+    get mobile(){return mobile;},
     held:()=>input.held(),consume:()=>input.consume(),
     setMode(next){if(next===mode)return;mode=next;
       const jump=next===1?'确认':next===2?'立即复活':next===3?'跳跃 / 继续':'跳跃 / 游泳';

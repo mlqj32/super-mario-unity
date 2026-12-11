@@ -5,7 +5,9 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        bool webTouchUI;
 #if UNITY_WEBGL && !UNITY_EDITOR
+        [DllImport("__Internal")] static extern int MarioToyMobile();
         [DllImport("__Internal")] static extern int MarioToyHeld();
         [DllImport("__Internal")] static extern int MarioToyPressed();
         [DllImport("__Internal")] static extern void MarioToyState(int mode);
@@ -33,6 +35,7 @@ namespace Mario
         void PublishWebState()
         {
 #if UNITY_WEBGL && !UNITY_EDITOR
+            webTouchUI=MarioToyMobile()!=0;
             MarioToyState(CurrentMenu==MenuPage.Death?2:CurrentMenu!=MenuPage.None?1:SyobonActive?3:0);
 #endif
         }

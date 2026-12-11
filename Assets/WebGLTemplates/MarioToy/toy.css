@@ -8,3 +8,21 @@
 @media(max-width:360px) and (orientation:portrait){.mobile .pad-group{left:10px;transform:scale(.85);transform-origin:left bottom}.mobile .action-group{right:10px;transform:scale(.85);transform-origin:right bottom}.mobile .brand small{display:none}.mobile #stage{bottom:calc(216px + var(--safe-bottom))}}
 
 @media(max-width:600px){.brand{gap:7px}.brand-icon{width:30px;height:30px}.brand-name{font-size:12px}.brand-edition{display:block;margin-top:3px;font-size:10px;letter-spacing:1.1px}.brand small{display:none!important}}
+
+/* Mobile is a game surface, not a second app shell inside Toy's own chrome. */
+body.mobile{background:#0a0d17}
+.mobile header,.mobile footer,.mobile .control-caption{display:none}
+.mobile #stage{inset:max(12px,var(--safe-top)) calc(182px + var(--safe-right)) max(12px,var(--safe-bottom)) calc(182px + var(--safe-left));border:0;border-radius:0;box-shadow:none}
+.mobile .pad-group{bottom:calc(40px + var(--safe-bottom))}
+.mobile .action-group{bottom:calc(40px + var(--safe-bottom))}
+.mobile #loading{background:#0a0d17}
+.mobile #loading h1,.mobile #loading .loading-art,.mobile #loading .eyebrow,.mobile #loading>p:not(#status){display:none}
+#mobile-pause{position:absolute;right:calc(76px + var(--safe-right));bottom:calc(8px + var(--safe-bottom));width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#1b2638;color:#bacbe3;border-color:#ffffff16;transition:transform .08s,background .08s}
+#mobile-pause.pressed{background:#35485e;transform:translateY(2px) scale(.94)}
+@media(orientation:portrait){
+  .mobile #stage{inset:max(12px,var(--safe-top)) max(8px,var(--safe-right)) calc(224px + var(--safe-bottom)) max(8px,var(--safe-left))}
+  .mobile #mobile-pause{left:50%;right:auto;transform:translateX(-50%)}
+  .mobile #mobile-pause.pressed{transform:translateX(-50%) translateY(2px) scale(.94)}
+}
+@media(max-width:740px) and (orientation:landscape){.mobile #stage{left:calc(156px + var(--safe-left));right:calc(162px + var(--safe-right))}}
+@media(max-width:360px) and (orientation:portrait){.mobile #stage{bottom:calc(202px + var(--safe-bottom))}}
