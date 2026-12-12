@@ -51,6 +51,26 @@ namespace Mario
                 Check("normal level loading retains power",power==3);
                 PauseGame();RequestRestart();LoadLevel(id);Check("new level clears stale confirmation",!menuRestart&&phase==GamePhase.Playing);
             }
+            foreach(var course in Levels)
+            {
+                NewGame(course.id);lives=1;score=800;coins=4;power=3;
+                Die();CompleteDeath();
+                var again=MenuItems().Find(item=>item.id=="again");
+                Check(course.id+" last life exposes play again",phase==GamePhase.GameOver&&again!=null);
+                again?.activate();
+                string expected=(course.Japanese?"J-":"")+course.World+"-1";
+                Check(course.id+" play again restarts current world",level.id==expected&&phase==GamePhase.Playing,
+                    "expected="+expected+" actual="+level.id);
+                Check(course.id+" play again resets run totals",lives==StartingLives&&power==1&&score==0&&coins==0&&checkpointX==0&&location==0);
+            }
+            foreach(string id in new[]{"8-4","J-8-4"})
+            {
+                NewGame(id);phase=GamePhase.Victory;MenuItems().Find(item=>item.id=="again").activate();
+                Check(id+" victory replay still starts campaign",level.id==(id.StartsWith("J-")?"J-1-1":"1-1"));
+            }
+            StartSyobon(4);phase=GamePhase.Victory;MenuItems().Find(item=>item.id=="again").activate();
+            Check("cat replay unchanged",SyobonActive&&syobon.Stage==1&&syobon.Remaining==StartingLives);
+            StopSyobon();
             foreach(char c in "立即复活跳过动画确认重玩本关从起点以小马里奥重新开始保留分数金币和生命取消左右选择回车")
                 Check("UI glyph "+c,PixelLibrary.Glyph(c)!=null);
             NewGame("1-1");

@@ -27,11 +27,30 @@ namespace Mario
             {
                 if(!a.triggered&&player.X>=a.x)
                 {
-                    a.triggered=true;mazePasses++;if(player.grounded&&Mathf.Abs(player.Y-a.data.begin)<4)mazeCorrect++;
+                    a.triggered=true;mazePasses++;bool correct=player.grounded&&Mathf.Abs(player.Y-a.data.begin)<4;if(correct)mazeCorrect++;
+                    trace?.Invoke($"Loop gate {a.x}: {(correct?"pass":"fail")} feet={player.Y} expected={a.data.begin}");
                     if(mazePasses>=a.data.section)
                     {
                         if(mazeCorrect<mazePasses)
-                        {player.X=Mathf.Max(40,player.X-1024);cameraX=Mathf.Max(0,player.X-112);foreach(var gate in actors.Where(g=>g.data.type=="LoopGate"&&g.x>=player.X))gate.triggered=false;}
+                        {
+                            // Rearm this failed group, not an already completed
+                            // earlier group at the loopback landing point.
+                            var group=actors.Where(g=>g.data.type=="LoopGate"&&g.triggered&&g.x<=a.x).OrderByDescending(g=>g.x).Take(mazePasses).ToArray();
+                            player.X=Mathf.Max(40,a.data.end+player.X-a.x);cameraX=Mathf.Max(0,player.X-112);
+                            // A shifted native checkpoint must return to its
+                            // explicit entry, and never leave a wrong-lane
+                            // player's body embedded in that entry's masonry.
+                            if(SolidOverlaps(PlayerBounds))
+                            {
+                                float originalY=player.Y;
+                                var surfaces=actors.Where(g=>g.alive&&g.Solid&&!g.data.hidden&&player.X+12>g.x&&player.X<g.x+g.w)
+                                    .Select(g=>g.Top).Distinct().OrderBy(y=>Mathf.Abs(y-originalY)).ToArray();
+                                foreach(float y in surfaces){player.Y=y;if(!SolidOverlaps(PlayerBounds))break;}
+                            }
+                            player.vx4096=player.vy256=0;player.grounded=false;standing=null;ClearJumpAssist();
+                            foreach(var gate in group)gate.triggered=false;
+                            trace?.Invoke("Loop retry at "+player.X);
+                        }
                         mazePasses=mazeCorrect=0;
                     }
                 }

@@ -1,0 +1,18 @@
+{
+    "level": "J-8-4",
+    "phase": "Victory",
+    "reason": "fresh input-only replay and castle exit passed",
+    "pass": true,
+    "frames": 5434,
+    "location": 3,
+    "x": 6346.625,
+    "y": 77.15625,
+    "events": [
+        "482: Location J-8-4/1",
+        "1256: Location J-8-4/5",
+        "1434: Location J-8-4/2",
+        "1826: Loop gate 2560: pass feet=0 expected=0",
+        "4227: Location J-8-4/3",
+        "Exit: J-8-4 Victory"
+    ]
+}

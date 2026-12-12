@@ -193,8 +193,13 @@ def native_area(raw):
     loops=[o for o in raw['objects'] if o['row']==13 and o['code']==0x4b]
     entries=[i for i in range(12) if MAIN[S['LoopCmdWorldNumber']+i]==raw['world']-1]
     for o,i in zip(loops,entries):
-        # Retain the original required foot height and multi-part gate count.
-        nodes.append(node('LoopGate',o['x'],208,'Trigger',16,256,begin=192-MAIN[S['LoopCmdYPosition']+i],end=max(0,o['x']-1024),section=MAIN[S['MultiLoopCount']+i]))
+        # Loop objects arm the parser; their placement is not the player's
+        # decision point. Use the route page from the loop-command table,
+        # accounting for the page parsed ahead of the visible route.
+        # NES Player_Y_Position uses a 32px logical sprite even when small;
+        # our feet use the same 208px world origin as the imported metatiles.
+        gate_x=(MAIN[S['LoopCmdPageNumber']+i]-1)*256
+        nodes.append(node('LoopGate',gate_x,208,'Trigger',16,256,begin=176-MAIN[S['LoopCmdYPosition']+i],end=max(0,o['x']-1024),section=MAIN[S['MultiLoopCount']+i]))
     return dict(setting=setting,exit=-1,underwater=style==0,width=len(tiles)*16,nodes=nodes,sections=[]),ports,sorted(set(unknown))
 
 WORLDS=[[0x20,0x40,0x21,0x60],[0x22,0x23,0x24,0x61],[0x25,0,0x26,0x62],[0x27,0x28,0x2a,0x63],[0x2b,0x43,0x2c,0x64],[0x2d,1,0x2e,0x65],[0x2f,0x30,0x31,0x66],[0x32,0x35,0x36,0x67]]
@@ -232,7 +237,11 @@ def convert_course(world,stage,pointer):
         a=areas[area_ids[p]]
         warpobj=next((o for o in r['objects'] if o['row']==13 and o['code']==0x45),None)
         for port in allports[p]:
-            routes_here=[e for e in routes if e['x']<=port['x']+48]
+            # 8-4's second pipe uses a row-$0e command 128px ahead.
+            # The NES enemy parser reads it at the screen's leading edge;
+            # a 48px association incorrectly reuses the earlier water route.
+            route_lead=128 if world==8 and p==0x67 else 48
+            routes_here=[e for e in routes if e['x']<=port['x']+route_lead]
             if warpobj and port['x']>=warpobj['x']-256:
                 dest=3 if world==1 and p>>5==1 else 2 if world==1 and p==0x40 else 4 if world==1 else 1 if world==3 else 6 if world==5 and p==0x2b else 8 if world==5 and p>>5==1 else 7 if world==5 else 5
                 port['targetMap']=f'J-{dest}-1'

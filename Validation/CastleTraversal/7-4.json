@@ -1,0 +1,21 @@
+{
+    "level": "7-4",
+    "phase": "Playing",
+    "reason": "fresh input-only replay and castle exit passed",
+    "pass": true,
+    "frames": 1578,
+    "location": 0,
+    "x": 3885.4375,
+    "y": 79.75,
+    "events": [
+        "134: Section 0 at 512",
+        "294: Section 1 at 912",
+        "428: Section 2 at 1248",
+        "654: Section 3 at 1664",
+        "832: Section 4 at 2192",
+        "1041: Section 5 at 2704",
+        "1273: Section 6 at 3136",
+        "1578: Location 8-1/0",
+        "Exit: 8-1 Playing"
+    ]
+}

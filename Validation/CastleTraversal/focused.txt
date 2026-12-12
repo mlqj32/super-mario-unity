@@ -1,0 +1,436 @@
+PASS Japanese maze: J-3-4 gate 512 walkable correct lane x=512 feet=0 expected=0 correct=1
+PASS Japanese maze: J-3-4 gate 1024 walkable correct lane x=1024 feet=0 expected=0 correct=1
+PASS Japanese maze: J-3-4 gate 1792 walkable correct lane x=1792 feet=112 expected=112 correct=1
+PASS Japanese maze: J-3-4 gate 2048 walkable correct lane x=2048 feet=128 expected=128 correct=1
+PASS Japanese maze: J-6-4 gate 512 walkable correct lane x=512 feet=0 expected=0 correct=1
+PASS Japanese maze: J-6-4 gate 1280 walkable correct lane x=1280 feet=128 expected=128 correct=1
+PASS Japanese maze: J-6-4 gate 1536 walkable correct lane x=1536 feet=0 expected=0 correct=1
+PASS Japanese maze: J-6-4 gate 2304 walkable correct lane x=2304 feet=0 expected=0 correct=1
+PASS Japanese maze: J-8-4 forbidden passage loops x=224
+PASS Japanese maze: J-8-4 gate 2560 walkable correct lane x=2560 feet=0 expected=0 correct=0
+PASS Japanese maze: J-3-4 retry 512 size=1 return=40,96
+PASS Japanese maze: J-3-4 retry 1024 size=1 return=225,48
+PASS Japanese maze: J-3-4 retry 1792 size=1 return=993,48
+PASS Japanese maze: J-3-4 retry 2048 size=1 return=1233,48
+PASS Japanese maze: J-3-4 retry 512 size=2 return=40,96
+PASS Japanese maze: J-3-4 retry 1024 size=2 return=225,48
+PASS Japanese maze: J-3-4 retry 1792 size=2 return=993,32
+PASS Japanese maze: J-3-4 retry 2048 size=2 return=1233,32
+PASS Japanese maze: J-6-4 retry 512 size=1 return=40,96
+PASS Japanese maze: J-6-4 retry 1280 size=1 return=481,64
+PASS Japanese maze: J-6-4 retry 1536 size=1 return=737,48
+PASS Japanese maze: J-6-4 retry 2304 size=1 return=1505,64
+PASS Japanese maze: J-6-4 retry 512 size=2 return=40,96
+PASS Japanese maze: J-6-4 retry 1280 size=2 return=481,64
+PASS Japanese maze: J-6-4 retry 1536 size=2 return=737,48
+PASS Japanese maze: J-6-4 retry 2304 size=2 return=1505,64
+PASS Japanese maze: J-8-4 retry 1024 size=1 return=225,48
+PASS Japanese maze: J-8-4 retry 2560 size=1 return=1761,176
+PASS Japanese maze: J-8-4 retry 1024 size=2 return=225,48
+PASS Japanese maze: J-8-4 retry 2560 size=2 return=1761,176
+PASS Japanese maze: 8-4 second pipe uses reference page seven destination=0:1850,32
+PASS Japanese maze: 8-4 corrected pipe transports through normal input location=2 position=1850,32
+PASS Japanese maze: failed second pair retains completed first pair
+PASS Japanese maze: failed pair clears both counters
+PASS Restart: 1-1 modal freezes gameplay form=1
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: 1-1 modal freezes gameplay form=2
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: 1-1 modal freezes gameplay form=3
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: death skip consumed at tick 0
+PASS Restart: 1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 30
+PASS Restart: 1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 149
+PASS Restart: 1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 150
+PASS Restart: 1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: normal death animation still plays
+PASS Restart: automatic completion deducts exactly once
+PASS Restart: last life skip ends game without new campaign
+PASS Restart: last life automatic completion ends game
+PASS Restart: normal level loading retains power
+PASS Restart: new level clears stale confirmation
+PASS Restart: J-1-1 modal freezes gameplay form=1
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: J-1-1 modal freezes gameplay form=2
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: J-1-1 modal freezes gameplay form=3
+PASS Restart: default Enter cancels and consumes input
+PASS Restart: cancel preserves state
+PASS Restart: Escape cancels
+PASS Restart: selection leaves dialog open
+PASS Restart: confirm consumes input
+PASS Restart: confirmed restart starts small at course entrance
+PASS Restart: restart clears temporary state
+PASS Restart: restart resets timer and motion
+PASS Restart: restart preserves totals and closes menus
+PASS Restart: duplicate confirmation is ignored
+PASS Restart: death skip consumed at tick 0
+PASS Restart: J-1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 30
+PASS Restart: J-1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 149
+PASS Restart: J-1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: death skip consumed at tick 150
+PASS Restart: J-1-1 quick respawn uses checkpoint and small form
+PASS Restart: respawn preserves score and resets timer
+PASS Restart: repeated death completion cannot deduct life
+PASS Restart: normal death animation still plays
+PASS Restart: automatic completion deducts exactly once
+PASS Restart: last life skip ends game without new campaign
+PASS Restart: last life automatic completion ends game
+PASS Restart: normal level loading retains power
+PASS Restart: new level clears stale confirmation
+PASS Restart: 1-1 last life exposes play again
+PASS Restart: 1-1 play again restarts current world expected=1-1 actual=1-1
+PASS Restart: 1-1 play again resets run totals
+PASS Restart: 1-2 last life exposes play again
+PASS Restart: 1-2 play again restarts current world expected=1-1 actual=1-1
+PASS Restart: 1-2 play again resets run totals
+PASS Restart: 1-3 last life exposes play again
+PASS Restart: 1-3 play again restarts current world expected=1-1 actual=1-1
+PASS Restart: 1-3 play again resets run totals
+PASS Restart: 1-4 last life exposes play again
+PASS Restart: 1-4 play again restarts current world expected=1-1 actual=1-1
+PASS Restart: 1-4 play again resets run totals
+PASS Restart: 2-1 last life exposes play again
+PASS Restart: 2-1 play again restarts current world expected=2-1 actual=2-1
+PASS Restart: 2-1 play again resets run totals
+PASS Restart: 2-2 last life exposes play again
+PASS Restart: 2-2 play again restarts current world expected=2-1 actual=2-1
+PASS Restart: 2-2 play again resets run totals
+PASS Restart: 2-3 last life exposes play again
+PASS Restart: 2-3 play again restarts current world expected=2-1 actual=2-1
+PASS Restart: 2-3 play again resets run totals
+PASS Restart: 2-4 last life exposes play again
+PASS Restart: 2-4 play again restarts current world expected=2-1 actual=2-1
+PASS Restart: 2-4 play again resets run totals
+PASS Restart: 3-1 last life exposes play again
+PASS Restart: 3-1 play again restarts current world expected=3-1 actual=3-1
+PASS Restart: 3-1 play again resets run totals
+PASS Restart: 3-2 last life exposes play again
+PASS Restart: 3-2 play again restarts current world expected=3-1 actual=3-1
+PASS Restart: 3-2 play again resets run totals
+PASS Restart: 3-3 last life exposes play again
+PASS Restart: 3-3 play again restarts current world expected=3-1 actual=3-1
+PASS Restart: 3-3 play again resets run totals
+PASS Restart: 3-4 last life exposes play again
+PASS Restart: 3-4 play again restarts current world expected=3-1 actual=3-1
+PASS Restart: 3-4 play again resets run totals
+PASS Restart: 4-1 last life exposes play again
+PASS Restart: 4-1 play again restarts current world expected=4-1 actual=4-1
+PASS Restart: 4-1 play again resets run totals
+PASS Restart: 4-2 last life exposes play again
+PASS Restart: 4-2 play again restarts current world expected=4-1 actual=4-1
+PASS Restart: 4-2 play again resets run totals
+PASS Restart: 4-3 last life exposes play again
+PASS Restart: 4-3 play again restarts current world expected=4-1 actual=4-1
+PASS Restart: 4-3 play again resets run totals
+PASS Restart: 4-4 last life exposes play again
+PASS Restart: 4-4 play again restarts current world expected=4-1 actual=4-1
+PASS Restart: 4-4 play again resets run totals
+PASS Restart: 5-1 last life exposes play again
+PASS Restart: 5-1 play again restarts current world expected=5-1 actual=5-1
+PASS Restart: 5-1 play again resets run totals
+PASS Restart: 5-2 last life exposes play again
+PASS Restart: 5-2 play again restarts current world expected=5-1 actual=5-1
+PASS Restart: 5-2 play again resets run totals
+PASS Restart: 5-3 last life exposes play again
+PASS Restart: 5-3 play again restarts current world expected=5-1 actual=5-1
+PASS Restart: 5-3 play again resets run totals
+PASS Restart: 5-4 last life exposes play again
+PASS Restart: 5-4 play again restarts current world expected=5-1 actual=5-1
+PASS Restart: 5-4 play again resets run totals
+PASS Restart: 6-1 last life exposes play again
+PASS Restart: 6-1 play again restarts current world expected=6-1 actual=6-1
+PASS Restart: 6-1 play again resets run totals
+PASS Restart: 6-2 last life exposes play again
+PASS Restart: 6-2 play again restarts current world expected=6-1 actual=6-1
+PASS Restart: 6-2 play again resets run totals
+PASS Restart: 6-3 last life exposes play again
+PASS Restart: 6-3 play again restarts current world expected=6-1 actual=6-1
+PASS Restart: 6-3 play again resets run totals
+PASS Restart: 6-4 last life exposes play again
+PASS Restart: 6-4 play again restarts current world expected=6-1 actual=6-1
+PASS Restart: 6-4 play again resets run totals
+PASS Restart: 7-1 last life exposes play again
+PASS Restart: 7-1 play again restarts current world expected=7-1 actual=7-1
+PASS Restart: 7-1 play again resets run totals
+PASS Restart: 7-2 last life exposes play again
+PASS Restart: 7-2 play again restarts current world expected=7-1 actual=7-1
+PASS Restart: 7-2 play again resets run totals
+PASS Restart: 7-3 last life exposes play again
+PASS Restart: 7-3 play again restarts current world expected=7-1 actual=7-1
+PASS Restart: 7-3 play again resets run totals
+PASS Restart: 7-4 last life exposes play again
+PASS Restart: 7-4 play again restarts current world expected=7-1 actual=7-1
+PASS Restart: 7-4 play again resets run totals
+PASS Restart: 8-1 last life exposes play again
+PASS Restart: 8-1 play again restarts current world expected=8-1 actual=8-1
+PASS Restart: 8-1 play again resets run totals
+PASS Restart: 8-2 last life exposes play again
+PASS Restart: 8-2 play again restarts current world expected=8-1 actual=8-1
+PASS Restart: 8-2 play again resets run totals
+PASS Restart: 8-3 last life exposes play again
+PASS Restart: 8-3 play again restarts current world expected=8-1 actual=8-1
+PASS Restart: 8-3 play again resets run totals
+PASS Restart: 8-4 last life exposes play again
+PASS Restart: 8-4 play again restarts current world expected=8-1 actual=8-1
+PASS Restart: 8-4 play again resets run totals
+PASS Restart: J-1-1 last life exposes play again
+PASS Restart: J-1-1 play again restarts current world expected=J-1-1 actual=J-1-1
+PASS Restart: J-1-1 play again resets run totals
+PASS Restart: J-1-2 last life exposes play again
+PASS Restart: J-1-2 play again restarts current world expected=J-1-1 actual=J-1-1
+PASS Restart: J-1-2 play again resets run totals
+PASS Restart: J-1-3 last life exposes play again
+PASS Restart: J-1-3 play again restarts current world expected=J-1-1 actual=J-1-1
+PASS Restart: J-1-3 play again resets run totals
+PASS Restart: J-1-4 last life exposes play again
+PASS Restart: J-1-4 play again restarts current world expected=J-1-1 actual=J-1-1
+PASS Restart: J-1-4 play again resets run totals
+PASS Restart: J-2-1 last life exposes play again
+PASS Restart: J-2-1 play again restarts current world expected=J-2-1 actual=J-2-1
+PASS Restart: J-2-1 play again resets run totals
+PASS Restart: J-2-2 last life exposes play again
+PASS Restart: J-2-2 play again restarts current world expected=J-2-1 actual=J-2-1
+PASS Restart: J-2-2 play again resets run totals
+PASS Restart: J-2-3 last life exposes play again
+PASS Restart: J-2-3 play again restarts current world expected=J-2-1 actual=J-2-1
+PASS Restart: J-2-3 play again resets run totals
+PASS Restart: J-2-4 last life exposes play again
+PASS Restart: J-2-4 play again restarts current world expected=J-2-1 actual=J-2-1
+PASS Restart: J-2-4 play again resets run totals
+PASS Restart: J-3-1 last life exposes play again
+PASS Restart: J-3-1 play again restarts current world expected=J-3-1 actual=J-3-1
+PASS Restart: J-3-1 play again resets run totals
+PASS Restart: J-3-2 last life exposes play again
+PASS Restart: J-3-2 play again restarts current world expected=J-3-1 actual=J-3-1
+PASS Restart: J-3-2 play again resets run totals
+PASS Restart: J-3-3 last life exposes play again
+PASS Restart: J-3-3 play again restarts current world expected=J-3-1 actual=J-3-1
+PASS Restart: J-3-3 play again resets run totals
+PASS Restart: J-3-4 last life exposes play again
+PASS Restart: J-3-4 play again restarts current world expected=J-3-1 actual=J-3-1
+PASS Restart: J-3-4 play again resets run totals
+PASS Restart: J-4-1 last life exposes play again
+PASS Restart: J-4-1 play again restarts current world expected=J-4-1 actual=J-4-1
+PASS Restart: J-4-1 play again resets run totals
+PASS Restart: J-4-2 last life exposes play again
+PASS Restart: J-4-2 play again restarts current world expected=J-4-1 actual=J-4-1
+PASS Restart: J-4-2 play again resets run totals
+PASS Restart: J-4-3 last life exposes play again
+PASS Restart: J-4-3 play again restarts current world expected=J-4-1 actual=J-4-1
+PASS Restart: J-4-3 play again resets run totals
+PASS Restart: J-4-4 last life exposes play again
+PASS Restart: J-4-4 play again restarts current world expected=J-4-1 actual=J-4-1
+PASS Restart: J-4-4 play again resets run totals
+PASS Restart: J-5-1 last life exposes play again
+PASS Restart: J-5-1 play again restarts current world expected=J-5-1 actual=J-5-1
+PASS Restart: J-5-1 play again resets run totals
+PASS Restart: J-5-2 last life exposes play again
+PASS Restart: J-5-2 play again restarts current world expected=J-5-1 actual=J-5-1
+PASS Restart: J-5-2 play again resets run totals
+PASS Restart: J-5-3 last life exposes play again
+PASS Restart: J-5-3 play again restarts current world expected=J-5-1 actual=J-5-1
+PASS Restart: J-5-3 play again resets run totals
+PASS Restart: J-5-4 last life exposes play again
+PASS Restart: J-5-4 play again restarts current world expected=J-5-1 actual=J-5-1
+PASS Restart: J-5-4 play again resets run totals
+PASS Restart: J-6-1 last life exposes play again
+PASS Restart: J-6-1 play again restarts current world expected=J-6-1 actual=J-6-1
+PASS Restart: J-6-1 play again resets run totals
+PASS Restart: J-6-2 last life exposes play again
+PASS Restart: J-6-2 play again restarts current world expected=J-6-1 actual=J-6-1
+PASS Restart: J-6-2 play again resets run totals
+PASS Restart: J-6-3 last life exposes play again
+PASS Restart: J-6-3 play again restarts current world expected=J-6-1 actual=J-6-1
+PASS Restart: J-6-3 play again resets run totals
+PASS Restart: J-6-4 last life exposes play again
+PASS Restart: J-6-4 play again restarts current world expected=J-6-1 actual=J-6-1
+PASS Restart: J-6-4 play again resets run totals
+PASS Restart: J-7-1 last life exposes play again
+PASS Restart: J-7-1 play again restarts current world expected=J-7-1 actual=J-7-1
+PASS Restart: J-7-1 play again resets run totals
+PASS Restart: J-7-2 last life exposes play again
+PASS Restart: J-7-2 play again restarts current world expected=J-7-1 actual=J-7-1
+PASS Restart: J-7-2 play again resets run totals
+PASS Restart: J-7-3 last life exposes play again
+PASS Restart: J-7-3 play again restarts current world expected=J-7-1 actual=J-7-1
+PASS Restart: J-7-3 play again resets run totals
+PASS Restart: J-7-4 last life exposes play again
+PASS Restart: J-7-4 play again restarts current world expected=J-7-1 actual=J-7-1
+PASS Restart: J-7-4 play again resets run totals
+PASS Restart: J-8-1 last life exposes play again
+PASS Restart: J-8-1 play again restarts current world expected=J-8-1 actual=J-8-1
+PASS Restart: J-8-1 play again resets run totals
+PASS Restart: J-8-2 last life exposes play again
+PASS Restart: J-8-2 play again restarts current world expected=J-8-1 actual=J-8-1
+PASS Restart: J-8-2 play again resets run totals
+PASS Restart: J-8-3 last life exposes play again
+PASS Restart: J-8-3 play again restarts current world expected=J-8-1 actual=J-8-1
+PASS Restart: J-8-3 play again resets run totals
+PASS Restart: J-8-4 last life exposes play again
+PASS Restart: J-8-4 play again restarts current world expected=J-8-1 actual=J-8-1
+PASS Restart: J-8-4 play again resets run totals
+PASS Restart: 8-4 victory replay still starts campaign
+PASS Restart: J-8-4 victory replay still starts campaign
+PASS Restart: cat replay unchanged
+PASS Restart: UI glyph 立
+PASS Restart: UI glyph 即
+PASS Restart: UI glyph 复
+PASS Restart: UI glyph 活
+PASS Restart: UI glyph 跳
+PASS Restart: UI glyph 过
+PASS Restart: UI glyph 动
+PASS Restart: UI glyph 画
+PASS Restart: UI glyph 确
+PASS Restart: UI glyph 认
+PASS Restart: UI glyph 重
+PASS Restart: UI glyph 玩
+PASS Restart: UI glyph 本
+PASS Restart: UI glyph 关
+PASS Restart: UI glyph 从
+PASS Restart: UI glyph 起
+PASS Restart: UI glyph 点
+PASS Restart: UI glyph 以
+PASS Restart: UI glyph 小
+PASS Restart: UI glyph 马
+PASS Restart: UI glyph 里
+PASS Restart: UI glyph 奥
+PASS Restart: UI glyph 重
+PASS Restart: UI glyph 新
+PASS Restart: UI glyph 开
+PASS Restart: UI glyph 始
+PASS Restart: UI glyph 保
+PASS Restart: UI glyph 留
+PASS Restart: UI glyph 分
+PASS Restart: UI glyph 数
+PASS Restart: UI glyph 金
+PASS Restart: UI glyph 币
+PASS Restart: UI glyph 和
+PASS Restart: UI glyph 生
+PASS Restart: UI glyph 命
+PASS Restart: UI glyph 取
+PASS Restart: UI glyph 消
+PASS Restart: UI glyph 左
+PASS Restart: UI glyph 右
+PASS Restart: UI glyph 选
+PASS Restart: UI glyph 择
+PASS Restart: UI glyph 回
+PASS Restart: UI glyph 车
+PASS Maze: 4-4 section=0 approach=0 size=1 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=1 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=1 responsive=True x=1381.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=1 responsive=True x=1412.25 y=130.0313 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=1 responsive=True x=1082.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=1 responsive=True x=1082.25 y=112 passed=False
+PASS Maze: 4-4 section=0 approach=0 size=2 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=2 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=2 responsive=True x=1381.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=2 responsive=True x=1412.25 y=126.3125 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=2 responsive=True x=1082.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=2 responsive=True x=1082.25 y=112 passed=False
+PASS Maze: 4-4 section=0 approach=0 size=3 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=3 responsive=True x=1381.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=3 responsive=True x=1381.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=3 responsive=True x=1412.25 y=126.3125 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=3 responsive=True x=1082.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=3 responsive=True x=1082.25 y=112 passed=False
+PASS Maze: 4-4 section=0 approach=0 size=1 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=1 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=1 responsive=False x=1380.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=1 responsive=False x=1413.188 y=79.78125 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=1 responsive=False x=1080.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=1 responsive=False x=1080.25 y=112 passed=False
+PASS Maze: 4-4 section=0 approach=0 size=2 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=2 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=2 responsive=False x=1380.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=2 responsive=False x=1413.188 y=79.78125 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=2 responsive=False x=1080.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=2 responsive=False x=1080.25 y=112 passed=False
+PASS Maze: 4-4 section=0 approach=0 size=3 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=1 size=3 responsive=False x=1380.813 y=48 passed=True phase=Playing trace=Section 1 at 1392
+PASS Maze: 4-4 section=0 approach=2 size=3 responsive=False x=1380.813 y=48 passed=False phase=Playing trace=Section 0 at 1392
+PASS Maze: 4-4 section=1 approach=0 size=3 responsive=False x=1413.188 y=79.78125 passed=True phase=Playing trace=Section 2 at 1424
+PASS Maze: second section rejects lane=1 size=3 responsive=False x=1080.25 y=48 passed=False
+PASS Maze: second section rejects lane=2 size=3 responsive=False x=1080.25 y=112 passed=False
+PASS Maze: retry chain leg=0 size=1 responsive=True x=1381.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=1 responsive=True x=2517.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=1 responsive=True x=3684.25 y=130.0313 trace=Section 2 at 3696
+PASS Maze: retry chain leg=0 size=2 responsive=True x=1381.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=2 responsive=True x=2517.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=2 responsive=True x=3684.25 y=126.3125 trace=Section 2 at 3696
+PASS Maze: retry chain leg=0 size=3 responsive=True x=1381.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=3 responsive=True x=2517.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=3 responsive=True x=3684.25 y=126.3125 trace=Section 2 at 3696
+PASS Maze: retry chain leg=0 size=1 responsive=False x=1380.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=1 responsive=False x=2516.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=1 responsive=False x=3685.188 y=79.78125 trace=Section 2 at 3696
+PASS Maze: retry chain leg=0 size=2 responsive=False x=1380.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=2 responsive=False x=2516.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=2 responsive=False x=3685.188 y=79.78125 trace=Section 2 at 3696
+PASS Maze: retry chain leg=0 size=3 responsive=False x=1380.813 y=48 trace=Section 0 at 1392
+PASS Maze: retry chain leg=1 size=3 responsive=False x=2516.813 y=48 trace=Section 1 at 2528
+PASS Maze: retry chain leg=2 size=3 responsive=False x=3685.188 y=79.78125 trace=Section 2 at 3696

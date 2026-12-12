@@ -1,0 +1,18 @@
+{
+    "level": "J-3-4",
+    "phase": "Playing",
+    "reason": "fresh input-only replay and castle exit passed",
+    "pass": true,
+    "frames": 1432,
+    "location": 0,
+    "x": 2757.375,
+    "y": 71.6875,
+    "events": [
+        "222: Loop gate 512: pass feet=0 expected=0",
+        "463: Loop gate 1024: pass feet=0 expected=0",
+        "868: Loop gate 1792: pass feet=112 expected=112",
+        "977: Loop gate 2048: pass feet=128 expected=128",
+        "1432: Location J-4-1/0",
+        "Exit: J-4-1 Playing"
+    ]
+}

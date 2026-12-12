@@ -6,6 +6,15 @@ namespace Mario
     {
         bool menuRestart,restartConfirmSelected;
 
+        void PlayAgain()
+        {
+            if(SyobonActive){StartCampaign(2,1);return;}
+            // Losing all lives restarts this world, while a completed campaign
+            // still offers a fresh run from world one.
+            int world=phase==GamePhase.GameOver?level.World:1;
+            NewGame((level.Japanese?"J-":"")+world+"-1");
+        }
+
         void ClearRestartInput()
         {
             accumulator=0;queuedInput=default;

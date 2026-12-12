@@ -1,0 +1,14 @@
+{
+    "level": "5-4",
+    "phase": "Playing",
+    "reason": "fresh input-only replay and castle exit passed",
+    "pass": true,
+    "frames": 1829,
+    "location": 0,
+    "x": 2244.375,
+    "y": 78.75,
+    "events": [
+        "1829: Location 6-1/0",
+        "Exit: 6-1 Playing"
+    ]
+}

@@ -87,7 +87,7 @@ namespace Mario
                     Add("cancel",new Rect(24,147,96,22),"取消",CancelExit);
                     Add("confirm",new Rect(136,147,96,22),"确认",ConfirmExit);break;
                 case MenuPage.End:
-                    Add("again",new Rect(64,136,128,20),"再玩一次",()=>StartCampaign(SyobonActive?2:level.Japanese?1:0,1));
+                    Add("again",new Rect(64,136,128,20),"再玩一次",PlayAgain);
                     Add("courses",new Rect(64,162,128,20),"选择关卡",()=>PauseGame(true));
                     Add("title",new Rect(64,188,128,20),"返回标题",ReturnToTitle);break;
                 case MenuPage.Death:

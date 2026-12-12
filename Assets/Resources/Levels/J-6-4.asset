@@ -42383,7 +42383,7 @@ MonoBehaviour:
     - type: LoopGate
       group: Trigger
       spriteOverride: 
-      x: 736
+      x: 512
       y: 208
       width: 16
       height: 256
@@ -42401,7 +42401,7 @@ MonoBehaviour:
       small: 0
       flying: 0
       ride: 0
-      begin: 16
+      begin: 0
       end: 0
       speed: 0.75
       vx: 0
@@ -42422,7 +42422,7 @@ MonoBehaviour:
     - type: LoopGate
       group: Trigger
       spriteOverride: 
-      x: 1504
+      x: 1280
       y: 208
       width: 16
       height: 256
@@ -42440,7 +42440,7 @@ MonoBehaviour:
       small: 0
       flying: 0
       ride: 0
-      begin: 144
+      begin: 128
       end: 480
       speed: 0.75
       vx: 0
@@ -42461,7 +42461,7 @@ MonoBehaviour:
     - type: LoopGate
       group: Trigger
       spriteOverride: 
-      x: 1760
+      x: 1536
       y: 208
       width: 16
       height: 256
@@ -42479,7 +42479,7 @@ MonoBehaviour:
       small: 0
       flying: 0
       ride: 0
-      begin: 16
+      begin: 0
       end: 736
       speed: 0.75
       vx: 0
@@ -42500,7 +42500,7 @@ MonoBehaviour:
     - type: LoopGate
       group: Trigger
       spriteOverride: 
-      x: 2528
+      x: 2304
       y: 208
       width: 16
       height: 256
@@ -42518,7 +42518,7 @@ MonoBehaviour:
       small: 0
       flying: 0
       ride: 0
-      begin: 16
+      begin: 0
       end: 1504
       speed: 0.75
       vx: 0

@@ -1,0 +1,98 @@
+[
+  {
+    "level": "1-4",
+    "frames": 900,
+    "sha256": "2691de1631fbcb5938f59903c50cbc2ad063fb229660f93aa418f7d6f4ef36ec",
+    "exit": "2-1 Playing"
+  },
+  {
+    "level": "2-4",
+    "frames": 894,
+    "sha256": "27dc2fe8163c524637491018e9c3b1d81dd7fa2d06d46b4bf642e8b5a3c10325",
+    "exit": "3-1 Playing"
+  },
+  {
+    "level": "3-4",
+    "frames": 924,
+    "sha256": "7e40b2468a5bcb75a2de747a319765f63e1a98b462ec750b13cd2cc0f9884927",
+    "exit": "4-1 Playing"
+  },
+  {
+    "level": "4-4",
+    "frames": 1551,
+    "sha256": "e42631ff52a62d7bd5f865a98ef4bc252a370a6abe35872abd77c64934708ec6",
+    "exit": "5-1 Playing"
+  },
+  {
+    "level": "5-4",
+    "frames": 1829,
+    "sha256": "51f27d4949a25d05cfa3009f30c37dcb390d39d48e813135367f0d28d82bbd3a",
+    "exit": "6-1 Playing"
+  },
+  {
+    "level": "6-4",
+    "frames": 966,
+    "sha256": "32ba209526a18337a98abad02420c1fbd008b79b293a0459f30d0055338f061e",
+    "exit": "7-1 Playing"
+  },
+  {
+    "level": "7-4",
+    "frames": 1578,
+    "sha256": "1ecb822e7801c4845ae76b9629cbfa432c6ab4cdb78142a847dc3aa7bbcc0740",
+    "exit": "8-1 Playing"
+  },
+  {
+    "level": "8-4",
+    "frames": 3659,
+    "sha256": "562d7ff66ec9ce229e22c073d6e46f17e1fdb5cb3db115f7238372f14aeb5bd2",
+    "exit": "8-4 Victory"
+  },
+  {
+    "level": "J-1-4",
+    "frames": 1062,
+    "sha256": "e385d0ea860dd6915542f50256216d141bf4937729432e35f4b3db9ee8b3834d",
+    "exit": "J-2-1 Playing"
+  },
+  {
+    "level": "J-2-4",
+    "frames": 1096,
+    "sha256": "77acbcea5e011af51b7ca1019b15fe48c3ec1430387f783ef8499fc517be925b",
+    "exit": "J-3-1 Playing"
+  },
+  {
+    "level": "J-3-4",
+    "frames": 1432,
+    "sha256": "09600cd7cecbf7e3365a2a094634e588f2802a202c70202ce801d3e9c269762a",
+    "exit": "J-4-1 Playing"
+  },
+  {
+    "level": "J-4-4",
+    "frames": 1906,
+    "sha256": "d0d2bd0ed8b7a45120a24ed93fa72d17109b81d737df5576c52ebb2a9d4f32c5",
+    "exit": "J-5-1 Playing"
+  },
+  {
+    "level": "J-5-4",
+    "frames": 2093,
+    "sha256": "39ebaeaf4647caf6bb8a2db77b9ede3fda53c05a81a41077afb783e67419e23e",
+    "exit": "J-6-1 Playing"
+  },
+  {
+    "level": "J-6-4",
+    "frames": 2126,
+    "sha256": "226cfc8a1f6a1ece66fcdf4c48235fd29b83ebf5af498b7fc215f9be41f775b2",
+    "exit": "J-7-1 Playing"
+  },
+  {
+    "level": "J-7-4",
+    "frames": 2416,
+    "sha256": "307ba44e7b04af2c9e1d6e42af225b631dcf991dfaf756a4ca58fc8d211b1140",
+    "exit": "J-8-1 Playing"
+  },
+  {
+    "level": "J-8-4",
+    "frames": 5434,
+    "sha256": "1f0109bc6aeac43789ebe832d67dc4d5f06ee90aec72edd9e4a0f559a615408b",
+    "exit": "J-8-4 Victory"
+  }
+]

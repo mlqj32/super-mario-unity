@@ -3551,9 +3551,9 @@
             "detail": ""
         },
         {
-            "name": "J-8-4 pipe/vine target",
+            "name": "J-8-4 location 5",
             "pass": true,
-            "detail": "PipeEntry -> 1"
+            "detail": ""
         },
         {
             "name": "J-8-4 pipe/vine target",
@@ -3563,27 +3563,32 @@
         {
             "name": "J-8-4 pipe/vine target",
             "pass": true,
+            "detail": "PipeEntry -> 2"
+        },
+        {
+            "name": "J-8-4 pipe/vine target",
+            "pass": true,
             "detail": "PipeEntry -> 1"
         },
         {
             "name": "J-8-4 pipe/vine target",
             "pass": true,
-            "detail": "PipeSideEntry -> 2"
+            "detail": "PipeSideEntry -> 3"
         },
         {
             "name": "J-8-4 pipe/vine target",
             "pass": true,
-            "detail": "PipeEntry -> 3"
+            "detail": "PipeEntry -> 4"
         },
         {
             "name": "J-8-4 pipe/vine target",
             "pass": true,
-            "detail": "PipeEntry -> 3"
+            "detail": "PipeEntry -> 4"
         },
         {
             "name": "J-8-4 pipe/vine target",
             "pass": true,
-            "detail": "PipeSideEntry -> 4"
+            "detail": "PipeSideEntry -> 5"
         },
         {
             "name": "J-8-4 boot and simulate",
@@ -3612,6 +3617,11 @@
         },
         {
             "name": "J-8-4 load location 4",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "J-8-4 load location 5",
             "pass": true,
             "detail": ""
         },
@@ -8378,7 +8388,7 @@
         {
             "name": "Audit: J-8-4/0 portal PipeEntry@1440",
             "pass": true,
-            "detail": "actual=J-8-4/1"
+            "detail": "actual=J-8-4/2"
         },
         {
             "name": "Audit: J-8-4/0 portal PipeEntry@2352",
@@ -8388,22 +8398,22 @@
         {
             "name": "Audit: J-8-4/0 portal PipeSideEntry@4012",
             "pass": true,
-            "detail": "actual=J-8-4/2"
+            "detail": "actual=J-8-4/3"
         },
         {
             "name": "Audit: J-8-4/0 portal PipeEntry@4576",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/0 portal PipeEntry@5488",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/1 portal PipeSideEntry@732",
             "pass": true,
-            "detail": "actual=J-8-4/4"
+            "detail": "actual=J-8-4/5"
         },
         {
             "name": "Audit: J-8-4/2 portal PipeEntry@752",
@@ -8413,7 +8423,7 @@
         {
             "name": "Audit: J-8-4/2 portal PipeEntry@1440",
             "pass": true,
-            "detail": "actual=J-8-4/1"
+            "detail": "actual=J-8-4/2"
         },
         {
             "name": "Audit: J-8-4/2 portal PipeEntry@2352",
@@ -8423,17 +8433,17 @@
         {
             "name": "Audit: J-8-4/2 portal PipeSideEntry@4012",
             "pass": true,
-            "detail": "actual=J-8-4/2"
+            "detail": "actual=J-8-4/3"
         },
         {
             "name": "Audit: J-8-4/2 portal PipeEntry@4576",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/2 portal PipeEntry@5488",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/3 portal PipeEntry@752",
@@ -8443,7 +8453,7 @@
         {
             "name": "Audit: J-8-4/3 portal PipeEntry@1440",
             "pass": true,
-            "detail": "actual=J-8-4/1"
+            "detail": "actual=J-8-4/2"
         },
         {
             "name": "Audit: J-8-4/3 portal PipeEntry@2352",
@@ -8453,17 +8463,17 @@
         {
             "name": "Audit: J-8-4/3 portal PipeSideEntry@4012",
             "pass": true,
-            "detail": "actual=J-8-4/2"
+            "detail": "actual=J-8-4/3"
         },
         {
             "name": "Audit: J-8-4/3 portal PipeEntry@4576",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/3 portal PipeEntry@5488",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/4 portal PipeEntry@752",
@@ -8473,7 +8483,7 @@
         {
             "name": "Audit: J-8-4/4 portal PipeEntry@1440",
             "pass": true,
-            "detail": "actual=J-8-4/1"
+            "detail": "actual=J-8-4/2"
         },
         {
             "name": "Audit: J-8-4/4 portal PipeEntry@2352",
@@ -8483,17 +8493,47 @@
         {
             "name": "Audit: J-8-4/4 portal PipeSideEntry@4012",
             "pass": true,
-            "detail": "actual=J-8-4/2"
+            "detail": "actual=J-8-4/3"
         },
         {
             "name": "Audit: J-8-4/4 portal PipeEntry@4576",
             "pass": true,
-            "detail": "actual=J-8-4/3"
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4/4 portal PipeEntry@5488",
             "pass": true,
+            "detail": "actual=J-8-4/4"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeEntry@752",
+            "pass": true,
+            "detail": "actual=J-8-4/1"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeEntry@1440",
+            "pass": true,
+            "detail": "actual=J-8-4/2"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeEntry@2352",
+            "pass": true,
+            "detail": "actual=J-8-4/1"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeSideEntry@4012",
+            "pass": true,
             "detail": "actual=J-8-4/3"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeEntry@4576",
+            "pass": true,
+            "detail": "actual=J-8-4/4"
+        },
+        {
+            "name": "Audit: J-8-4/5 portal PipeEntry@5488",
+            "pass": true,
+            "detail": "actual=J-8-4/4"
         },
         {
             "name": "Audit: J-8-4 has reachable finish area",
@@ -14541,6 +14581,981 @@
             "detail": ""
         },
         {
+            "name": "Restart: 1-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=1-1 actual=1-1"
+        },
+        {
+            "name": "Restart: 1-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=1-1 actual=1-1"
+        },
+        {
+            "name": "Restart: 1-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=1-1 actual=1-1"
+        },
+        {
+            "name": "Restart: 1-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=1-1 actual=1-1"
+        },
+        {
+            "name": "Restart: 1-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=2-1 actual=2-1"
+        },
+        {
+            "name": "Restart: 2-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=2-1 actual=2-1"
+        },
+        {
+            "name": "Restart: 2-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=2-1 actual=2-1"
+        },
+        {
+            "name": "Restart: 2-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=2-1 actual=2-1"
+        },
+        {
+            "name": "Restart: 2-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=3-1 actual=3-1"
+        },
+        {
+            "name": "Restart: 3-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=3-1 actual=3-1"
+        },
+        {
+            "name": "Restart: 3-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=3-1 actual=3-1"
+        },
+        {
+            "name": "Restart: 3-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 3-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=3-1 actual=3-1"
+        },
+        {
+            "name": "Restart: 3-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=4-1 actual=4-1"
+        },
+        {
+            "name": "Restart: 4-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=4-1 actual=4-1"
+        },
+        {
+            "name": "Restart: 4-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=4-1 actual=4-1"
+        },
+        {
+            "name": "Restart: 4-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=4-1 actual=4-1"
+        },
+        {
+            "name": "Restart: 4-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=5-1 actual=5-1"
+        },
+        {
+            "name": "Restart: 5-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=5-1 actual=5-1"
+        },
+        {
+            "name": "Restart: 5-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=5-1 actual=5-1"
+        },
+        {
+            "name": "Restart: 5-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 5-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=5-1 actual=5-1"
+        },
+        {
+            "name": "Restart: 5-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=6-1 actual=6-1"
+        },
+        {
+            "name": "Restart: 6-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=6-1 actual=6-1"
+        },
+        {
+            "name": "Restart: 6-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=6-1 actual=6-1"
+        },
+        {
+            "name": "Restart: 6-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 6-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=6-1 actual=6-1"
+        },
+        {
+            "name": "Restart: 6-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=7-1 actual=7-1"
+        },
+        {
+            "name": "Restart: 7-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=7-1 actual=7-1"
+        },
+        {
+            "name": "Restart: 7-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=7-1 actual=7-1"
+        },
+        {
+            "name": "Restart: 7-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=7-1 actual=7-1"
+        },
+        {
+            "name": "Restart: 7-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=8-1 actual=8-1"
+        },
+        {
+            "name": "Restart: 8-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=8-1 actual=8-1"
+        },
+        {
+            "name": "Restart: 8-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=8-1 actual=8-1"
+        },
+        {
+            "name": "Restart: 8-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=8-1 actual=8-1"
+        },
+        {
+            "name": "Restart: 8-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-1-1 actual=J-1-1"
+        },
+        {
+            "name": "Restart: J-1-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-1-1 actual=J-1-1"
+        },
+        {
+            "name": "Restart: J-1-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-1-1 actual=J-1-1"
+        },
+        {
+            "name": "Restart: J-1-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-1-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-1-1 actual=J-1-1"
+        },
+        {
+            "name": "Restart: J-1-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-2-1 actual=J-2-1"
+        },
+        {
+            "name": "Restart: J-2-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-2-1 actual=J-2-1"
+        },
+        {
+            "name": "Restart: J-2-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-2-1 actual=J-2-1"
+        },
+        {
+            "name": "Restart: J-2-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-2-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-2-1 actual=J-2-1"
+        },
+        {
+            "name": "Restart: J-2-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-3-1 actual=J-3-1"
+        },
+        {
+            "name": "Restart: J-3-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-3-1 actual=J-3-1"
+        },
+        {
+            "name": "Restart: J-3-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-3-1 actual=J-3-1"
+        },
+        {
+            "name": "Restart: J-3-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-3-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-3-1 actual=J-3-1"
+        },
+        {
+            "name": "Restart: J-3-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-4-1 actual=J-4-1"
+        },
+        {
+            "name": "Restart: J-4-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-4-1 actual=J-4-1"
+        },
+        {
+            "name": "Restart: J-4-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-4-1 actual=J-4-1"
+        },
+        {
+            "name": "Restart: J-4-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-4-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-4-1 actual=J-4-1"
+        },
+        {
+            "name": "Restart: J-4-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-5-1 actual=J-5-1"
+        },
+        {
+            "name": "Restart: J-5-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-5-1 actual=J-5-1"
+        },
+        {
+            "name": "Restart: J-5-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-5-1 actual=J-5-1"
+        },
+        {
+            "name": "Restart: J-5-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-5-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-5-1 actual=J-5-1"
+        },
+        {
+            "name": "Restart: J-5-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-6-1 actual=J-6-1"
+        },
+        {
+            "name": "Restart: J-6-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-6-1 actual=J-6-1"
+        },
+        {
+            "name": "Restart: J-6-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-6-1 actual=J-6-1"
+        },
+        {
+            "name": "Restart: J-6-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-6-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-6-1 actual=J-6-1"
+        },
+        {
+            "name": "Restart: J-6-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-7-1 actual=J-7-1"
+        },
+        {
+            "name": "Restart: J-7-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-7-1 actual=J-7-1"
+        },
+        {
+            "name": "Restart: J-7-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-7-1 actual=J-7-1"
+        },
+        {
+            "name": "Restart: J-7-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-7-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-7-1 actual=J-7-1"
+        },
+        {
+            "name": "Restart: J-7-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-1 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-1 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-8-1 actual=J-8-1"
+        },
+        {
+            "name": "Restart: J-8-1 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-2 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-2 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-8-1 actual=J-8-1"
+        },
+        {
+            "name": "Restart: J-8-2 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-3 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-3 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-8-1 actual=J-8-1"
+        },
+        {
+            "name": "Restart: J-8-3 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-4 last life exposes play again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-4 play again restarts current world",
+            "pass": true,
+            "detail": "expected=J-8-1 actual=J-8-1"
+        },
+        {
+            "name": "Restart: J-8-4 play again resets run totals",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 8-4 victory replay still starts campaign",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: J-8-4 victory replay still starts campaign",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: cat replay unchanged",
+            "pass": true,
+            "detail": ""
+        },
+        {
             "name": "Restart: UI glyph 立",
             "pass": true,
             "detail": ""
@@ -15889,6 +16904,176 @@
             "name": "Maze: retry chain leg=2 size=3 responsive=False",
             "pass": true,
             "detail": "x=3685.188 y=79.78125 trace=Section 2 at 3696"
+        },
+        {
+            "name": "Japanese maze: J-3-4 gate 512 walkable correct lane",
+            "pass": true,
+            "detail": "x=512 feet=0 expected=0 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-3-4 gate 1024 walkable correct lane",
+            "pass": true,
+            "detail": "x=1024 feet=0 expected=0 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-3-4 gate 1792 walkable correct lane",
+            "pass": true,
+            "detail": "x=1792 feet=112 expected=112 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-3-4 gate 2048 walkable correct lane",
+            "pass": true,
+            "detail": "x=2048 feet=128 expected=128 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-6-4 gate 512 walkable correct lane",
+            "pass": true,
+            "detail": "x=512 feet=0 expected=0 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-6-4 gate 1280 walkable correct lane",
+            "pass": true,
+            "detail": "x=1280 feet=128 expected=128 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-6-4 gate 1536 walkable correct lane",
+            "pass": true,
+            "detail": "x=1536 feet=0 expected=0 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-6-4 gate 2304 walkable correct lane",
+            "pass": true,
+            "detail": "x=2304 feet=0 expected=0 correct=1"
+        },
+        {
+            "name": "Japanese maze: J-8-4 forbidden passage loops",
+            "pass": true,
+            "detail": "x=224"
+        },
+        {
+            "name": "Japanese maze: J-8-4 gate 2560 walkable correct lane",
+            "pass": true,
+            "detail": "x=2560 feet=0 expected=0 correct=0"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 512 size=1",
+            "pass": true,
+            "detail": "return=40,96"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 1024 size=1",
+            "pass": true,
+            "detail": "return=225,48"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 1792 size=1",
+            "pass": true,
+            "detail": "return=993,48"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 2048 size=1",
+            "pass": true,
+            "detail": "return=1233,48"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 512 size=2",
+            "pass": true,
+            "detail": "return=40,96"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 1024 size=2",
+            "pass": true,
+            "detail": "return=225,48"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 1792 size=2",
+            "pass": true,
+            "detail": "return=993,32"
+        },
+        {
+            "name": "Japanese maze: J-3-4 retry 2048 size=2",
+            "pass": true,
+            "detail": "return=1233,32"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 512 size=1",
+            "pass": true,
+            "detail": "return=40,96"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 1280 size=1",
+            "pass": true,
+            "detail": "return=481,64"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 1536 size=1",
+            "pass": true,
+            "detail": "return=737,48"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 2304 size=1",
+            "pass": true,
+            "detail": "return=1505,64"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 512 size=2",
+            "pass": true,
+            "detail": "return=40,96"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 1280 size=2",
+            "pass": true,
+            "detail": "return=481,64"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 1536 size=2",
+            "pass": true,
+            "detail": "return=737,48"
+        },
+        {
+            "name": "Japanese maze: J-6-4 retry 2304 size=2",
+            "pass": true,
+            "detail": "return=1505,64"
+        },
+        {
+            "name": "Japanese maze: J-8-4 retry 1024 size=1",
+            "pass": true,
+            "detail": "return=225,48"
+        },
+        {
+            "name": "Japanese maze: J-8-4 retry 2560 size=1",
+            "pass": true,
+            "detail": "return=1761,176"
+        },
+        {
+            "name": "Japanese maze: J-8-4 retry 1024 size=2",
+            "pass": true,
+            "detail": "return=225,48"
+        },
+        {
+            "name": "Japanese maze: J-8-4 retry 2560 size=2",
+            "pass": true,
+            "detail": "return=1761,176"
+        },
+        {
+            "name": "Japanese maze: 8-4 second pipe uses reference page seven",
+            "pass": true,
+            "detail": "destination=0:1850,32"
+        },
+        {
+            "name": "Japanese maze: 8-4 corrected pipe transports through normal input",
+            "pass": true,
+            "detail": "location=2 position=1850,32"
+        },
+        {
+            "name": "Japanese maze: failed second pair retains completed first pair",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Japanese maze: failed pair clears both counters",
+            "pass": true,
+            "detail": ""
         },
         {
             "name": "Menus: title starts on start button",
@@ -26993,7 +28178,7 @@
         {
             "name": "Stability: 2-2 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=0 actors=101"
+            "detail": "deaths=0 actors=102"
         },
         {
             "name": "Stability: 2-3 1200 mixed-input frames",
@@ -27093,7 +28278,7 @@
         {
             "name": "Stability: 7-2 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=0 actors=106"
+            "detail": "deaths=0 actors=107"
         },
         {
             "name": "Stability: 7-3 1200 mixed-input frames",
@@ -27138,7 +28323,7 @@
         {
             "name": "Stability: J-1-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=6 actors=900"
+            "detail": "deaths=6 actors=906"
         },
         {
             "name": "Stability: J-1-4 1200 mixed-input frames",
@@ -27178,7 +28363,7 @@
         {
             "name": "Stability: J-3-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=2 actors=1044"
+            "detail": "deaths=2 actors=1048"
         },
         {
             "name": "Stability: J-3-4 1200 mixed-input frames",
@@ -27198,7 +28383,7 @@
         {
             "name": "Stability: J-4-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=6 actors=819"
+            "detail": "deaths=6 actors=823"
         },
         {
             "name": "Stability: J-4-4 1200 mixed-input frames",
@@ -27218,7 +28403,7 @@
         {
             "name": "Stability: J-5-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=5 actors=1025"
+            "detail": "deaths=5 actors=1029"
         },
         {
             "name": "Stability: J-5-4 1200 mixed-input frames",
@@ -27258,7 +28443,7 @@
         {
             "name": "Stability: J-7-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=6 actors=949"
+            "detail": "deaths=6 actors=951"
         },
         {
             "name": "Stability: J-7-4 1200 mixed-input frames",
@@ -27278,7 +28463,7 @@
         {
             "name": "Stability: J-8-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=3 actors=1105"
+            "detail": "deaths=3 actors=1107"
         },
         {
             "name": "Stability: J-8-4 1200 mixed-input frames",

@@ -71,6 +71,7 @@ public static class MarioValidation
             game.RunPlatformAudit(Check);
             game.RunSpringAudit(Check);
             game.RunMazeAudit(Check);
+            game.RunJapaneseMazeAudit(Check);
             game.RunMenuAudit(Check);
             game.RunFinishAudioAudit(Check);
             game.RunCastleEntryAudit(Check);
