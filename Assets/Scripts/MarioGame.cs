@@ -128,7 +128,7 @@ namespace Mario
             StopSyobon();
             level=Levels.FirstOrDefault(l=>l.id==id)??throw new ArgumentException("Unknown level "+id);
             menuCampaign=level.Japanese?1:0;
-            if(resetTimer){timeLeft=level.timeLimit;timerFrames=0;checkpointX=0;checkpointLocation=0;star=invulnerable=0;}
+            if(resetTimer){timeLeft=level.timeLimit;timerFrames=0;checkpointX=0;checkpointLocation=CourseRespawnLocation();star=invulnerable=0;}
             menuRestart=false;powerFreeze=0;accumulator=0;queuedInput=default;
             LoadLocation(destination);phase=GamePhase.Playing;phaseFrames=0;
         }
@@ -297,7 +297,7 @@ namespace Mario
             player.X=Mathf.Max(player.X,cameraX+1);
             ConstrainSwimmingSurface();
             if(player.Y<-64){if(area.exit>=0)LoadLocation(area.exit);else Die();return;}
-            if(location==0&&Stage!=4&&player.X>areaWidth*.52f&&checkpointX==0&&player.grounded){checkpointX=player.X;checkpointLocation=location;}
+            if(location==checkpointLocation&&Stage!=4&&player.X>areaWidth*.52f&&checkpointX==0&&player.grounded){checkpointX=player.X;checkpointLocation=location;}
             for(int i=0;i<actors.Count;i++)
             {
                 var a=actors[i];if(!a.alive||a.data.type=="Platform")continue;

@@ -51,6 +51,32 @@ namespace Mario
                 Check("normal level loading retains power",power==3);
                 PauseGame();RequestRestart();LoadLevel(id);Check("new level clears stale confirmation",!menuRestart&&phase==GamePhase.Playing);
             }
+            foreach(string id in new[]{"1-2","2-2","4-2","7-2"})
+            foreach(bool quick in new[]{true,false})
+            {
+                NewGame(id);
+                Check(id+" first entry retains pipe introduction",location==0&&autoWalk&&checkpointLocation==1&&checkpointX==0);
+                for(int f=0;f<400&&location==0&&phase==GamePhase.Playing;f++)Step(default);
+                Check(id+" introduction reaches playable area",location==1&&!autoWalk&&!inTransport);
+                score=700;coins=3;power=3;Die();
+                if(quick)HandleRestartInput(true,false,false,false);
+                else for(int f=0;f<151;f++)Step(default);
+                Check(id+" death skips introduction quick="+quick,phase==GamePhase.Playing&&location==1&&!autoWalk&&!inTransport,
+                    "location="+location+" phase="+phase);
+                Check(id+" in-course respawn preserves totals and costs one life",lives==StartingLives-1&&score==700&&coins==3&&power==1&&timeLeft==level.timeLimit);
+                // Exercise actual checkpoint acquisition in the playable area.
+                var floor=actors.Find(a=>a.Solid&&!a.data.hidden&&a.x+a.w>areaWidth*.6f&&a.x<areaWidth*.7f&&a.Top==0);
+                Check(id+" midpoint fixture has floor",floor!=null);
+                if(floor!=null){
+                    player.X=Mathf.Max(areaWidth*.6f,floor.x);player.Y=floor.Top;player.grounded=true;invulnerable=10000;
+                    Step(default);float savedX=checkpointX;
+                    Check(id+" playable area records midpoint",savedX>0&&checkpointLocation==1);
+                    Die();CompleteDeath();
+                    Check(id+" midpoint respawn stays inside",location==1&&player.X==savedX&&!autoWalk&&!inTransport&&(!area.underwater||player.Y+PlayerHeight<=176));
+                }
+            }
+            NewGame("1-2");LoadLocation(2);Die();CompleteDeath();
+            Check("bonus-room death returns to playable course entrance",location==1&&!autoWalk&&checkpointX==0);
             foreach(var course in Levels)
             {
                 NewGame(course.id);lives=1;score=800;coins=4;power=3;

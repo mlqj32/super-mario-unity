@@ -30,7 +30,7 @@ public static class MarioToyValidation
         Check("Idle touch preserves keyboard/gamepad",f.direction.x==1&&f.jump&&f.padConnected);
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
         var root=new GameObject("Toy validation");var game=root.AddComponent<MarioGame>();game.validationMode=true;game.Initialize();
-        try{game.RunMenuAudit(Check);}
+        try{game.RunSettingsAudit(Check);game.RunRestartAudit(Check);game.RunMenuAudit(Check);}
         finally{UnityEngine.Object.DestroyImmediate(root);}
         string result=$"MARIO_TOY_INPUT_{(failed==0?"PASS":"FAIL")} checks={results.Count} errors={failed}";
         results.Add(result);Directory.CreateDirectory("Validation");File.WriteAllLines("Validation/toy-input-checks.txt",results);Debug.Log(result);

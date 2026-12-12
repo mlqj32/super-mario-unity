@@ -39,6 +39,22 @@ namespace Mario
             return false;
         }
 
+        int CourseRespawnLocation()
+        {
+            // A Walking entry is only the automatic outdoor pipe introduction.
+            // Respawn at its in-course destination, never a later bonus/exit pipe.
+            var start=level.locations[0];
+            if(start.entry!="Walking")return 0;
+            foreach(var node in level.areas[start.area].nodes)
+            {
+                if(node.type!="PipeHorizontal"&&node.type!="PipeSideEntry")continue;
+                int destination=node.targetLocation;
+                if(string.IsNullOrEmpty(node.targetMap)&&destination>0&&destination<level.locations.Length&&
+                    level.locations[destination].entry!="Walking")return destination;
+            }
+            return 0;
+        }
+
         void CompleteDeath()
         {
             if(phase!=GamePhase.Dying)return;
@@ -50,6 +66,7 @@ namespace Mario
             timeLeft=level.timeLimit;timerFrames=0;
             LoadLocation(checkpointLocation);
             if(checkpointX>0){player.X=checkpointX;player.Y=176;cameraX=Mathf.Max(0,checkpointX-64);}
+            ConstrainSwimmingSurface();
             phase=GamePhase.Playing;UpdateCamera();RefreshVisuals();
         }
 

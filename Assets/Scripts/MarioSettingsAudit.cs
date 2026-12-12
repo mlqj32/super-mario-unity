@@ -26,7 +26,11 @@ namespace Mario
                 fillScreen=true;SaveSettings();ReadSettings();Check("explicit stretch choice survives reload",fillScreen);
                 foreach(string key in new[]{"aspectVersion","fill","volume","fullscreen","window","muted","autoRun"})PlayerPrefs.DeleteKey(settingsKey+key);
                 ReadSettings();Check("fresh install defaults to original ratio",!fillScreen);
-                Check("automatic running defaults off",!autoRun);
+#if UNITY_WEBGL
+                Check("Toy automatic running defaults on",autoRun);
+#else
+                Check("desktop automatic running defaults off",!autoRun);
+#endif
                 SetAutoRun(true);autoRun=false;ReadSettings();Check("automatic running on survives reload",autoRun);
                 SetAutoRun(false);autoRun=true;ReadSettings();Check("automatic running off survives reload",!autoRun);
                 foreach(char c in "自动加速开启关闭火")Check("automatic running glyph "+c,PixelLibrary.Glyph(c)!=null);

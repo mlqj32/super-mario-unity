@@ -1,8 +1,8 @@
 {
   "archive": "D:\\Unity\\project\\超级马里奥\\Builds\\超级马里奥Toy选关版.zip",
-  "zipBytes": 17852882,
-  "unpackedBytes": 37518522,
-  "sha256": "0fba489b25a09b819e77854dbe33a3243bca7c61bc9270b5949139e143eff376",
+  "zipBytes": 17853854,
+  "unpackedBytes": 37517468,
+  "sha256": "3fb5df577bb3c0fcfde25221fa55e0a17d6c8f48e235263adeabb29b1fd9a11b",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -10,7 +10,7 @@
     },
     {
       "path": "Build/Toy.data",
-      "bytes": 17082593
+      "bytes": 17083069
     },
     {
       "path": "Build/Toy.framework.js",
@@ -22,7 +22,7 @@
     },
     {
       "path": "Build/Toy.wasm",
-      "bytes": 19915061
+      "bytes": 19913531
     },
     {
       "path": "favicon.png",

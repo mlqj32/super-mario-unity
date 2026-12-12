@@ -29,7 +29,12 @@ namespace Mario
             fillScreen=PlayerPrefs.GetInt(settingsKey+"fill",0)!=0;
             desiredFullscreen=PlayerPrefs.GetInt(settingsKey+"fullscreen",1)!=0;
             windowPreset=Mathf.Clamp(PlayerPrefs.GetInt(settingsKey+"window",1),0,windowSizes.Length-1);
+#if UNITY_WEBGL
+            // Toy starts with automatic running; retain any saved user choice.
+            autoRun=PlayerPrefs.GetInt(settingsKey+"autoRun",1)!=0;
+#else
             autoRun=PlayerPrefs.GetInt(settingsKey+"autoRun",0)!=0;
+#endif
             ApplyVolume();
         }
         void SaveSettings()
