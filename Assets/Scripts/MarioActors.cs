@@ -8,6 +8,11 @@ namespace Mario
     {
         // Hammer Bros can backpedal while aiming; patrol velocity is not facing.
         int HammerBroDirection(Actor a)=>PlayerBounds.center.x>a.Bounds.center.x?1:-1;
+        void BounceFromStomp(Actor enemy,bool held)
+        {
+            CancelSpringRide();standing=null;ClearJumpAssist();
+            player.Y=enemy.Top;player.LaunchStomp(held);
+        }
         void TickActor(Actor a,Controls input,float oldPlayerY)
         {
             string t=a.data.type;a.age++;if(a.cooldown>0)a.cooldown--;if(a.coinTimer>0)a.coinTimer--;
@@ -239,14 +244,14 @@ namespace Mario
                     bool kick=Mathf.Abs(a.vx)<1;
                     a.vx=kick?(player.X+6<a.x+a.w/2?3.5f:-3.5f):0;
                     a.idleFrames=0;a.cooldown=12;if(kick){score+=400;ShowScore("400",a.x+a.w/2,a.Top);}
-                    if(stomp){ClearJumpAssist();player.Y=a.Top;player.vy256=768;player.grounded=false;}
+                    if(stomp)BounceFromStomp(a,input.jump);
                     Sound("Kick");
                 }
                 else if(TouchesDamage(a))Hurt();return;
             }
             if(stomp)
             {
-                ClearJumpAssist();player.Y=a.Top;player.vy256=input.jump?1024:768;player.grounded=false;a.cooldown=12;
+                BounceFromStomp(a,input.jump);a.cooldown=12;
                 if(t=="Koopa"&&(a.data.jumping||a.data.floating||a.data.action=="horizontal-flight")){score+=100;ShowScore("100",a.x+a.w/2,a.Top);a.data.jumping=a.data.floating=false;a.data.action=null;a.vx=-.5f;}
                 else if(t=="Koopa"||t=="Beetle"){score+=100;ShowScore("100",a.x+a.w/2,a.Top);a.data.type=t=="Koopa"?"Shell":"BeetleShell";a.h=16;a.vx=0;a.age=0;a.idleFrames=0;}
                 else Kill(a);Sound("Kick");

@@ -1,1 +1,1 @@
-MARIO_VALIDATION_PASS levels=64 areas=136 nodes=83609 checks=6020 failed=0
+MARIO_VALIDATION_PASS levels=64 areas=136 nodes=83609 checks=7159 failed=0

@@ -95,7 +95,76 @@ namespace Mario
             }
             ContactFixture();var coin=AuditActor("Coin",160,64);player.X=149;TickActor(coin,default,62);
             Check("coin pickup retains wider reach",coins==1&&!coin.alive);
+            RunStompBounceAudit(record);
             NewGame("1-1");
+        }
+        void RunStompBounceAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;
+            string[] targets={"Goomba","Koopa","Beetle","Shell","BeetleShell","BulletBill","HammerBro",
+                "Blooper","CheepCheep","Lakitu","jumping Koopa","floating Koopa","horizontal Koopa","moving Shell","moving BeetleShell"};
+            try
+            {
+                foreach(string target in targets)
+                foreach(int size in new[]{1,2,3})
+                foreach(bool responsive in new[]{false,true})
+                foreach(int holdTicks in new[]{0,4,90})
+                {
+                    EffectsArena();responsiveControls=responsive;power=size;
+                    string type=target.Substring(target.LastIndexOf(' ')+1);
+                    var enemy=AuditActor(type,160,64,type=="Koopa"||type=="HammerBro"?24:16);
+                    enemy.data.jumping=target=="jumping Koopa";enemy.data.floating=target=="floating Koopa";
+                    if(target=="horizontal Koopa")enemy.data.action="horizontal-flight";
+                    enemy.vx=target.StartsWith("moving ")?3.5f:0;enemy.vy=0;
+                    player.X=162;player.Y=enemy.Top+1;player.vx4096=0;player.vy256=-512;player.grounded=false;
+                    // Reproduce a real descent: the preceding jump has already been cut.
+                    // Both old origins and sprint/spring gravity must be irrelevant to the new bounce.
+                    player.jumpCut=true;player.jumpOrigin=player.y256+(size==2?100:-100)*256;
+                    player.jumpGravity=responsive?40:112;player.fallGravity=responsive?144:112;
+                    Step(new Controls{jump=holdTicks>0});
+                    string label=$"Stomp: {target} size={size} responsive={responsive} hold={holdTicks}";
+                    bool winged=target.EndsWith(" Koopa");
+                    bool transformed=winged?enemy.data.type=="Koopa"&&!enemy.data.jumping&&!enemy.data.floating&&enemy.data.action==null:
+                        type=="Koopa"?enemy.data.type=="Shell":type=="Beetle"?enemy.data.type=="BeetleShell":
+                        type=="Shell"||type=="BeetleShell"?Mathf.Abs(enemy.vx)==(target.StartsWith("moving ")?0:3.5f):enemy.state>=900;
+                    record(label+" contact",phase==GamePhase.Playing&&power==size&&player.vy256>0&&
+                        (target.StartsWith("moving ")?score==0:score>0)&&transformed,"");
+                    float start=player.Y,peak=start;int ticks=0;
+                    while(player.vy256>0&&ticks<90&&phase==GamePhase.Playing)
+                    {Step(new Controls{horizontal=1,run=true,jump=ticks<holdTicks});peak=Mathf.Max(peak,player.Y);ticks++;}
+                    float rise=peak-start;
+                    bool height=holdTicks==90?rise>=50:holdTicks==4?rise>=20&&rise<45:rise>=8&&rise<20;
+                    record(label+" full bounce arc",height&&phase==GamePhase.Playing&&power==size,"rise="+rise+" ticks="+ticks);
+                    int falling=player.vy256;Step(new Controls{horizontal=1,run=true,jump=true,jumpPressed=true});
+                    record(label+" no extra air jump",player.vy256<0&&player.vy256<=falling,"");
+                    // Remove the tested target after the measured arc; isolate landing/rejump
+                    // from another collision with its surviving shell or newly spawned attacks.
+                    foreach(var a in actors)if(a.IsEnemy)a.alive=false;
+                    for(int f=0;f<150&&!player.grounded&&phase==GamePhase.Playing;f++)Step(new Controls{horizontal=1,run=true});
+                    bool landed=player.grounded;Step(new Controls{jump=true,jumpPressed=true});
+                    record(label+" landing can jump again",landed&&phase==GamePhase.Playing&&player.vy256>0&&!player.grounded,"");
+                }
+                foreach(bool responsive in new[]{false,true})
+                {
+                    EffectsArena();responsiveControls=responsive;
+                    var turtle=AuditActor("Koopa",160,64,24);turtle.data.floating=true;
+                    player.X=162;player.Y=turtle.Top+1;player.vy256=-512;player.grounded=false;player.jumpCut=true;
+                    int hits=0,previousScore=0;float start=player.Y,peak=start;bool highArcs=true;
+                    for(int f=0;f<360&&hits<3&&phase==GamePhase.Playing;f++)
+                    {
+                        float delta=turtle.x+2-player.X;
+                        Step(new Controls{horizontal=Mathf.Abs(delta)>1?Math.Sign(delta):0,jump=true});
+                        peak=Mathf.Max(peak,player.Y);
+                        if(score==previousScore)continue;
+                        if(hits>0)highArcs&=peak-start>=50;
+                        hits++;previousScore=score;start=peak=player.Y;
+                    }
+                    record("Stomp: continuous wing removal / shell / kick responsive="+responsive,
+                        hits==3&&score==600&&phase==GamePhase.Playing&&power==1&&highArcs,
+                        "hits="+hits+" score="+score+" highArcs="+highArcs);
+                }
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
         }
         IEnumerator ContactSmoke(string output)
         {

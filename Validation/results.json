@@ -11596,7 +11596,7 @@
             "detail": ""
         },
         {
-            "name": "Settings: automatic running defaults off",
+            "name": "Settings: Toy automatic running defaults on",
             "pass": true,
             "detail": ""
         },
@@ -14577,6 +14577,291 @@
         },
         {
             "name": "Restart: new level clears stale confirmation",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 death skips introduction quick=True",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 1-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 death skips introduction quick=False",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 1-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 1-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 death skips introduction quick=True",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 2-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 death skips introduction quick=False",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 2-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 2-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 death skips introduction quick=True",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 4-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 death skips introduction quick=False",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 4-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 4-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 death skips introduction quick=True",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 7-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 first entry retains pipe introduction",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 introduction reaches playable area",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 death skips introduction quick=False",
+            "pass": true,
+            "detail": "location=1 phase=Playing"
+        },
+        {
+            "name": "Restart: 7-2 in-course respawn preserves totals and costs one life",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 midpoint fixture has floor",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 playable area records midpoint",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: 7-2 midpoint respawn stays inside",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Restart: bonus-room death returns to playable course entrance",
             "pass": true,
             "detail": ""
         },
@@ -27736,6 +28021,5416 @@
             "detail": ""
         },
         {
+            "name": "Stomp: Goomba size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Goomba size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Koopa size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Beetle size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Shell size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BeetleShell size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: BulletBill size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: HammerBro size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Blooper size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: CheepCheep size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: Lakitu size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: jumping Koopa size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: floating Koopa size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: horizontal Koopa size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving Shell size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=1 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=2 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=False hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=0 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=0 full bounce arc",
+            "pass": true,
+            "detail": "rise=11.8125 ticks=7"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=0 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=0 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=4 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=4 full bounce arc",
+            "pass": true,
+            "detail": "rise=31 ticks=12"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=4 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=4 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=90 contact",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=90 full bounce arc",
+            "pass": true,
+            "detail": "rise=66 ticks=32"
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=90 no extra air jump",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: moving BeetleShell size=3 responsive=True hold=90 landing can jump again",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Stomp: continuous wing removal / shell / kick responsive=False",
+            "pass": true,
+            "detail": "hits=3 score=600 highArcs=True"
+        },
+        {
+            "name": "Stomp: continuous wing removal / shell / kick responsive=True",
+            "pass": true,
+            "detail": "hits=3 score=600 highArcs=True"
+        },
+        {
             "name": "Boundary: Playing pause input suspends simulation",
             "pass": true,
             "detail": ""
@@ -28198,7 +33893,7 @@
         {
             "name": "Stability: 3-2 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=0 actors=192"
+            "detail": "deaths=0 actors=193"
         },
         {
             "name": "Stability: 3-3 1200 mixed-input frames",
@@ -28218,12 +33913,12 @@
         {
             "name": "Stability: 4-2 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=4 actors=820"
+            "detail": "deaths=3 actors=820"
         },
         {
             "name": "Stability: 4-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=3 actors=209"
+            "detail": "deaths=2 actors=201"
         },
         {
             "name": "Stability: 4-4 1200 mixed-input frames",
@@ -28243,7 +33938,7 @@
         {
             "name": "Stability: 5-3 1200 mixed-input frames",
             "pass": true,
-            "detail": "deaths=2 actors=208"
+            "detail": "deaths=4 actors=208"
         },
         {
             "name": "Stability: 5-4 1200 mixed-input frames",

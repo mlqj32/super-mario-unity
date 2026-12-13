@@ -1,0 +1,1083 @@
+PASS Stomp: Goomba size=1 responsive=False hold=0 contact
+PASS Stomp: Goomba size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Goomba size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Goomba size=1 responsive=False hold=4 contact
+PASS Stomp: Goomba size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Goomba size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Goomba size=1 responsive=False hold=90 contact
+PASS Stomp: Goomba size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Goomba size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Goomba size=1 responsive=True hold=0 contact
+PASS Stomp: Goomba size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Goomba size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Goomba size=1 responsive=True hold=4 contact
+PASS Stomp: Goomba size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Goomba size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Goomba size=1 responsive=True hold=90 contact
+PASS Stomp: Goomba size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Goomba size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Goomba size=2 responsive=False hold=0 contact
+PASS Stomp: Goomba size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Goomba size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Goomba size=2 responsive=False hold=4 contact
+PASS Stomp: Goomba size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Goomba size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Goomba size=2 responsive=False hold=90 contact
+PASS Stomp: Goomba size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Goomba size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Goomba size=2 responsive=True hold=0 contact
+PASS Stomp: Goomba size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Goomba size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Goomba size=2 responsive=True hold=4 contact
+PASS Stomp: Goomba size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Goomba size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Goomba size=2 responsive=True hold=90 contact
+PASS Stomp: Goomba size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Goomba size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Goomba size=3 responsive=False hold=0 contact
+PASS Stomp: Goomba size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Goomba size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Goomba size=3 responsive=False hold=4 contact
+PASS Stomp: Goomba size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Goomba size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Goomba size=3 responsive=False hold=90 contact
+PASS Stomp: Goomba size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Goomba size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Goomba size=3 responsive=True hold=0 contact
+PASS Stomp: Goomba size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Goomba size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Goomba size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Goomba size=3 responsive=True hold=4 contact
+PASS Stomp: Goomba size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Goomba size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Goomba size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Goomba size=3 responsive=True hold=90 contact
+PASS Stomp: Goomba size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Goomba size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Goomba size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: Koopa size=1 responsive=False hold=0 contact
+PASS Stomp: Koopa size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Koopa size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Koopa size=1 responsive=False hold=4 contact
+PASS Stomp: Koopa size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Koopa size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Koopa size=1 responsive=False hold=90 contact
+PASS Stomp: Koopa size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Koopa size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Koopa size=1 responsive=True hold=0 contact
+PASS Stomp: Koopa size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Koopa size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Koopa size=1 responsive=True hold=4 contact
+PASS Stomp: Koopa size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Koopa size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Koopa size=1 responsive=True hold=90 contact
+PASS Stomp: Koopa size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Koopa size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Koopa size=2 responsive=False hold=0 contact
+PASS Stomp: Koopa size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Koopa size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Koopa size=2 responsive=False hold=4 contact
+PASS Stomp: Koopa size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Koopa size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Koopa size=2 responsive=False hold=90 contact
+PASS Stomp: Koopa size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Koopa size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Koopa size=2 responsive=True hold=0 contact
+PASS Stomp: Koopa size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Koopa size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Koopa size=2 responsive=True hold=4 contact
+PASS Stomp: Koopa size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Koopa size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Koopa size=2 responsive=True hold=90 contact
+PASS Stomp: Koopa size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Koopa size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Koopa size=3 responsive=False hold=0 contact
+PASS Stomp: Koopa size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Koopa size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Koopa size=3 responsive=False hold=4 contact
+PASS Stomp: Koopa size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Koopa size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Koopa size=3 responsive=False hold=90 contact
+PASS Stomp: Koopa size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Koopa size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Koopa size=3 responsive=True hold=0 contact
+PASS Stomp: Koopa size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Koopa size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Koopa size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Koopa size=3 responsive=True hold=4 contact
+PASS Stomp: Koopa size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Koopa size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Koopa size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Koopa size=3 responsive=True hold=90 contact
+PASS Stomp: Koopa size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Koopa size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Koopa size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: Beetle size=1 responsive=False hold=0 contact
+PASS Stomp: Beetle size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Beetle size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Beetle size=1 responsive=False hold=4 contact
+PASS Stomp: Beetle size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Beetle size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Beetle size=1 responsive=False hold=90 contact
+PASS Stomp: Beetle size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Beetle size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Beetle size=1 responsive=True hold=0 contact
+PASS Stomp: Beetle size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Beetle size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Beetle size=1 responsive=True hold=4 contact
+PASS Stomp: Beetle size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Beetle size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Beetle size=1 responsive=True hold=90 contact
+PASS Stomp: Beetle size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Beetle size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Beetle size=2 responsive=False hold=0 contact
+PASS Stomp: Beetle size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Beetle size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Beetle size=2 responsive=False hold=4 contact
+PASS Stomp: Beetle size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Beetle size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Beetle size=2 responsive=False hold=90 contact
+PASS Stomp: Beetle size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Beetle size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Beetle size=2 responsive=True hold=0 contact
+PASS Stomp: Beetle size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Beetle size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Beetle size=2 responsive=True hold=4 contact
+PASS Stomp: Beetle size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Beetle size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Beetle size=2 responsive=True hold=90 contact
+PASS Stomp: Beetle size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Beetle size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Beetle size=3 responsive=False hold=0 contact
+PASS Stomp: Beetle size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Beetle size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Beetle size=3 responsive=False hold=4 contact
+PASS Stomp: Beetle size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Beetle size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Beetle size=3 responsive=False hold=90 contact
+PASS Stomp: Beetle size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Beetle size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Beetle size=3 responsive=True hold=0 contact
+PASS Stomp: Beetle size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Beetle size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Beetle size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Beetle size=3 responsive=True hold=4 contact
+PASS Stomp: Beetle size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Beetle size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Beetle size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Beetle size=3 responsive=True hold=90 contact
+PASS Stomp: Beetle size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Beetle size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Beetle size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: Shell size=1 responsive=False hold=0 contact
+PASS Stomp: Shell size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Shell size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Shell size=1 responsive=False hold=4 contact
+PASS Stomp: Shell size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Shell size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Shell size=1 responsive=False hold=90 contact
+PASS Stomp: Shell size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Shell size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Shell size=1 responsive=True hold=0 contact
+PASS Stomp: Shell size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Shell size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Shell size=1 responsive=True hold=4 contact
+PASS Stomp: Shell size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Shell size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Shell size=1 responsive=True hold=90 contact
+PASS Stomp: Shell size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Shell size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Shell size=2 responsive=False hold=0 contact
+PASS Stomp: Shell size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Shell size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Shell size=2 responsive=False hold=4 contact
+PASS Stomp: Shell size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Shell size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Shell size=2 responsive=False hold=90 contact
+PASS Stomp: Shell size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Shell size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Shell size=2 responsive=True hold=0 contact
+PASS Stomp: Shell size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Shell size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Shell size=2 responsive=True hold=4 contact
+PASS Stomp: Shell size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Shell size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Shell size=2 responsive=True hold=90 contact
+PASS Stomp: Shell size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Shell size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Shell size=3 responsive=False hold=0 contact
+PASS Stomp: Shell size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Shell size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Shell size=3 responsive=False hold=4 contact
+PASS Stomp: Shell size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Shell size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Shell size=3 responsive=False hold=90 contact
+PASS Stomp: Shell size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Shell size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Shell size=3 responsive=True hold=0 contact
+PASS Stomp: Shell size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Shell size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Shell size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Shell size=3 responsive=True hold=4 contact
+PASS Stomp: Shell size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Shell size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Shell size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Shell size=3 responsive=True hold=90 contact
+PASS Stomp: Shell size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Shell size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Shell size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=False hold=0 contact
+PASS Stomp: BeetleShell size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=False hold=4 contact
+PASS Stomp: BeetleShell size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=False hold=90 contact
+PASS Stomp: BeetleShell size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=True hold=0 contact
+PASS Stomp: BeetleShell size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=True hold=4 contact
+PASS Stomp: BeetleShell size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: BeetleShell size=1 responsive=True hold=90 contact
+PASS Stomp: BeetleShell size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: BeetleShell size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=False hold=0 contact
+PASS Stomp: BeetleShell size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=False hold=4 contact
+PASS Stomp: BeetleShell size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=False hold=90 contact
+PASS Stomp: BeetleShell size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=True hold=0 contact
+PASS Stomp: BeetleShell size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=True hold=4 contact
+PASS Stomp: BeetleShell size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: BeetleShell size=2 responsive=True hold=90 contact
+PASS Stomp: BeetleShell size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: BeetleShell size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=False hold=0 contact
+PASS Stomp: BeetleShell size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=False hold=4 contact
+PASS Stomp: BeetleShell size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=False hold=90 contact
+PASS Stomp: BeetleShell size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=True hold=0 contact
+PASS Stomp: BeetleShell size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BeetleShell size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=True hold=4 contact
+PASS Stomp: BeetleShell size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BeetleShell size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: BeetleShell size=3 responsive=True hold=90 contact
+PASS Stomp: BeetleShell size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BeetleShell size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: BeetleShell size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=False hold=0 contact
+PASS Stomp: BulletBill size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=False hold=4 contact
+PASS Stomp: BulletBill size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=False hold=90 contact
+PASS Stomp: BulletBill size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=True hold=0 contact
+PASS Stomp: BulletBill size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=True hold=4 contact
+PASS Stomp: BulletBill size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: BulletBill size=1 responsive=True hold=90 contact
+PASS Stomp: BulletBill size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: BulletBill size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=False hold=0 contact
+PASS Stomp: BulletBill size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=False hold=4 contact
+PASS Stomp: BulletBill size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=False hold=90 contact
+PASS Stomp: BulletBill size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=True hold=0 contact
+PASS Stomp: BulletBill size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=True hold=4 contact
+PASS Stomp: BulletBill size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: BulletBill size=2 responsive=True hold=90 contact
+PASS Stomp: BulletBill size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: BulletBill size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=False hold=0 contact
+PASS Stomp: BulletBill size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=False hold=4 contact
+PASS Stomp: BulletBill size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=False hold=90 contact
+PASS Stomp: BulletBill size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=True hold=0 contact
+PASS Stomp: BulletBill size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: BulletBill size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=True hold=4 contact
+PASS Stomp: BulletBill size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: BulletBill size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: BulletBill size=3 responsive=True hold=90 contact
+PASS Stomp: BulletBill size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: BulletBill size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: BulletBill size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=False hold=0 contact
+PASS Stomp: HammerBro size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=False hold=4 contact
+PASS Stomp: HammerBro size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=False hold=90 contact
+PASS Stomp: HammerBro size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=True hold=0 contact
+PASS Stomp: HammerBro size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=True hold=4 contact
+PASS Stomp: HammerBro size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: HammerBro size=1 responsive=True hold=90 contact
+PASS Stomp: HammerBro size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: HammerBro size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=False hold=0 contact
+PASS Stomp: HammerBro size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=False hold=4 contact
+PASS Stomp: HammerBro size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=False hold=90 contact
+PASS Stomp: HammerBro size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=True hold=0 contact
+PASS Stomp: HammerBro size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=True hold=4 contact
+PASS Stomp: HammerBro size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: HammerBro size=2 responsive=True hold=90 contact
+PASS Stomp: HammerBro size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: HammerBro size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=False hold=0 contact
+PASS Stomp: HammerBro size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=False hold=4 contact
+PASS Stomp: HammerBro size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=False hold=90 contact
+PASS Stomp: HammerBro size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=True hold=0 contact
+PASS Stomp: HammerBro size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: HammerBro size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=True hold=4 contact
+PASS Stomp: HammerBro size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: HammerBro size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: HammerBro size=3 responsive=True hold=90 contact
+PASS Stomp: HammerBro size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: HammerBro size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: HammerBro size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: Blooper size=1 responsive=False hold=0 contact
+PASS Stomp: Blooper size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Blooper size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Blooper size=1 responsive=False hold=4 contact
+PASS Stomp: Blooper size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Blooper size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Blooper size=1 responsive=False hold=90 contact
+PASS Stomp: Blooper size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Blooper size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Blooper size=1 responsive=True hold=0 contact
+PASS Stomp: Blooper size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Blooper size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Blooper size=1 responsive=True hold=4 contact
+PASS Stomp: Blooper size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Blooper size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Blooper size=1 responsive=True hold=90 contact
+PASS Stomp: Blooper size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Blooper size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Blooper size=2 responsive=False hold=0 contact
+PASS Stomp: Blooper size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Blooper size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Blooper size=2 responsive=False hold=4 contact
+PASS Stomp: Blooper size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Blooper size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Blooper size=2 responsive=False hold=90 contact
+PASS Stomp: Blooper size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Blooper size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Blooper size=2 responsive=True hold=0 contact
+PASS Stomp: Blooper size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Blooper size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Blooper size=2 responsive=True hold=4 contact
+PASS Stomp: Blooper size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Blooper size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Blooper size=2 responsive=True hold=90 contact
+PASS Stomp: Blooper size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Blooper size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Blooper size=3 responsive=False hold=0 contact
+PASS Stomp: Blooper size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Blooper size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Blooper size=3 responsive=False hold=4 contact
+PASS Stomp: Blooper size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Blooper size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Blooper size=3 responsive=False hold=90 contact
+PASS Stomp: Blooper size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Blooper size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Blooper size=3 responsive=True hold=0 contact
+PASS Stomp: Blooper size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Blooper size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Blooper size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Blooper size=3 responsive=True hold=4 contact
+PASS Stomp: Blooper size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Blooper size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Blooper size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Blooper size=3 responsive=True hold=90 contact
+PASS Stomp: Blooper size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Blooper size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Blooper size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=False hold=0 contact
+PASS Stomp: CheepCheep size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=False hold=4 contact
+PASS Stomp: CheepCheep size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=False hold=90 contact
+PASS Stomp: CheepCheep size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=True hold=0 contact
+PASS Stomp: CheepCheep size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=True hold=4 contact
+PASS Stomp: CheepCheep size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: CheepCheep size=1 responsive=True hold=90 contact
+PASS Stomp: CheepCheep size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: CheepCheep size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=False hold=0 contact
+PASS Stomp: CheepCheep size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=False hold=4 contact
+PASS Stomp: CheepCheep size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=False hold=90 contact
+PASS Stomp: CheepCheep size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=True hold=0 contact
+PASS Stomp: CheepCheep size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=True hold=4 contact
+PASS Stomp: CheepCheep size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: CheepCheep size=2 responsive=True hold=90 contact
+PASS Stomp: CheepCheep size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: CheepCheep size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=False hold=0 contact
+PASS Stomp: CheepCheep size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=False hold=4 contact
+PASS Stomp: CheepCheep size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=False hold=90 contact
+PASS Stomp: CheepCheep size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=True hold=0 contact
+PASS Stomp: CheepCheep size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: CheepCheep size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=True hold=4 contact
+PASS Stomp: CheepCheep size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: CheepCheep size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: CheepCheep size=3 responsive=True hold=90 contact
+PASS Stomp: CheepCheep size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: CheepCheep size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: CheepCheep size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=False hold=0 contact
+PASS Stomp: Lakitu size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=False hold=4 contact
+PASS Stomp: Lakitu size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=False hold=90 contact
+PASS Stomp: Lakitu size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=True hold=0 contact
+PASS Stomp: Lakitu size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=True hold=4 contact
+PASS Stomp: Lakitu size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: Lakitu size=1 responsive=True hold=90 contact
+PASS Stomp: Lakitu size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: Lakitu size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=False hold=0 contact
+PASS Stomp: Lakitu size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=False hold=4 contact
+PASS Stomp: Lakitu size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=False hold=90 contact
+PASS Stomp: Lakitu size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=True hold=0 contact
+PASS Stomp: Lakitu size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=True hold=4 contact
+PASS Stomp: Lakitu size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: Lakitu size=2 responsive=True hold=90 contact
+PASS Stomp: Lakitu size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: Lakitu size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=False hold=0 contact
+PASS Stomp: Lakitu size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=False hold=4 contact
+PASS Stomp: Lakitu size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=False hold=90 contact
+PASS Stomp: Lakitu size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=True hold=0 contact
+PASS Stomp: Lakitu size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: Lakitu size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=True hold=4 contact
+PASS Stomp: Lakitu size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: Lakitu size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: Lakitu size=3 responsive=True hold=90 contact
+PASS Stomp: Lakitu size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: Lakitu size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: Lakitu size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=False hold=0 contact
+PASS Stomp: jumping Koopa size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=False hold=4 contact
+PASS Stomp: jumping Koopa size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=False hold=90 contact
+PASS Stomp: jumping Koopa size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=True hold=0 contact
+PASS Stomp: jumping Koopa size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=True hold=4 contact
+PASS Stomp: jumping Koopa size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=1 responsive=True hold=90 contact
+PASS Stomp: jumping Koopa size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=False hold=0 contact
+PASS Stomp: jumping Koopa size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=False hold=4 contact
+PASS Stomp: jumping Koopa size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=False hold=90 contact
+PASS Stomp: jumping Koopa size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=True hold=0 contact
+PASS Stomp: jumping Koopa size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=True hold=4 contact
+PASS Stomp: jumping Koopa size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=2 responsive=True hold=90 contact
+PASS Stomp: jumping Koopa size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=False hold=0 contact
+PASS Stomp: jumping Koopa size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=False hold=4 contact
+PASS Stomp: jumping Koopa size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=False hold=90 contact
+PASS Stomp: jumping Koopa size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=True hold=0 contact
+PASS Stomp: jumping Koopa size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: jumping Koopa size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=True hold=4 contact
+PASS Stomp: jumping Koopa size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: jumping Koopa size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: jumping Koopa size=3 responsive=True hold=90 contact
+PASS Stomp: jumping Koopa size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: jumping Koopa size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: jumping Koopa size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=False hold=0 contact
+PASS Stomp: floating Koopa size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=False hold=4 contact
+PASS Stomp: floating Koopa size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=False hold=90 contact
+PASS Stomp: floating Koopa size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=True hold=0 contact
+PASS Stomp: floating Koopa size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=True hold=4 contact
+PASS Stomp: floating Koopa size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: floating Koopa size=1 responsive=True hold=90 contact
+PASS Stomp: floating Koopa size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: floating Koopa size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=False hold=0 contact
+PASS Stomp: floating Koopa size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=False hold=4 contact
+PASS Stomp: floating Koopa size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=False hold=90 contact
+PASS Stomp: floating Koopa size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=True hold=0 contact
+PASS Stomp: floating Koopa size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=True hold=4 contact
+PASS Stomp: floating Koopa size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: floating Koopa size=2 responsive=True hold=90 contact
+PASS Stomp: floating Koopa size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: floating Koopa size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=False hold=0 contact
+PASS Stomp: floating Koopa size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=False hold=4 contact
+PASS Stomp: floating Koopa size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=False hold=90 contact
+PASS Stomp: floating Koopa size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=True hold=0 contact
+PASS Stomp: floating Koopa size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: floating Koopa size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=True hold=4 contact
+PASS Stomp: floating Koopa size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: floating Koopa size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: floating Koopa size=3 responsive=True hold=90 contact
+PASS Stomp: floating Koopa size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: floating Koopa size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: floating Koopa size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=0 contact
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=4 contact
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=90 contact
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=0 contact
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=4 contact
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=90 contact
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=0 contact
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=4 contact
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=90 contact
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=0 contact
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=4 contact
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=90 contact
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=0 contact
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=4 contact
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=90 contact
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=0 contact
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=4 contact
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=90 contact
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: horizontal Koopa size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=False hold=0 contact
+PASS Stomp: moving Shell size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=False hold=4 contact
+PASS Stomp: moving Shell size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=False hold=90 contact
+PASS Stomp: moving Shell size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=True hold=0 contact
+PASS Stomp: moving Shell size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=True hold=4 contact
+PASS Stomp: moving Shell size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: moving Shell size=1 responsive=True hold=90 contact
+PASS Stomp: moving Shell size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: moving Shell size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=False hold=0 contact
+PASS Stomp: moving Shell size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=False hold=4 contact
+PASS Stomp: moving Shell size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=False hold=90 contact
+PASS Stomp: moving Shell size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=True hold=0 contact
+PASS Stomp: moving Shell size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=True hold=4 contact
+PASS Stomp: moving Shell size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: moving Shell size=2 responsive=True hold=90 contact
+PASS Stomp: moving Shell size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: moving Shell size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=False hold=0 contact
+PASS Stomp: moving Shell size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=False hold=4 contact
+PASS Stomp: moving Shell size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=False hold=90 contact
+PASS Stomp: moving Shell size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=True hold=0 contact
+PASS Stomp: moving Shell size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving Shell size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=True hold=4 contact
+PASS Stomp: moving Shell size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving Shell size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: moving Shell size=3 responsive=True hold=90 contact
+PASS Stomp: moving Shell size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving Shell size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: moving Shell size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=0 contact
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=4 contact
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=90 contact
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=False hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=0 contact
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=4 contact
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=90 contact
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=1 responsive=True hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=0 contact
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=4 contact
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=90 contact
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=False hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=0 contact
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=4 contact
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=90 contact
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=2 responsive=True hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=0 contact
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=4 contact
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=90 contact
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=False hold=90 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=0 contact
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=0 full bounce arc rise=11.8125 ticks=7
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=0 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=0 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=4 contact
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=4 full bounce arc rise=31 ticks=12
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=4 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=4 landing can jump again
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=90 contact
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=90 full bounce arc rise=66 ticks=32
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=90 no extra air jump
+PASS Stomp: moving BeetleShell size=3 responsive=True hold=90 landing can jump again
+PASS Stomp: continuous wing removal / shell / kick responsive=False hits=3 score=600 highArcs=True
+PASS Stomp: continuous wing removal / shell / kick responsive=True hits=3 score=600 highArcs=True
+MARIO_STOMP_PASS checks=1082 errors=0

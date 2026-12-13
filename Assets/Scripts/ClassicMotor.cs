@@ -25,6 +25,13 @@ namespace Mario
         public float Y { get => y256 / 256f; set => y256 = (int)Math.Round(value * 256); }
         public float VX => (vx4096 >> 8) / 16f;
         public float VY => vy256 / 256f;
+        public void LaunchStomp(bool held)
+        {
+            // A stomp starts a new jump arc, independent of the previous fall,
+            // sprint or spring launch. Holding jump sustains the rebound.
+            vy256=held?1024:768;jumpGravity=32;fallGravity=112;
+            jumpOrigin=y256;jumpCut=false;grounded=false;
+        }
         public void LaunchSpring(bool boosted)
         {
             // Red spring reference forces: 7px normal, 12px boosted, gravity 0x70.
