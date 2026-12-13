@@ -9,6 +9,53 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        public void RunCastleSceneryAudit(Action<string,bool,string> record)
+        {
+            void Check(string n,bool p,string d="")=>record("Castle scenery: "+n,p,d);
+            foreach(var course in Levels)
+            {
+                NewGame(course.id);RefreshVisuals();
+                var castles=actors.Where(a=>a.data.group=="Scenery"&&(a.data.type.StartsWith("Castle")||a.data.type=="BrickPlain"||a.data.type=="BrickHalf")).ToArray();
+                if(castles.Length==0)continue;
+                Check(course.id+" masonry above distant scenery and below player",castles.All(a=>
+                    a.visual.GetComponentsInChildren<SpriteRenderer>().All(r=>r.sortingOrder>-5&&r.sortingOrder<1)));
+            }
+            NewGame("6-2");cameraX=0;RefreshVisuals();
+            var door=actors.First(a=>a.data.type=="CastleDoor");
+            var hills=actors.Where(a=>a.data.type.StartsWith("Hill")).ToArray();
+            Color32[] Capture()
+            {
+                gameCamera.Render();var old=RenderTexture.active;RenderTexture.active=target;
+                var image=new Texture2D(256,240,TextureFormat.RGBA32,false);
+                image.ReadPixels(new Rect(0,0,256,240),0,0);image.Apply();
+                var pixels=image.GetPixels32();DestroyImmediate(image);RenderTexture.active=old;return pixels;
+            }
+            var actual=Capture();
+            foreach(var hill in hills)hill.visual.Hide(true);
+            var withoutHills=Capture();int mismatches=0,black=0;
+            var origin=gameCamera.WorldToScreenPoint(door.visual.transform.position);
+            for(int y=0;y<(int)door.h;y++)for(int x=0;x<(int)door.w;x++)
+            {
+                int index=(Mathf.RoundToInt(origin.y)+y)*256+Mathf.RoundToInt(origin.x)+x;
+                if(!actual[index].Equals(withoutHills[index]))mismatches++;
+                if(actual[index].r==0&&actual[index].g==0&&actual[index].b==0)black++;
+            }
+            Check("6-2 opaque castle door is unchanged by hills",mismatches==0&&black>0,"mismatches="+mismatches+" blackPixels="+black);
+            var baseOrigin=gameCamera.WorldToScreenPoint(Vector3.zero);int wallMismatches=0;
+            for(int y=0;y<40;y++)for(int x=0;x<80;x++)
+            {
+                int index=(Mathf.RoundToInt(baseOrigin.y)+y)*256+Mathf.RoundToInt(baseOrigin.x)+x;
+                if(!actual[index].Equals(withoutHills[index]))wallMismatches++;
+            }
+            Check("6-2 complete lower masonry is unchanged by hills",wallMismatches==0,"mismatches="+wallMismatches);
+            RefreshVisuals();gameCamera.Render();
+#if UNITY_EDITOR
+            var previous=RenderTexture.active;RenderTexture.active=target;
+            var shot=new Texture2D(256,240,TextureFormat.RGBA32,false);shot.ReadPixels(new Rect(0,0,256,240),0,0);shot.Apply();
+            Directory.CreateDirectory("Validation");File.WriteAllBytes("Validation/toy-castle-6-2.png",shot.EncodeToPNG());
+            DestroyImmediate(shot);RenderTexture.active=previous;
+#endif
+        }
         static int RunningCell(string signature)
         {
             string key=signature.Split('/')[0];

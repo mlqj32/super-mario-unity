@@ -6,7 +6,34 @@ namespace Mario
     public sealed partial class MarioGame
     {
         bool webTouchUI;
+        bool webStartupReady=true,webStartupBlocked;
+        int webStartupNeutralFrames;
+        void BeginWebStartup()
+        {
+            webStartupReady=false;webStartupBlocked=true;webStartupNeutralFrames=0;
+            ReturnToTitle();
+        }
+        // Read the loader state from Update after createUnityInstance resolves.
+        // A one-shot SendMessage can arrive before the scene's Awake. Loading
+        // clicks/keys must not confirm the title, even when the scene preview
+        // flag was accidentally saved by the editor's direct-play command.
+        public void WebReady()
+        {
+            if(webStartupReady)return;
+            ReturnToTitle();webStartupReady=true;webStartupNeutralFrames=0;
+        }
+        bool BlockWebStartupInput(MarioInputFrame input,bool pointerHeld,bool keyboardHeld)
+        {
+            if(!webStartupBlocked)return false;
+            bool busy=pointerHeld||keyboardHeld||input.padActivity||input.direction.sqrMagnitude>.1f||
+                input.jump||input.fire||input.accept||input.cancel||input.pause||input.courses||
+                input.skip||input.tab||input.campaign!=0||input.mute||input.fullscreen;
+            if(!webStartupReady||busy)webStartupNeutralFrames=0;
+            else if(++webStartupNeutralFrames>=2)webStartupBlocked=false;
+            return true;
+        }
 #if UNITY_WEBGL && !UNITY_EDITOR
+        [DllImport("__Internal")] static extern int MarioToyReady();
         [DllImport("__Internal")] static extern int MarioToyMobile();
         [DllImport("__Internal")] static extern int MarioToyHeld();
         [DllImport("__Internal")] static extern int MarioToyPressed();
@@ -35,6 +62,7 @@ namespace Mario
         void PublishWebState()
         {
 #if UNITY_WEBGL && !UNITY_EDITOR
+            if(!webStartupReady&&MarioToyReady()!=0)WebReady();
             webTouchUI=MarioToyMobile()!=0;
             MarioToyState(CurrentMenu==MenuPage.Death?2:CurrentMenu!=MenuPage.None?1:SyobonActive?3:0);
 #endif

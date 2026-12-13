@@ -8,6 +8,19 @@ PASS Short jump tap retained
 PASS Holding does not repeat menu confirm or fire
 PASS Return pause courses mute
 PASS Idle touch preserves keyboard/gamepad
+PASS Web startup: loading overrides direct scene start
+PASS Web startup: loading cannot start or advance simulation
+PASS Web startup: held loading input blocked
+PASS Web startup: held loading input blocked
+PASS Web startup: held loading input blocked
+PASS Web startup: loading pointer must release
+PASS Web startup: loading keyboard must release
+PASS Web startup: release frame is consumed
+PASS Web startup: neutral input unlocks title
+PASS Web startup: ready with no input stays on title
+PASS Web startup: title pause cannot start game
+PASS Web startup: fresh confirmation starts game
+PASS Web startup: duplicate readiness does not reset a game
 PASS Settings: old stretch preference migrates to original ratio
 PASS Settings: migration preserves volume and window settings
 PASS Settings: explicit stretch choice survives reload
@@ -451,6 +464,7 @@ PASS Restart: UI glyph 择
 PASS Restart: UI glyph 回
 PASS Restart: UI glyph 车
 PASS Menus: title starts on start button
+PASS Menus: title start/pause does not activate selection
 PASS Menus: keyboard down selects courses
 PASS Menus: keyboard opens course menu
 PASS Menus: course back returns to title
@@ -720,4 +734,30 @@ PASS Menus: pad selects Cat Mario 4
 PASS Menus: Cat Mario controller disconnect pauses
 PASS Menus: Cat Mario exit releases runtime
 PASS Menus: switching back to original restores Mario
-MARIO_TOY_INPUT_PASS checks=722 errors=0
+PASS Castle scenery: 1-1 masonry above distant scenery and below player
+PASS Castle scenery: 1-2 masonry above distant scenery and below player
+PASS Castle scenery: 1-3 masonry above distant scenery and below player
+PASS Castle scenery: 2-1 masonry above distant scenery and below player
+PASS Castle scenery: 2-2 masonry above distant scenery and below player
+PASS Castle scenery: 2-3 masonry above distant scenery and below player
+PASS Castle scenery: 3-1 masonry above distant scenery and below player
+PASS Castle scenery: 3-2 masonry above distant scenery and below player
+PASS Castle scenery: 3-3 masonry above distant scenery and below player
+PASS Castle scenery: 4-1 masonry above distant scenery and below player
+PASS Castle scenery: 4-2 masonry above distant scenery and below player
+PASS Castle scenery: 4-3 masonry above distant scenery and below player
+PASS Castle scenery: 5-1 masonry above distant scenery and below player
+PASS Castle scenery: 5-2 masonry above distant scenery and below player
+PASS Castle scenery: 5-3 masonry above distant scenery and below player
+PASS Castle scenery: 6-1 masonry above distant scenery and below player
+PASS Castle scenery: 6-2 masonry above distant scenery and below player
+PASS Castle scenery: 6-3 masonry above distant scenery and below player
+PASS Castle scenery: 7-1 masonry above distant scenery and below player
+PASS Castle scenery: 7-2 masonry above distant scenery and below player
+PASS Castle scenery: 7-3 masonry above distant scenery and below player
+PASS Castle scenery: 8-1 masonry above distant scenery and below player
+PASS Castle scenery: 8-2 masonry above distant scenery and below player
+PASS Castle scenery: 8-3 masonry above distant scenery and below player
+PASS Castle scenery: 6-2 opaque castle door is unchanged by hills mismatches=0 blackPixels=429
+PASS Castle scenery: 6-2 complete lower masonry is unchanged by hills mismatches=0
+MARIO_TOY_INPUT_PASS checks=762 errors=0

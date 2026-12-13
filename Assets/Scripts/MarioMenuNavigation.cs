@@ -145,6 +145,7 @@ namespace Mario
         }
         bool HandleMenuInput(MarioInputFrame input,float now)
         {
+            if(webStartupBlocked)return true;
             var page=CurrentMenu;
             var items=MenuItems();EnsureMenuFocus(items);
             if(page==MenuPage.None)
@@ -159,7 +160,7 @@ namespace Mario
             if(input.cancel){BackFromMenu();return true;}
             if(input.pause&&!input.accept)
             {
-                if(page==MenuPage.Title){ActivateMenuItem(items);return true;}
+                if(page==MenuPage.Title)return true;
                 if(page!=MenuPage.Restart&&page!=MenuPage.Exit){BackFromMenu();return true;}
             }
             if(input.courses&&(page==MenuPage.Title||page==MenuPage.Pause||page==MenuPage.End||page==MenuPage.Courses))

@@ -38,7 +38,7 @@ namespace Mario
             {
                 bool hover=item.rect.Contains(Event.current.mousePosition);
                 if(item.enabled&&hover&&(menuPointer||Event.current.type==EventType.MouseDown))FocusMenuItem(item.id);
-                bool enabled=GUI.enabled;GUI.enabled=item.enabled;
+                bool enabled=GUI.enabled;GUI.enabled=enabled&&item.enabled&&!webStartupBlocked;
                 if(item.id=="volume")
                 {
                     if(Button(new Rect(24,83,24,18),"-"))SetVolume(masterVolume-.05f);

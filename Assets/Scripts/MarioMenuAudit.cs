@@ -11,6 +11,38 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        public void RunWebStartupAudit(Action<string,bool,string> record)
+        {
+            void Check(string n,bool p)=>record("Web startup: "+n,p,"");
+            NewGame("1-1");BeginWebStartup();
+            Check("loading overrides direct scene start",phase==GamePhase.Title);
+            int timer=timeLeft;float x=player.X;
+            for(int i=0;i<120;i++)
+            {BlockWebStartupInput(default,false,false);HandleMenuInput(new MarioInputFrame{accept=true},i);Step(default);}
+            Check("loading cannot start or advance simulation",phase==GamePhase.Title&&timeLeft==timer&&player.X==x&&webStartupBlocked);
+            WebReady();
+            foreach(var input in new[]{new MarioInputFrame{accept=true,jump=true},new MarioInputFrame{pause=true},new MarioInputFrame{padActivity=true}})
+            {
+                for(int i=0;i<10;i++){BlockWebStartupInput(input,false,false);HandleMenuInput(input,i);}
+                Check("held loading input blocked",phase==GamePhase.Title&&webStartupBlocked);
+            }
+            for(int i=0;i<10;i++)BlockWebStartupInput(default,true,false);
+            Check("loading pointer must release",webStartupBlocked);
+            for(int i=0;i<10;i++)BlockWebStartupInput(default,false,true);
+            Check("loading keyboard must release",webStartupBlocked);
+            BlockWebStartupInput(default,false,false);
+            Check("release frame is consumed",webStartupBlocked);
+            BlockWebStartupInput(default,false,false);
+            Check("neutral input unlocks title",!webStartupBlocked&&phase==GamePhase.Title);
+            for(int i=0;i<120;i++){HandleMenuInput(default,i);Step(default);}
+            Check("ready with no input stays on title",phase==GamePhase.Title&&timeLeft==timer&&player.X==x);
+            HandleMenuInput(new MarioInputFrame{pause=true},121);
+            Check("title pause cannot start game",phase==GamePhase.Title);
+            menuFocus="start";HandleMenuInput(new MarioInputFrame{accept=true},122);
+            Check("fresh confirmation starts game",phase==GamePhase.Playing);
+            WebReady();Check("duplicate readiness does not reset a game",phase==GamePhase.Playing);
+            ReturnToTitle();
+        }
         // Virtual devices exercise the production input reader, not just menu
         // callbacks. Existing physical devices are preserved and restored.
         public void RunMenuAudit(Action<string,bool,string> record)
@@ -46,6 +78,7 @@ namespace Mario
                 }
                 void StartTitle(){NewGame("1-1");ReturnToTitle();focusPage=MenuPage.None;menuFocusMemory.Clear();Send();}
                 StartTitle();Check("title starts on start button",menuFocus=="start");
+                Pad(GamepadButton.Start);Check("title start/pause does not activate selection",phase==GamePhase.Title);
                 Press(Key.DownArrow);Check("keyboard down selects courses",menuFocus=="courses");
                 Press(Key.Enter);Check("keyboard opens course menu",CurrentMenu==MenuPage.Courses);
                 Press(Key.Escape);Check("course back returns to title",phase==GamePhase.Title&&menuFocus=="courses");

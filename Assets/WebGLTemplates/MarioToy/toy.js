@@ -62,6 +62,7 @@
   fullscreen.addEventListener('click',toggleFullscreen);
   document.addEventListener('keydown',event=>{if(event.code==='F11'||event.code==='Enter'&&event.altKey){event.preventDefault();toggleFullscreen();}});
   window.MarioToy={
+    get loaded(){return instance!==null;},
     get mobile(){return mobile;},
     held:()=>input.held(),consume:()=>input.consume(),
     setMode(next){if(next===mode)return;mode=next;
@@ -71,7 +72,11 @@
       document.querySelector('.jump').setAttribute('aria-label',jump);document.querySelector('.fire').setAttribute('aria-label',fire);
       document.getElementById('touch-hint').textContent=next===1?'方向选择 · A 确认 · B 返回':next===3?'方向移动自动加速 · A 跳跃 / 继续':'长按跳得更高 · 支持多指同时操作';
     },
-    ready(value){instance=value;document.getElementById('loading').hidden=true;clear();wake();},
+    ready(value){
+      if(instance)return;
+      clear();padPointers.clear();instance=value;
+      document.getElementById('loading').hidden=true;wake();
+    },
     fail(message){document.getElementById('loading').hidden=false;document.getElementById('status').textContent='加载失败：'+message;document.getElementById('retry').hidden=false;}
   };
   document.getElementById('retry').addEventListener('click',()=>location.reload());

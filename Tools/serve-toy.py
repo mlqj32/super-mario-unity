@@ -13,6 +13,9 @@ root=Path(__file__).resolve().parents[1]/'Builds'/'Toy'
 class Handler(SimpleHTTPRequestHandler):
     extensions_map={**SimpleHTTPRequestHandler.extensions_map,'.wasm':'application/wasm','.data':'application/octet-stream','.js':'application/javascript'}
     def __init__(self,*a,**kw):super().__init__(*a,directory=str(root),**kw)
+    def end_headers(self):
+        self.send_header('Cache-Control','no-store')
+        super().end_headers()
     def do_GET(self):
         mobile=self.path.startswith('/mobile/')
         if mobile:self.path=self.path[len('/mobile'):]

@@ -89,6 +89,9 @@ namespace Mario
             lives=StartingLives;
             level=startingLevel!=null?startingLevel:Levels[0]; LoadLevel(level.id,0,false);
             phase=startImmediately?GamePhase.Playing:GamePhase.Title;
+#if UNITY_WEBGL && !UNITY_EDITOR
+            BeginWebStartup();
+#endif
             if(phase==GamePhase.Title)music.Stop();
             RefreshVisuals();
         }
@@ -97,7 +100,10 @@ namespace Mario
             WindowsWindowPolicy.EnsureInstalled();
             if(validationMode || Error!=null)return;
             PublishWebState();
-            var input=ReadInputFrame();TrackInputDevice(input);
+            var input=ReadInputFrame();
+            if(BlockWebStartupInput(input,Input.GetMouseButton(0)||Input.touchCount>0,
+                UnityEngine.InputSystem.Keyboard.current?.anyKey.isPressed==true))return;
+            TrackInputDevice(input);
             if(input.fullscreen){SetDisplayMode(!Screen.fullScreen);ClearRestartInput();return;}
             if(input.mute)ToggleMute();
             Vector2 mouse=Input.mousePosition;
@@ -497,7 +503,7 @@ namespace Mario
                 a.visual.transform.localPosition=new Vector3(PixelWorldX(a.x)+(flip?a.w:0),Mathf.Round(a.y)+(bump?Mathf.Round(Mathf.Sin(a.state/12f*Mathf.PI)*4):0),0);
                 if(a.data.type=="CustomText"||a.data.type=="ScorePop"){a.visual.SetText(a.data.text,a.h,a.data.type=="ScorePop"?5:3);continue;}
                 if(!string.IsNullOrEmpty(a.data.spriteOverride))
-                {string file=a.data.spriteOverride;if(a.used)file=file.Substring(0,file.LastIndexOf('/')+1)+"c5";else if(file.EndsWith("/c0")||file.EndsWith("/c1")||file.EndsWith("/c2"))file+="-"+(frame/8%6);a.visual.SetTile(file,a.data.group=="Scenery"?-5:0,a.w,a.h,a.data.type=="ScaleRope");continue;}
+                {string file=a.data.spriteOverride;if(a.used)file=file.Substring(0,file.LastIndexOf('/')+1)+"c5";else if(file.EndsWith("/c0")||file.EndsWith("/c1")||file.EndsWith("/c2"))file+="-"+(frame/8%6);a.visual.SetTile(file,a.data.group=="Scenery"?SceneryOrder(a.data.type):0,a.w,a.h,a.data.type=="ScaleRope");continue;}
                 if(a.data.type=="PoisonMushroom")
                 {int palette=area.underwater?0:area.setting.Contains("Underworld")?2:area.setting.Contains("Castle")?3:1;a.visual.SetTile("JapanTiles/"+palette+"/poison",a.state<0?-1:1);continue;}
                 string group=a.data.group=="Effect"?"Character":a.data.group,type=a.data.type;
@@ -505,7 +511,7 @@ namespace Mario
                 // Actors must draw above terrain; equal sort orders allowed
                 // castle masonry to cover moving flames. Pipes stay in front
                 // so emerging plants/items remain properly occluded.
-                int order=group=="Scenery"?-5:type.StartsWith("Pipe")?2:group=="Character"?1:0;
+                int order=group=="Scenery"?SceneryOrder(type):type.StartsWith("Pipe")?2:group=="Character"?1:0;
                 // Japanese pipes are raw terrain tiles at order 0, not Pipe
                 // actors. Plants must sit behind solid terrain in both games,
                 // including the ground around short and inverted pipes.
@@ -538,6 +544,8 @@ namespace Mario
             playerVisual.Set("Character","Player",ps,phase==GamePhase.Dying?15:16,ph,1,flipP);
             UpdateCamera();
         }
+        // Castle masonry/doors cover distant hills but stay behind the player.
+        static int SceneryOrder(string type)=>type.StartsWith("Castle")||type=="BrickPlain"||type=="BrickHalf"?-4:-5;
         void OnDestroy(){StopSyobon();WindowsWindowPolicy.Shutdown();if(target!=null){if(gameCamera!=null)gameCamera.targetTexture=null;target.Release();DestroyImmediate(target);}}
     }
 }

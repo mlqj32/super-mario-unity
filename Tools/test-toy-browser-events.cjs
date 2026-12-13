@@ -18,7 +18,10 @@ function setup(navigator,width=1280,height=720){
   const viewport={width,height};
   const window=new Element(),context={window,document,navigator,ToyInput,matchMedia:query=>({matches:query==='(max-width: 600px)'?viewport.width<=600:query==='(max-width: 1024px) and (max-height: 500px)'?viewport.width<=1024&&viewport.height<=500:false}),setTimeout:()=>0,clearTimeout(){},location:{reload(){}}};
   vm.runInNewContext(fs.readFileSync(require.resolve('../Assets/WebGLTemplates/MarioToy/toy.js'),'utf8'),context);
-  return {api:window.MarioToy,ids,buttons,body,document,window,viewport,button:bit=>buttons.find(button=>button.dataset.bit===bit)};
+  const bridge={};
+  vm.runInNewContext(fs.readFileSync(require.resolve('../Assets/Plugins/WebGL/MarioToy.jslib'),'utf8'),
+    {window,LibraryManager:{library:bridge},mergeInto:Object.assign});
+  return {api:window.MarioToy,bridge,ids,buttons,body,document,window,viewport,button:bit=>buttons.find(button=>button.dataset.bit===bit)};
 }
 const t=setup({userAgent:'Android Mobile',maxTouchPoints:5,platform:'Linux'});
 eq(t.ids['touch-controls'].hidden,false,'Phone shows gamepad');
@@ -59,7 +62,25 @@ eq(t.button(32).classes.has('pressed'),true,'Cat B still has pressed feedback');
 t.button(32).emit('pointerup',{pointerId:4});t.api.setMode(1);
 t.button(32).emit('pointerdown',{pointerId:5});eq(t.api.consume(),32,'Menu B returns');t.button(32).emit('pointerup',{pointerId:5});
 t.button(16).emit('pointerdown',{pointerId:6});t.button(16).emit('pointerup',{pointerId:6});eq(t.api.consume(),16,'Tap between engine frames reaches confirmation');
-let suspends=0;t.api.ready({SendMessage:(object,method)=>{eq(object,'Super Mario Bros. / Native Unity','Correct scene root');eq(method,'WebSuspend','Correct focus callback');suspends++;}});
+let suspends=0;
+eq(t.api.loaded,false,'Runtime waits for loader readiness');
+eq(t.bridge.MarioToyReady(),0,'Compiled bridge waits before load');
+t.button(16).emit('pointerdown',{pointerId:101});
+t.ids.dpad.emit('pointerdown',{pointerId:102,clientX:148,clientY:78});
+t.api.ready({SendMessage:(object,method)=>{
+  eq(object,'Super Mario Bros. / Native Unity','Correct scene root');
+  eq(method,'WebSuspend','Correct focus callback');suspends++;
+}});
+eq(t.api.loaded,true,'Loader readiness remains available for a late scene Awake');
+eq(t.bridge.MarioToyReady(),1,'Late scene reads persistent readiness through compiled bridge');
+eq(t.bridge.MarioToyReady(),1,'Readiness is not consumed by an earlier frame');
+eq(t.api.held(),0,'Loader clears held input before readiness');
+eq(t.api.consume(),0,'Loader drops loading confirmation edges');
+eq(t.ids.loading.hidden,true,'Ready exposes game');
+t.api.ready({SendMessage:()=>assert.fail('Duplicate ready must not replace/reset runtime')});
+eq(t.api.loaded,true,'Duplicate readiness is ignored');
+t.ids.dpad.emit('pointermove',{pointerId:102,clientX:148,clientY:78});
+eq(t.api.held(),0,'Loading direction pointer cannot reactivate on drag');
 t.button(16).emit('pointerdown',{pointerId:7});t.document.hidden=true;t.document.emit('visibilitychange');
 eq(t.api.held(),0,'Hidden page releases all input');eq(t.api.consume(),0,'Hidden page drops stale edges');eq(suspends,1,'Hidden page pauses simulation');
 t.ids.dpad.emit('pointerdown',{pointerId:9,clientX:148,clientY:78});t.window.emit('resize');
