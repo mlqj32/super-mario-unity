@@ -10,6 +10,9 @@
 @media(max-width:600px){.brand{gap:7px}.brand-icon{width:30px;height:30px}.brand-name{font-size:12px}.brand-edition{display:block;margin-top:3px;font-size:10px;letter-spacing:1.1px}.brand small{display:none!important}}
 
 /* Mobile is a game surface, not a second app shell inside Toy's own chrome. */
+/* Vector arrows bypass platform emoji fonts and inherit pressed-state colors. */
+#dpad button{display:grid;place-items:center;padding:0}
+#dpad svg{display:block;width:22px;height:22px;fill:currentColor;pointer-events:none}
 #touch-controls,#touch-controls *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;touch-action:none}
 #touch-controls button>*{pointer-events:none}
 body.mobile{background:#0a0d17}
