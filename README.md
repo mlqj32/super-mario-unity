@@ -4,6 +4,7 @@ Unity **6000.3.15f1**。工程根目录就是本文件所在目录，可通过 U
 
 ## 开始运行
 
+- Android：安装 `Builds/Android/超级马里奥选关版.apk`。横屏运行，提供多点触控方向键、A 跳跃／确认、B 加速／开火／返回，以及选关、暂停；默认自动加速，不主动调用震动。需安装 Unity Android Build Support（SDK、NDK、OpenJDK）。当前项目路径含中文，请关闭该项目的 Unity 编辑器后运行 `Tools/build-android.ps1`，它通过临时英文目录映射构建，结束后移除映射；英文路径也可使用菜单 **Mario → Build Android APK**。
 - **超级马里奥Toy选关版**：上传 `Builds/超级马里奥Toy选关版.zip`，ZIP 根目录直接包含 `index.html`。作品图标使用 `Builds/超级马里奥Toy选关版-图标.png`（512×512 像素手柄）。手机／平板自动显示带按压反馈的虚拟手柄，电脑保留键盘与手柄操作。构建、操作和验收范围见 [Toy 版说明](Validation/toy-release.md)。
 - **本地试玩 Toy 版**：双击工程根目录 `启动超级马里奥Toy选关版.cmd`，会自动启动本地 HTTP 服务并打开游戏；试玩时保持启动窗口开启。不要直接双击 `index.html`。
 
@@ -114,6 +115,8 @@ Unity **6000.3.15f1**。工程根目录就是本文件所在目录，可通过 U
 - `results.json` 记录最近一次 Unity 检查；最新显示设置的实际 Windows 验证与截图见 [`Validation/display-settings.md`](Validation/display-settings.md)，既有运动参考说明见 [`Validation/README.md`](Validation/README.md)。
 
 ## 当前精度边界
+
+密室、藤蔓和跳关的专项修复与验收范围见 [通道核查](Validation/passages.md)。包括 4-2 镜头越界导致无法返回 8 号管道、初代 3-1／5-2 藤蔓目的地遗漏、日版传送指令前读范围不足及传送后卡入地形。人物常用姿势改由原版 CHR 数据重建，工具为 `Tools/import-player-frames.py`。
 
 初代 4-4 的路线为第一段上层、第二段最底层。已修正第一段断口后的错误路线判定；复现过程和 54 项回归范围见 [`Validation/maze-4-4-fix.md`](Validation/maze-4-4-fix.md)。
 

@@ -101,6 +101,7 @@ namespace Mario
             if(validationMode || Error!=null)return;
             PublishWebState();
             var input=ReadInputFrame();
+            ReadAndroidInput(ref input);
             if(BlockWebStartupInput(input,Input.GetMouseButton(0)||Input.touchCount>0,
                 UnityEngine.InputSystem.Keyboard.current?.anyKey.isPressed==true))return;
             TrackInputDevice(input);
@@ -174,6 +175,7 @@ namespace Mario
             var entrance=actors.FirstOrDefault(a=>a.data.entrance==index);
             if(entrance!=null){player.X=entrance.x+10;player.Y=entrance.Top;}
             ConstrainSwimmingSurface();
+            if(loc.positioned)ResolvePositionedEntrance();
             autoWalk=loc.entry=="Walking";
             cameraX=Mathf.Max(0,player.X-64);
             gameCamera.backgroundColor=!area.underwater&&(area.setting.Contains("Underworld")||area.setting.Contains("Castle")||area.setting.Contains("Night"))?Color.black:new Color32(92,148,252,255);
@@ -209,7 +211,9 @@ namespace Mario
             if(n.type=="CheepCheep")a.vx=-.5f;
             if(n.type=="BulletBill"&&a.vx==0)a.vx=-1.5f;
             var go=new GameObject(n.type);go.transform.SetParent(stageRoot,false);a.visual=go.AddComponent<PixelVisual>();
-            actors.Add(a);if(n.group!="Character"&&n.group!="Effect")areaWidth=Mathf.Max(areaWidth,a.x+a.w);
+            // Decorative cloud patterns intentionally extend beyond the map.
+            // Including them pushes the one-way camera past the left warp pipe.
+            actors.Add(a);if(n.group!="Character"&&n.group!="Effect"&&n.group!="Scenery")areaWidth=Mathf.Max(areaWidth,a.x+a.w);
             return a;
         }
         public void Step(Controls input)
@@ -342,6 +346,26 @@ namespace Mario
             if(player.vy256>0)player.vy256=0;
         }
         bool SolidOverlaps(Rect r) => actors.Any(a=>a.alive&&a.Solid&&!a.Platform&&!a.data.hidden&&r.Overlaps(a.Bounds));
+        void ResolvePositionedEntrance()
+        {
+            if(!SolidOverlaps(PlayerBounds))return;
+            float x=player.X,y=player.Y;
+            // Imported pipe caps may face down; their top is inside the shaft.
+            // Exit below that cap. Narrow drop shafts can also clip the 12px
+            // hitbox by a few pixels: try a small sideways correction next.
+            for(int drop=1;drop<=64;drop++)
+            {
+                player.Y=y-drop;
+                if(player.Y>=-16&&!SolidOverlaps(PlayerBounds))return;
+            }
+            player.Y=y;
+            for(int shift=1;shift<=32;shift++)foreach(int direction in new[]{-1,1})
+            {
+                player.X=x+shift*direction;
+                if(player.X>=0&&player.X+12<=areaWidth&&!SolidOverlaps(PlayerBounds))return;
+            }
+            player.X=x;player.Y=y;
+        }
         void MovePlayer(float oldX,float oldY,Controls input)
         {
             float targetY=player.Y;player.Y=oldY;

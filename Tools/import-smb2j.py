@@ -237,10 +237,10 @@ def convert_course(world,stage,pointer):
         a=areas[area_ids[p]]
         warpobj=next((o for o in r['objects'] if o['row']==13 and o['code']==0x45),None)
         for port in allports[p]:
-            # 8-4's second pipe uses a row-$0e command 128px ahead.
-            # The NES enemy parser reads it at the screen's leading edge;
-            # a 48px association incorrectly reuses the earlier water route.
-            route_lead=128 if world==8 and p==0x67 else 48
+            # The NES enemy parser reads ahead at the screen's leading edge.
+            # A 48px association misses bonus-room exits (e.g. x=204 ->
+            # command x=272) and reuses old routes at later room boundaries.
+            route_lead=128
             routes_here=[e for e in routes if e['x']<=port['x']+route_lead]
             if warpobj and port['x']>=warpobj['x']-256:
                 dest=3 if world==1 and p>>5==1 else 2 if world==1 and p==0x40 else 4 if world==1 else 1 if world==3 else 6 if world==5 and p==0x2b else 8 if world==5 and p>>5==1 else 7 if world==5 else 5
@@ -251,7 +251,9 @@ def convert_course(world,stage,pointer):
             a['nodes'].append(port)
         for n in a['nodes']:
             if n.get('contents')=='Vine':
-                candidates=[e for e in routes if e['x']<=n['x']+48]
+                # Vine exits consume the enemy parser's screen-leading route,
+                # up to 128px ahead (3-1/4-1's sky commands are after the vine).
+                candidates=[e for e in routes if e['x']<=n['x']+128]
                 if candidates:
                     route=candidates[-1];n['targetLocation']=location(route['code']&127,route['extra']&31)
         if r['header'][1]>>6==3 and routes:

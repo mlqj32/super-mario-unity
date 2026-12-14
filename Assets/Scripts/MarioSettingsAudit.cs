@@ -26,7 +26,7 @@ namespace Mario
                 fillScreen=true;SaveSettings();ReadSettings();Check("explicit stretch choice survives reload",fillScreen);
                 foreach(string key in new[]{"aspectVersion","fill","volume","fullscreen","window","muted","autoRun"})PlayerPrefs.DeleteKey(settingsKey+key);
                 ReadSettings();Check("fresh install defaults to original ratio",!fillScreen);
-#if UNITY_WEBGL
+#if UNITY_WEBGL || UNITY_ANDROID
                 Check("Toy automatic running defaults on",autoRun);
 #else
                 Check("desktop automatic running defaults off",!autoRun);

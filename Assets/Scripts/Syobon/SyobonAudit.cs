@@ -88,7 +88,59 @@ namespace Mario.Syobon
             Start(1);stagedate[0][900]=123;stc=0;zxon=0;Step(default);
             Check("reload clears cells outside new map",stagedate[0][900]==0);
             AuditDialogs(record,output);
+            AuditPassages(record);
             Start(1);
+        }
+        void AuditPassages(Action<string,bool,string> record)
+        {
+            foreach(var key in new[]{(1,0),(2,0),(2,1),(2,2),(3,0),(3,1),(3,5),(4,0)})
+            {
+                void Load(){Start(key.Item1);stc=key.Item2;zxon=0;Step(default);}
+                Load();
+                var pipes=Enumerable.Range(0,smax).Where(i=>stype[i]==40||stype[i]==50)
+                    .Select(i=>(i,stype[i],sxtype[i])).ToArray();
+                foreach(var pipe in pipes)
+                {
+                    Load();int i=pipe.Item1;bool side=pipe.Item2==40;
+                    // Stage two's first pipe is guarded until its adjacent
+                    // block is hit. Preserve that original trap prerequisite.
+                    if(key==(2,0)&&i==0)
+                    {
+                        int block=Array.FindIndex(ttype,t=>t==114);
+                        screenX=fzx=0;ma=ta[block];mb=tb[block]+3200;md=-1000;mzimen=0;
+                        for(int f=0;f<8;f++)Step(default);
+                        record("Syobon stage-two pipe prerequisite block",ttype[block]==3,"type="+ttype[block]);
+                    }
+                    screenX=fzx=enemyX[i]-18000;
+                    ma=side?18000-mnobia:18000+(sc[i]-mnobia)/2;
+                    mb=side?enemyY[i]+sd[i]-mnobib:enemyY[i]-mnobib;
+                    mc=md=0;mzimen=1;mtype=0;
+                    for(int f=0;f<8&&mtype==0;f++)Step(new KeyState{horizontal=side?1:0,down=!side});
+                    bool activated=mtype==100;
+                    record("Syobon passage "+key+" pipe="+i+" subtype="+pipe.Item3+" input activates",activated,"mode="+mtype+" at="+ma+","+mb);
+                    if(!activated)continue;
+                    var history=new System.Text.StringBuilder();int lastType=mtype,lastArea=stc;bool transferred=false;
+                    for(int f=0;f<65;f++)
+                    {
+                        Step(default);
+                        if(mtype!=lastType||stc!=lastArea){history.Append($" [{f}: area={stc} mode={mtype} hp={mhp} fade={blacktm}]");lastType=mtype;lastArea=stc;}
+                        if(blackx==1&&blacktm==0&&mtype==0&&!Dead){transferred=true;break;}
+                    }
+                    // 0/2/5 are original lethal/trick pipes, not broken routes.
+                    if((!side&&pipe.Item3==1)||(side&&pipe.Item3==2))
+                        record("Syobon passage "+key+" pipe="+i+" exits animation alive",transferred,"stage="+stb+" area="+stc+" mode="+mtype+history);
+                }
+            }
+            Start(3);
+            int launch=Enumerable.Range(0,tmax).Where(i=>ttype[i]==117&&txtype[i]==0).DefaultIfEmpty(-1).First();
+            record("Syobon sky launch block exists",launch>=0,"");
+            if(launch>=0)
+            {
+                screenX=fzx=ta[launch]-18000;ma=18000;mb=tb[launch]+3200;md=-1000;mzimen=0;
+                for(int f=0;f<8&&mtype==0;f++)Step(default);
+                for(int f=0;f<160&&!(stc==5&&blacktm==0&&mtype==0)&&!Dead;f++)Step(default);
+                record("Syobon launch reaches sky room alive",stc==5&&mtype==0&&!Dead,"area="+stc+" mode="+mtype);
+            }
         }
         // Hit the real stage-two sign from below, then let its opening animation run.
         public bool OpenStageTwoHintForAudit()

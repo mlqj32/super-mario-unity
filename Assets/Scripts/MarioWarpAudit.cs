@@ -1,0 +1,117 @@
+using System;
+using System.Linq;
+using UnityEngine;
+
+namespace Mario
+{
+    public sealed partial class MarioGame
+    {
+        public void RunPassageAudit(Action<string,bool,string> check)
+        {
+            int passages=0,exits=0;
+            foreach(var course in Levels)
+            for(int ai=0;ai<course.areas.Length;ai++)
+            {
+                var sourceArea=course.areas[ai];
+                int entry=Array.FindIndex(course.locations,l=>l.area==ai);
+                if(entry<0){Debug.Log("PASSAGE_UNUSED_AREA "+course.id+"/"+ai+" exit="+sourceArea.exit);continue;}
+                foreach(var source in sourceArea.nodes.Where(n=>n.contents=="Vine"||
+                    (n.type.StartsWith("Pipe")&&(n.targetLocation>=0||!string.IsNullOrEmpty(n.targetMap)))))
+                foreach(int size in new[]{1,2,3})
+                {
+                    string name=course.id+" area="+ai+" "+source.type+" x="+source.x+" size="+size;
+                    if(source.type=="PipeEntry"&&sourceArea.nodes.Any(n=>n.group=="Solid"&&n.x==source.x&&n.y==source.y+16&&n.spriteOverride!=null&&n.spriteOverride.EndsWith("/14")))
+                    {if(size==1)check(name+" downward-facing outlet is not a top entrance",true,"");continue;}
+                    // Shared Japanese maps retain objects before a late entry.
+                    // The one-way screen makes these unused copies inaccessible.
+                    float earliest=course.locations.Where(l=>l.area==ai).Min(l=>l.x);
+                    if(source.x+source.width<earliest-64&&source.targetLocation<0&&string.IsNullOrEmpty(source.targetMap))
+                    {check(name+" unused shared-map vine is before every entry",true,"earliest="+earliest);continue;}
+                    passages++;
+                    bool valid=source.targetLocation>=0||!string.IsNullOrEmpty(source.targetMap);
+                    check(name+" has destination",valid,source.targetMap+"/"+source.targetLocation);
+                    if(!valid)continue;
+                    string expectedMap=string.IsNullOrEmpty(source.targetMap)?course.id:source.targetMap;
+                    int expectedLocation=Math.Max(0,source.targetLocation);
+                    var destination=Levels.FirstOrDefault(l=>l.id==expectedMap);
+                    if(destination==null||expectedLocation>=destination.locations.Length)
+                    {check(name+" valid destination",false,expectedMap+"/"+expectedLocation);continue;}
+                    power=size;LoadLevel(course.id,entry);invulnerable=10000;
+                    var actor=actors.First(a=>a.data.type==source.type&&a.x==source.x&&a.data.y==source.y);
+                    cameraX=Mathf.Max(0,source.x-96);bool arrived=false;
+                    trace=s=>{if(s=="Location "+expectedMap+"/"+expectedLocation)arrived=true;};
+                    if(source.contents=="Vine")
+                    {
+                        player.X=actor.x+2;player.Y=actor.y-PlayerHeight-.5f;player.vy256=768;player.grounded=false;
+                        for(int f=0;f<3;f++)Step(new Controls{jump=true});
+                        var vine=actors.FirstOrDefault(a=>a.data.type=="Vine");
+                        check(name+" head bump grows vine",vine!=null,"");
+                        if(vine!=null)
+                        {
+                            player.X=vine.x;player.Y=vine.y;player.vy256=0;
+                            for(int f=0;f<180&&!arrived&&phase==GamePhase.Playing;f++)Step(new Controls{up=true});
+                        }
+                    }
+                    else
+                    {
+                        bool side=source.type=="PipeHorizontal"||source.type=="PipeSideEntry";
+                        player.X=side?actor.x-12:actor.x+actor.w/2-6;
+                        player.Y=side?actor.y:actor.Top;player.grounded=true;player.vx4096=player.vy256=0;
+                        for(int f=0;f<90&&!arrived&&phase==GamePhase.Playing;f++)
+                            Step(new Controls{horizontal=side?1:0,down=!side});
+                    }
+                    trace=null;
+                    check(name+" input reaches destination",arrived,"actual="+level.id+"/"+location+" x="+player.X+" y="+player.Y+" phase="+phase);
+                    if(arrived)
+                    {
+                        // Falling entries may begin inside the ceiling tiles.
+                        // They must actually clear it, survive, and remain controllable.
+                        invulnerable=10000;
+                        for(int f=0;f<45&&phase==GamePhase.Playing&&SolidOverlaps(PlayerBounds);f++)Step(default);
+                        check(name+" arrival clears terrain and stays alive",phase==GamePhase.Playing&&!SolidOverlaps(PlayerBounds),"at="+player.X+","+player.Y+" phase="+phase+" destination="+level.id+"/"+location+" solids="+string.Join(";",actors.Where(a=>a.alive&&a.Solid&&!a.data.hidden&&PlayerBounds.Overlaps(a.Bounds)).Select(a=>a.data.type+":"+a.x+","+a.y+","+a.w+","+a.h)));
+                    }
+                }
+                if(sourceArea.exit>=0)
+                {
+                    exits++;LoadLevel(course.id,entry);player.X=40;player.Y=-70;player.vy256=-256;
+                    bool arrived=false;trace=s=>{if(s=="Location "+course.id+"/"+sourceArea.exit)arrived=true;};
+                    Step(default);trace=null;
+                    check(course.id+" area="+ai+" sky drop returns to main route",arrived,"location="+location);
+                    if(arrived)check(course.id+" sky return outside solid terrain",!SolidOverlaps(PlayerBounds),"at="+player.X+","+player.Y);
+                }
+            }
+            Debug.Log("MARIO_PASSAGE_COVERAGE entrances="+passages+" skyExits="+exits);
+        }
+        public void RunWarpAudit(Action<string,bool,string> check)
+        {
+            foreach(int size in new[]{1,2,3})foreach(int world in new[]{8,7,6})
+            {
+                NewGame("4-2");LoadLocation(5);power=size;
+                // Start on the final ledge. Walk off its right end, then return
+                // below it to the selected pipe using normal movement only.
+                player.X=784;player.Y=144;player.grounded=true;cameraX=672;
+                for(int f=0;f<150&&player.X<972;f++)Step(new Controls{horizontal=1});
+                for(int f=0;f<65;f++)Step(default);
+                float goal=world==8?810:world==7?874:938;
+                for(int f=0;f<500&&level.id=="4-2"&&phase==GamePhase.Playing;f++)
+                {
+                    bool hop=player.grounded&&player.X>goal+3;
+                    Step(new Controls{horizontal=player.X>goal+1?-1:player.X<goal-1?1:0,
+                        jump=hop||!player.grounded,jumpPressed=hop,down=Mathf.Abs(player.X-goal)<5});
+                }
+                check("4-2 ledge to W"+world+" size="+size,level.id==world+"-1",
+                    "level="+level.id+" x="+player.X+" y="+player.Y+" camera="+cameraX+" phase="+phase);
+            }
+            foreach(var course in Levels.Where(l=>!l.Japanese))
+            {
+                LoadLevel(course.id);
+                for(int i=0;i<course.locations.Length;i++)
+                {
+                    LoadLocation(i);
+                    if(area.sections.Length==0)check(course.id+"/"+i+" scenery does not extend camera",areaWidth<=area.width,
+                        "runtime="+areaWidth+" map="+area.width);
+                }
+            }
+        }
+    }
+}

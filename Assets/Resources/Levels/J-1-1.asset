@@ -25,6 +25,11 @@ MonoBehaviour:
     x: 40
     y: 160
     positioned: 1
+  - area: 0
+    entry: Positioned
+    x: 2618
+    y: 32
+    positioned: 1
   - area: 2
     entry: Positioned
     x: 2106
@@ -59763,7 +59768,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 2
+      targetLocation: 3
       movement: 
       action: 
       link: 
@@ -59802,7 +59807,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 2
+      targetLocation: 3
       movement: 
       action: 
       link: 
@@ -59810,6 +59815,14 @@ MonoBehaviour:
       contents: 
       targetMap: 
       text: 
+    - type: PipeSideEntry
+      group: Trigger
+      x: 204
+      y: 32
+      width: 8
+      height: 32
+      entrance: -1
+      targetLocation: 2
     sections: []
   - setting: Underworld
     exit: -1
@@ -69480,7 +69493,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 5
+      targetLocation: 6
       movement: 
       action: 
       link: 
@@ -115734,7 +115747,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 3
+      targetLocation: 4
       movement: 
       action: 
       link: 
@@ -115773,7 +115786,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 4
+      targetLocation: 5
       movement: 
       action: 
       link: 
@@ -191217,7 +191230,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 6
+      targetLocation: 7
       movement: 
       action: 
       link: 

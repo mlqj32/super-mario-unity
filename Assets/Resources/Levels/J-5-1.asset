@@ -35,6 +35,11 @@ MonoBehaviour:
     x: 1338
     y: 32
     positioned: 1
+  - area: 0
+    entry: Positioned
+    x: 1850
+    y: 32
+    positioned: 1
   - area: 1
     entry: Positioned
     x: 40
@@ -126760,7 +126765,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 3
+      targetLocation: 4
       movement: 
       action: 
       link: 
@@ -166741,7 +166746,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 4
+      targetLocation: 5
       movement: 
       action: 
       link: 
@@ -166751,7 +166756,7 @@ MonoBehaviour:
       text: 
     sections: []
   - setting: Overworld
-    exit: 5
+    exit: 6
     underwater: 0
     width: 2304
     nodes:

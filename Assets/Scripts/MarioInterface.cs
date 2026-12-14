@@ -140,6 +140,7 @@ namespace Mario
                 }
             }
             GUI.matrix=old;
+            DrawAndroidControls();
         }
     }
 }

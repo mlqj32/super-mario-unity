@@ -20,15 +20,15 @@ MonoBehaviour:
     x: 40
     y: 160
     positioned: 1
-  - area: 1
-    entry: Positioned
-    x: 40
-    y: 16
-    positioned: 1
   - area: 2
     entry: Positioned
     x: 314
     y: 32
+    positioned: 1
+  - area: 1
+    entry: Positioned
+    x: 40
+    y: 16
     positioned: 1
   areas:
   - setting: Underworld
@@ -31384,7 +31384,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 1
+      targetLocation: 2
       movement: 
       action: 
       link: 
@@ -74401,7 +74401,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 2
+      targetLocation: 1
       movement: 
       action: 
       link: 

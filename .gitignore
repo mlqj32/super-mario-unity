@@ -1,6 +1,7 @@
 /Library/
 /Temp/
 /Obj/
+/.utmp/
 /Logs/
 /UserSettings/
 /_zcode_tmp/

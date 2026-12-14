@@ -8351,7 +8351,7 @@
           "fail": 0,
           "entrance": -1,
           "contents": "Vine",
-          "targetLocation": -1,
+          "targetLocation": 4,
           "targetMap": "",
           "text": ""
         },

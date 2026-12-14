@@ -27,7 +27,7 @@ function node(r){const d=defaults[r.thing]||{}, n={type:r.thing,group:r.groupTyp
  n.section=r.section||0;n.pass=r.pass||0;n.fail=r.fail||0;
  n.entrance=Number.isInteger(r.entrance)?r.entrance:-1;
  let c=r.contents===undefined?d.contents:r.contents;n.contents=Array.isArray(c)?c[0]:c||'';
- let t=Array.isArray(c)?c[1]?.transport:r.transport;
+ let t=Array.isArray(c)?(c[1]?.transport??(c[0]==='Vine'?c[1]?.entrance:undefined)):r.transport;
  n.targetLocation=Number.isInteger(t)?t:(t&&Number.isInteger(t.location)?t.location:-1);n.targetMap=t&&typeof t==='object'?t.map||'':'';
  n.text=(r.texts||[]).map(t=>t.text||'').join('\n');
  return n;
@@ -71,5 +71,6 @@ function walk(v,key=[]){if(v.raw){entries.push({key:key.join(' '),layout:'single
 walk(resolve(lib));fs.writeFileSync(path.join(out,'SpriteCatalog.json'),JSON.stringify({entries},null,2));
 // Preserve the original CHR coin animation rather than the reference's pink alias palette.
 require('child_process').execFileSync('python',[path.join(root,'Tools','import-coin-frames.py')],{stdio:'inherit'});
+require('child_process').execFileSync('python',[path.join(root,'Tools','import-player-frames.py')],{stdio:'inherit'});
 fs.writeFileSync(path.join(root,'_zcode_tmp','import-report.json'),JSON.stringify({levels:32,areas:areaCount,nodes:nodeCount,sprites:count,types:[...types].sort()},null,2));
 console.log(JSON.stringify({levels:32,areas:areaCount,nodes:nodeCount,sprites:count,types:[...types].sort()}));

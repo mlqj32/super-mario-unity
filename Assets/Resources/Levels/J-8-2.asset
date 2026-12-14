@@ -76721,4 +76721,12 @@ MonoBehaviour:
       contents: 
       targetMap: 
       text: 
+    - type: PipeEntry
+      group: Trigger
+      x: 960
+      y: 80
+      width: 32
+      height: 16
+      entrance: -1
+      targetLocation: 3
     sections: []

@@ -35,6 +35,11 @@ MonoBehaviour:
     x: 3642
     y: 32
     positioned: 1
+  - area: 0
+    entry: Positioned
+    x: 1338
+    y: 32
+    positioned: 1
   - area: 1
     entry: Positioned
     x: 970
@@ -64243,7 +64248,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 2
+      targetLocation: 3
       movement: 
       action: 
       link: 
@@ -64438,7 +64443,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 3
+      targetLocation: 4
       movement: 
       action: 
       link: 
@@ -119824,7 +119829,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 4
+      targetLocation: 5
       movement: 
       action: 
       link: 
@@ -119863,7 +119868,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: 5
+      targetLocation: 6
       movement: 
       action: 
       link: 

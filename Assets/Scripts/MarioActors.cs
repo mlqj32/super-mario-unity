@@ -23,7 +23,7 @@ namespace Mario
             {a.y+=a.vy;a.vy-=.3f;if(a.age>=32){a.data.type="ScorePop";a.data.text="200";a.x-=8;a.w=24;a.h=8;a.age=0;}return;}
             if(t=="ScorePop"){a.y+=.5f;if(a.age>=30)a.alive=false;return;}
             if(t=="PipeEntry")
-            {if(input.down&&Mathf.Abs(player.Y-a.Top)<2&&Mathf.Abs(player.X+6-a.x-16)<8)BeginTransport(a,Vector2.down*.5f);return;}
+            {if(input.down&&Mathf.Abs(player.Y-a.Top)<2&&Mathf.Abs(player.X+6-a.x-16)<8&&!SolidOverlaps(PlayerBounds))BeginTransport(a,Vector2.down*.5f);return;}
             if(t=="PipeSideEntry")
             {if(input.horizontal>0&&player.X+12>=a.x&&player.X<a.x+a.w&&player.Y<a.Top&&player.Y+PlayerHeight>a.y)BeginTransport(a,Vector2.right*.5f);return;}
             if(t=="BowserFireStart"&&a.age%110==0)
@@ -80,6 +80,12 @@ namespace Mario
             if(t=="SectionDecider"&&!a.triggered&&player.X+12>=a.x){ExpandSection(a,sectionPassed?a.data.pass:a.data.fail);return;}
             if(t=="SectionPass"&&PlayerBounds.Overlaps(a.Bounds))sectionPassed=true;
             if(t=="SectionFail"&&PlayerBounds.Overlaps(a.Bounds))sectionPassed=false;
+            if(a.data.action=="activateWarpWorld"&&!a.triggered&&PlayerBounds.Overlaps(a.Bounds))
+            {
+                a.triggered=true;
+                foreach(var member in actors.Where(b=>b.data.link==a.data.link))
+                    if(member.data.type=="Piranha")member.alive=false;
+            }
             if(t=="CheepsStart"&&player.X>=a.x)cheeps=true;
             if(t=="CheepsStop"&&player.X>=a.x)cheeps=false;
             if(t=="BulletBillsStart"&&player.X>=a.x)bills=true;
