@@ -153,6 +153,61 @@ namespace Mario
             }
             finally{responsiveControls=original;NewGame("1-1");}
         }
+        public void RunSpringDriftAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;int count=0;
+            try
+            {
+                responsiveControls=true;
+                foreach(var course in Levels.Where(l=>l.Japanese&&new[]{2,3,7}.Contains(l.World)))
+                for(int ai=0;ai<course.areas.Length;ai++)
+                foreach(var source in course.areas[ai].nodes.Where(n=>n.type=="Springboard"))
+                foreach(int form in new[]{1,2,3})
+                {
+                    count++;power=form;LoadLevel(course.id,Array.FindIndex(course.locations,l=>l.area==ai));invulnerable=10000;
+                    var spring=actors.First(a=>a.data.type=="Springboard"&&a.x==source.x&&a.data.y==source.y);
+                    foreach(var enemy in actors.Where(a=>a.IsEnemy))enemy.alive=false;
+                    cameraX=Mathf.Max(0,spring.x-96);player.X=spring.x+2;player.Y=spring.Top+1;
+                    player.grounded=false;player.vx4096=0;player.vy256=-512;standing=null;ClearJumpAssist();
+                    for(int f=0;f<25&&player.VY<=0;f++)Step(new Controls{jump=true});
+                    bool launched=player.VY>31;
+                    for(int f=0;f<48;f++)Step(new Controls{horizontal=1,run=true});
+                    for(int f=0;f<12;f++)Step(new Controls{run=true});
+                    float stoppedX=player.X,maxDrift=0;
+                    for(int f=0;f<400&&phase==GamePhase.Playing&&!player.grounded;f++)
+                    {Step(new Controls{run=true});maxDrift=Mathf.Max(maxDrift,Mathf.Abs(player.X-stoppedX));}
+                    string label=course.id+" x="+source.x+" form="+form;
+                    record("Spring drift: release stops horizontal travel "+label,launched&&maxDrift<.01f,
+                        "drift="+maxDrift+" vx="+player.VX+" y="+player.Y);
+                }
+                record("Spring drift: all green springs and forms",count==39,"cases="+count);
+                foreach(int form in new[]{1,2,3})
+                {
+                    NewGame("J-7-3");power=form;invulnerable=10000;
+                    player.X=738;player.Y=128;player.vx4096=player.vy256=0;player.grounded=true;cameraX=626;
+                    standing=null;ClearJumpAssist();
+                    for(int f=0;f<90;f++)Step(new Controls{run=true});
+                    record("Spring drift: first landing stays still form="+form,
+                        phase==GamePhase.Playing&&player.grounded&&player.X==738&&player.Y==128,
+                        "at="+player.X+","+player.Y);
+                    // The high ledge is inside the real wind zone. Counter-steering
+                    // must still move left, and releasing it must brake again.
+                    for(int f=0;f<18;f++)Step(new Controls{horizontal=-1,run=true});
+                    bool reversed=player.X<738&&player.vx4096<0;
+                    for(int f=0;f<12;f++)Step(new Controls{run=true});
+                    float stopped=player.X;
+                    for(int f=0;f<18&&phase==GamePhase.Playing;f++)Step(new Controls{run=true});
+                    record("Spring drift: counter-steer then release form="+form,
+                        reversed&&player.X==stopped&&player.vx4096==0,"x="+player.X+" stopped="+stopped);
+                }
+                // Keep the legacy movement profile's original wind behavior.
+                responsiveControls=false;NewGame("J-7-3");player.X=738;player.Y=128;
+                player.vx4096=player.vy256=0;player.grounded=true;cameraX=626;standing=null;ClearJumpAssist();
+                for(int f=0;f<16;f++)Step(default);
+                record("Spring drift: legacy wind remains active",player.X>738,"x="+player.X);
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
+        }
         public void RunAllSpringAudit(Action<string,bool,string> record)
         {
             bool original=responsiveControls;int springs=0,cases=0,greenCount=0;

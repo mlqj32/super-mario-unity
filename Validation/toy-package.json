@@ -1,14 +1,14 @@
 {
   "archive": "D:\\Unity\\project\\超级马里奥\\Builds\\超级马里奥Toy选关版.zip",
-  "zipBytes": 17890441,
-  "unpackedBytes": 37645287,
-  "sha256": "88e979d3b2c54819f605eab7e383c8c630aff3d675649327943d2c01a2acb0b0",
+  "zipBytes": 17893375,
+  "unpackedBytes": 37668054,
+  "sha256": "7a721f9cd1a7d235b5c70728fd0eea4b734998042b31fa557ec9031184c876ec",
   "assetVersions": {
     "apple-touch-icon.png": "8eeac818a3b77b28",
-    "Build/Toy.data": "f1421b2b108e897b",
+    "Build/Toy.data": "5d599a63c55c5078",
     "Build/Toy.framework.js": "5faa69f4470a756a",
-    "Build/Toy.loader.js": "e45bdac2b4432ba1",
-    "Build/Toy.wasm": "97184d100bd10478",
+    "Build/Toy.loader.js": "4209762f010661b5",
+    "Build/Toy.wasm": "5b34778e37c1a82d",
     "favicon.png": "1ec4f1ec35a4c75a",
     "gamepad.svg": "023013730da1ebf1",
     "toy-input.js": "706991ac6a2920e0",
@@ -22,7 +22,7 @@
     },
     {
       "path": "Build/Toy.data",
-      "bytes": 17098501
+      "bytes": 17099601
     },
     {
       "path": "Build/Toy.framework.js",
@@ -34,7 +34,7 @@
     },
     {
       "path": "Build/Toy.wasm",
-      "bytes": 20024647
+      "bytes": 20046314
     },
     {
       "path": "favicon.png",

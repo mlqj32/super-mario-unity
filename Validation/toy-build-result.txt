@@ -1,1 +1,1 @@
-MARIO_TOY_BUILD_PASS errors=0 warnings=0 bytes=37584026
+MARIO_TOY_BUILD_PASS errors=0 warnings=0 bytes=37606793
