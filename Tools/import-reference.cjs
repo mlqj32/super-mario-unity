@@ -37,6 +37,10 @@ let nodeCount=0,areaCount=0,types=new Set();
 for(let w=1;w<=8;w++)for(let l=1;l<=4;l++){
  const id=`${w}-${l}`;read('settings/maps/'+id+'.js');const m=settings.maps.library[id];
  const areas=m.areas.map(a=>{const nodes=expand(a.creation,a,m).map(node).filter(n=>!['DecorativeBack','DecorativeDot'].includes(n.type)&&!(id==='1-1'&&n.type==='CustomText'&&n.x<230));
+ // The browser reference comments out 3-1's spring. SMB1 L_GroundArea5
+ // retains the $e9,$0b object at x=2016; restore it without replacing terrain.
+ if(id==='3-1'&&a===m.areas[0]&&!nodes.some(n=>n.type==='Springboard'&&n.x===2016))
+  nodes.push(node({thing:'Springboard',x:1008,y:14.5}));
  const sections=(a.sections||[]).map(s=>({parts:['before','stretch','after'].map(k=>({kind:k,width:(s[k]?.width||0)*2,nodes:expand(s[k]?.creation||[],a,m).map(node)}))}));
  // The browser reference checks 4-4 beyond an 80px gap under a low ceiling.
  // Its jump/collision model differs from our native motor. Sample the chosen
@@ -72,5 +76,6 @@ walk(resolve(lib));fs.writeFileSync(path.join(out,'SpriteCatalog.json'),JSON.str
 // Preserve the original CHR coin animation rather than the reference's pink alias palette.
 require('child_process').execFileSync('python',[path.join(root,'Tools','import-coin-frames.py')],{stdio:'inherit'});
 require('child_process').execFileSync('python',[path.join(root,'Tools','import-player-frames.py')],{stdio:'inherit'});
+require('child_process').execFileSync('python',[path.join(root,'Tools','import-spring-frames.py')],{stdio:'inherit'});
 fs.writeFileSync(path.join(root,'_zcode_tmp','import-report.json'),JSON.stringify({levels:32,areas:areaCount,nodes:nodeCount,sprites:count,types:[...types].sort()},null,2));
 console.log(JSON.stringify({levels:32,areas:areaCount,nodes:nodeCount,sprites:count,types:[...types].sort()}));

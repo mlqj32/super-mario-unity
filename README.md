@@ -110,6 +110,7 @@ Unity **6000.3.15f1**。工程根目录就是本文件所在目录，可通过 U
 - `Tools/import-reference.cjs`：从随工程保存的参考数据重新导出关卡 JSON 和像素 PNG（Node.js）。
 - `Tools/import-font.py`：重新导出 8×8 字体（Python + Pillow）。
 - `Tools/import-coin-frames.py`：从原版 CHR 重建金色旋转金币四帧，参考导入工具也会自动调用。
+- `Tools/import-spring-frames.py`：生成日版绿色超级弹簧配色，参考导入工具也会自动调用；全量检查入口为 `MarioWarpValidation.RunSprings`。
 - `Tools/import-chinese-font.py`：检查中文字符覆盖并生成 12×12 字形（Pillow + fontTools）。
 - `Tools/assemble-smb2j-reference.py` / `Tools/import-smb2j.py`：离线转换日版二代参考数据（ca65 + py65）。普通导入 `ProjectSetup.ImportJapanese` 只添加缺少的资源，不覆盖编辑。显式命令行参数 `-mario-refresh-japan-reference` 才会恢复日版二代资源。
 - `results.json` 记录最近一次 Unity 检查；最新显示设置的实际 Windows 验证与截图见 [`Validation/display-settings.md`](Validation/display-settings.md)，既有运动参考说明见 [`Validation/README.md`](Validation/README.md)。

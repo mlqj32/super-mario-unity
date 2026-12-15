@@ -153,6 +153,60 @@ namespace Mario
             }
             finally{responsiveControls=original;NewGame("1-1");}
         }
+        public void RunAllSpringAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;int springs=0,cases=0,greenCount=0;
+            try
+            {
+                foreach(var course in Levels)
+                for(int ai=0;ai<course.areas.Length;ai++)
+                foreach(var source in course.areas[ai].nodes.Where(n=>n.type=="Springboard"))
+                {
+                    springs++;
+                    bool expectedGreen=course.Japanese&&new[]{2,3,7}.Contains(course.World);
+                    if(expectedGreen)greenCount++;
+                    int entry=Array.FindIndex(course.locations,l=>l.area==ai);
+                    string label=course.id+" area="+ai+" x="+source.x;
+                    record("All springs: reachable area "+label,entry>=0,"");
+                    if(entry<0)continue;
+                    foreach(bool responsive in new[]{false,true})
+                    foreach(int form in new[]{1,2,3})
+                    foreach(int mode in new[]{0,1,2}) // ordinary, held A, brief compression tap
+                    {
+                        cases++;responsiveControls=responsive;power=form;LoadLevel(course.id,entry);invulnerable=10000;
+                        var spring=actors.First(a=>a.data.type=="Springboard"&&a.x==source.x&&a.data.y==source.y);
+                        cameraX=Mathf.Max(0,spring.x-96);player.X=spring.x+2;player.Y=spring.Top+1;
+                        player.grounded=false;player.vx4096=0;player.vy256=-512;standing=null;ClearJumpAssist();
+                        float bottom=spring.y,min=spring.h;bool fixedBase=true,compressed=false;int launch=-1;
+                        bool visualCase=responsive&&form==1&&mode==1;
+                        var poses=new HashSet<string>();bool artCorrect=true,boundsCorrect=true;
+                        for(int tick=0;tick<25;tick++)
+                        {
+                            Step(new Controls{jump=mode==1||(mode==2&&tick==5),jumpPressed=mode==2&&tick==5});
+                            min=Mathf.Min(min,spring.h);fixedBase&=Mathf.Abs(spring.y-bottom)<.01f;
+                            compressed|=springRider==spring;
+                            if(visualCase)
+                            {
+                                RefreshVisuals();poses.Add(spring.visual.CurrentSignature);
+                                artCorrect&=spring.visual.CurrentSignature.Contains(" green/")==expectedGreen;
+                                var top=spring.visual.GetComponentsInChildren<SpriteRenderer>().First(r=>r.sprite.name.EndsWith(expectedGreen?"spring-green-top":course.areas[ai].setting.Contains("Alt2")?"0906":"0909"));
+                                boundsCorrect&=Mathf.Abs(top.bounds.max.y-spring.Top)<.01f;
+                            }
+                            if(player.VY>0&&!player.grounded){launch=tick;break;}
+                        }
+                        string scenario=label+" form="+form+" mode="+mode+" responsive="+responsive;
+                        float expected=mode==0?7:expectedGreen?32:12;
+                        record("All springs: force "+scenario,launch>=0&&player.VY>expected-1&&player.VY<=expected,"vy="+player.VY);
+                        record("All springs: compression and reset "+scenario,compressed&&fixedBase&&min<=source.height-8&&springRider==null&&Mathf.Abs(spring.h-source.height)<.01f,"min="+min+" launch="+launch);
+                        record("All springs: launch clears terrain "+scenario,phase==GamePhase.Playing&&!SolidOverlaps(PlayerBounds),"at="+player.X+","+player.Y);
+                        if(visualCase)record("All springs: palette and animated contact surface "+label,
+                            artCorrect&&boundsCorrect&&poses.Count>=3,"green="+expectedGreen+" poses="+poses.Count+" bounds="+boundsCorrect);
+                    }
+                }
+                record("All springs: complete catalog",springs==27&&cases==486&&greenCount==13,"springs="+springs+" cases="+cases+" green="+greenCount);
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
+        }
         IEnumerator SpringSmoke(string output)
         {
             int before=smokeErrors,count=0;var checks=new List<string>();

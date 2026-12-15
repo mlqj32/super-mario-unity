@@ -494,6 +494,7 @@ namespace Mario
                 a.visual.Hide(hide);if(hide)continue;
                 int animationTick=a.data.group=="Character"||a.data.group=="Effect"?a.age:frame;
                 string state=area.setting+" "+(a.used?"used":animationTick/10%2==0?"one":"two")+(a.data.smart?" smart":"")+(a.data.red?" red":"")+(a.data.small?" small":"")+(a.data.jumping||a.data.floating?" jumping":"");
+                if(a.data.type=="Springboard"&&UsesGreenSpring)state+=" green";
                 // Four-cell sprites use semantic catalog names. The previous
                 // generic one/two state left Fireballs, Stars, Hammers and
                 // Fire Flowers on only part of their animation.

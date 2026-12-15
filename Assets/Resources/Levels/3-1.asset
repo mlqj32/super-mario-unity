@@ -10904,6 +10904,44 @@ MonoBehaviour:
       contents: 
       targetMap: 3-2
       text: 
+    - type: Springboard
+      group: Solid
+      x: 2016
+      y: 29
+      width: 16
+      height: 29
+      hidden: 0
+      jumping: 0
+      floating: 0
+      sliding: 0
+      falling: 0
+      smart: 0
+      hard: 0
+      throwing: 0
+      inScale: 0
+      onPipe: 0
+      red: 0
+      small: 0
+      flying: 0
+      ride: 0
+      begin: 0
+      end: 0
+      speed: 0.75
+      vx: 0
+      vy: 0
+      fireballs: 0
+      section: 0
+      pass: 0
+      fail: 0
+      entrance: -1
+      targetLocation: -1
+      movement:
+      action:
+      link:
+      linkPart:
+      contents:
+      targetMap:
+      text:
     sections: []
   - setting: Underworld
     exit: -1

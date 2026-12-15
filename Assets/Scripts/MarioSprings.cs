@@ -5,6 +5,7 @@ namespace Mario
     public sealed partial class MarioGame
     {
         Actor springRider;
+        bool UsesGreenSpring=>level.Japanese&&(World==2||World==3||World==7);
         const int SpringCycleTicks=12;
         void SpringHeight(Actor spring)
         {
@@ -35,8 +36,7 @@ namespace Mario
                 spring.springFrame=0;spring.h=spring.data.height;
                 if(riding)
                 {
-                    bool green=level.Japanese&&(World==2||World==3||World==7);
-                    player.Y=spring.Top;player.LaunchSpring(spring.springBoost,green);
+                    player.Y=spring.Top;player.LaunchSpring(spring.springBoost,UsesGreenSpring);
                     springRider=standing=null;ClearJumpAssist();Sound("Jump Super");
                 }
                 spring.springBoost=false;
