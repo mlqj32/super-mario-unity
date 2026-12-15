@@ -12207,7 +12207,7 @@ MonoBehaviour:
       x: 976
       y: 64
       width: 32
-      height: 80
+      height: 64
       hidden: 0
       jumping: 0
       floating: 0
@@ -12245,7 +12245,7 @@ MonoBehaviour:
       x: 976
       y: 176
       width: 32
-      height: 80
+      height: 64
       hidden: 0
       jumping: 0
       floating: 0

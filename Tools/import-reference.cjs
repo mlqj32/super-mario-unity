@@ -41,6 +41,10 @@ for(let w=1;w<=8;w++)for(let l=1;l<=4;l++){
  // retains the $e9,$0b object at x=2016; restore it without replacing terrain.
  if(id==='3-1'&&a===m.areas[0]&&!nodes.some(n=>n.type==='Springboard'&&n.x===2016))
   nodes.push(node({thing:'Springboard',x:1008,y:14.5}));
+ // SMB1 5-2 and 6-2 share L_WaterArea1. The browser's 5-2 copy extends
+ // these stones by 16px, closing the swimming approach for a tall player.
+ if(id==='5-2'&&a===m.areas[1])for(const n of nodes)
+  if(n.type==='Stone'&&n.x===976&&(n.y===64||n.y===176)&&n.height===80)n.height=64;
  const sections=(a.sections||[]).map(s=>({parts:['before','stretch','after'].map(k=>({kind:k,width:(s[k]?.width||0)*2,nodes:expand(s[k]?.creation||[],a,m).map(node)}))}));
  // The browser reference checks 4-4 beyond an 80px gap under a low ceiling.
  // Its jump/collision model differs from our native motor. Sample the chosen

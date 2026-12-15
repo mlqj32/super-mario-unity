@@ -291,8 +291,9 @@ namespace Mario
             bool wasGrounded=player.grounded;
             if(standing!=null&&standing.alive){player.X+=standing.x-standing.previousX;player.Y+=standing.y-standing.previousY;}
             float oldX=player.X;oldY=player.Y;
-            player.crouched=power>1&&input.down&&player.grounded;
-            if(!player.crouched&&power>1&&SolidOverlaps(new Rect(player.X,player.Y+16,12,16)))player.crouched=true;
+            // Swimming keeps the full body upright, including on the seabed.
+            player.crouched=!area.underwater&&power>1&&input.down&&player.grounded;
+            if(!area.underwater&&!player.crouched&&power>1&&SolidOverlaps(new Rect(player.X,player.Y+16,12,16)))player.crouched=true;
             player.responsive=responsiveControls;
             bool assistedJump=responsiveControls&&TryAssistedJump();
             if(responsiveControls||springRider!=null)input.jumpPressed=false;

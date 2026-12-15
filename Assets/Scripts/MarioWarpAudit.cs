@@ -6,6 +6,41 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        public void RunWaterPipeAudit(Action<string,bool,string> check)
+        {
+            int entrances=0,cases=0;
+            foreach(var course in Levels)
+            for(int ai=0;ai<course.areas.Length;ai++)
+            {
+                var water=course.areas[ai];if(!water.underwater)continue;
+                int entry=Array.FindIndex(course.locations,l=>l.area==ai);
+                foreach(var pipe in water.nodes.Where(n=>(n.type=="PipeHorizontal"||n.type=="PipeSideEntry")&&
+                    (n.targetLocation>=0||!string.IsNullOrEmpty(n.targetMap))))
+                {
+                    entrances++;
+                    foreach(int form in new[]{1,2,3})foreach(int approach in new[]{0,1,2})
+                    {
+                        cases++;power=form;LoadLevel(course.id,entry);invulnerable=10000;
+                        var actor=actors.First(a=>a.data.type==pipe.type&&a.x==pipe.x&&a.data.y==pipe.y);
+                        player.X=actor.x-48;player.Y=actor.y+24;player.vx4096=ClassicMotor.WalkSpeed;player.vy256=0;player.grounded=false;
+                        cameraX=Math.Max(0,player.X-96);standing=null;ClearJumpAssist();
+                        bool arrived=false;string expected=string.IsNullOrEmpty(pipe.targetMap)?course.id:pipe.targetMap;
+                        int destination=Math.Max(0,pipe.targetLocation);
+                        trace=s=>{if(s=="Location "+expected+"/"+destination)arrived=true;};
+                        for(int tick=0;tick<240&&!arrived&&phase==GamePhase.Playing;tick++)
+                        {
+                            bool paddle=approach==1&&player.Y<actor.y+8&&player.VY<=0;
+                            Step(new Controls{horizontal=1,jump=paddle,jumpPressed=paddle,down=approach==2});
+                        }
+                        trace=null;
+                        check("Water pipes: "+course.id+" area="+ai+" x="+pipe.x+" form="+form+" approach="+approach,
+                            arrived&&power==form&&phase==GamePhase.Playing,"at="+player.X+","+player.Y+" power="+power+" crouched="+player.crouched+" phase="+phase);
+                    }
+                }
+            }
+            check("Water pipes: complete underwater exit catalog",entrances==10&&cases==90,"entrances="+entrances+" cases="+cases);
+            NewGame("1-1");
+        }
         public void RunPassageAudit(Action<string,bool,string> check)
         {
             int passages=0,exits=0;
