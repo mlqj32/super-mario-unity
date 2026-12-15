@@ -176,6 +176,7 @@ namespace Mario
             if(entrance!=null){player.X=entrance.x+10;player.Y=entrance.Top;}
             ConstrainSwimmingSurface();
             if(loc.positioned)ResolvePositionedEntrance();
+            ConsumeLoopGatesBehindEntrance();
             autoWalk=loc.entry=="Walking";
             cameraX=Mathf.Max(0,player.X-64);
             gameCamera.backgroundColor=!area.underwater&&(area.setting.Contains("Underworld")||area.setting.Contains("Castle")||area.setting.Contains("Night"))?Color.black:new Color32(92,148,252,255);

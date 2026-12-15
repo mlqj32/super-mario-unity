@@ -66,6 +66,7 @@ namespace Mario
             timeLeft=level.timeLimit;timerFrames=0;
             LoadLocation(checkpointLocation);
             if(checkpointX>0){player.X=checkpointX;player.Y=176;cameraX=Mathf.Max(0,checkpointX-64);}
+            ConsumeLoopGatesBehindEntrance();
             ConstrainSwimmingSurface();
             phase=GamePhase.Playing;UpdateCamera();RefreshVisuals();
         }

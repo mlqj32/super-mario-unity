@@ -39956,7 +39956,7 @@ MonoBehaviour:
     - type: LoopGate
       group: Trigger
       spriteOverride: 
-      x: 1216
+      x: 1024
       y: 208
       width: 16
       height: 256
@@ -39974,7 +39974,7 @@ MonoBehaviour:
       small: 0
       flying: 0
       ride: 0
-      begin: -48
+      begin: -64
       end: 192
       speed: 0.75
       vx: 0

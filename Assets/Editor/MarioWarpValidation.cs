@@ -20,6 +20,18 @@ public static class MarioWarpValidation
     }
     public static void BuildAndroid(){Validate(false);MarioAndroidBuild.Build();}
     public static void BuildToy(){Validate(false);MarioToyBuild.Build();}
+    public static void RunJapanese53()
+    {
+        Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+        var root=new GameObject("Japanese maze validation");var game=root.AddComponent<MarioGame>();game.validationMode=true;game.Initialize();
+        int checks=0,errors=0;
+        void Check(string n,bool pass,string detail){checks++;if(!pass)errors++;Debug.Log((pass?"PASS ":"FAIL ")+n+" "+detail);}
+        try{game.RunJapanese53Audit(Check);game.RunJapaneseMazeAudit(Check);}
+        finally{Object.DestroyImmediate(root);}
+        Debug.Log($"MARIO_J53_{(errors==0?"PASS":"FAIL")} checks={checks} errors={errors}");
+        EditorApplication.Exit(errors==0?0:1);
+    }
     static void Validate(bool exit)
     {
         Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
@@ -31,6 +43,8 @@ public static class MarioWarpValidation
         {
             game.RunWarpAudit(Check);
             game.RunPassageAudit(Check);
+            game.RunJapanese53Audit(Check);
+            game.RunJapaneseMazeAudit(Check);
             game.RunPresentationAudit(Check);
             game.RunGameplayAudit(Check);
             game.RunSpringAudit(Check);

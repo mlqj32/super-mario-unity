@@ -5,6 +5,46 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        public void RunJapanese53Audit(Action<string,bool,string> record)
+        {
+            void Check(string n,bool pass,string detail="")=>record("Japanese 5-3: "+n,pass,detail);
+            foreach(int form in new[]{1,2,3})
+            {
+                power=form;LoadLevel("J-5-3");invulnerable=10000;
+                var gate=actors.Single(a=>a.data.type=="LoopGate");
+                Check("new run rearms ground loop form="+form,!gate.triggered,"");
+                Check("reference gate coordinates form="+form,gate.x==1024&&gate.data.begin==-64,
+                    "x="+gate.x+" feet="+gate.data.begin);
+                for(int attempt=0;attempt<2;attempt++)
+                {
+                    player.X=1000;player.Y=0;player.vx4096=player.vy256=0;player.grounded=true;
+                    cameraX=888;standing=null;ClearJumpAssist();bool returned=false;
+                    for(int tick=0;tick<40&&phase==GamePhase.Playing;tick++)
+                    {Step(new Controls{horizontal=1});if(player.X<900){returned=true;break;}}
+                    Check("wrong ground route still loops form="+form+" attempt="+attempt,
+                        returned&&!gate.triggered&&!SolidOverlaps(PlayerBounds),"x="+player.X+" phase="+phase);
+                }
+                // Use the real underground exit, then keep simulating after
+                // the transfer: arrival-only checks miss the next-frame rewind.
+                power=form;LoadLevel("J-5-3",1);invulnerable=10000;
+                var exit=actors.Single(a=>a.data.type=="PipeSideEntry"&&a.x==460);
+                player.X=exit.x-12;player.Y=exit.y;player.vx4096=player.vy256=0;player.grounded=true;
+                cameraX=336;standing=null;ClearJumpAssist();
+                for(int tick=0;tick<90&&location==1&&phase==GamePhase.Playing;tick++)Step(new Controls{horizontal=1});
+                Check("underground route returns past loop form="+form,location==2&&player.X>=1338,"location="+location+" x="+player.X);
+                gate=actors.Single(a=>a.data.type=="LoopGate");
+                Check("passed gate is consumed on arrival form="+form,gate.triggered,"");
+                for(int tick=0;tick<18&&phase==GamePhase.Playing;tick++)Step(new Controls{horizontal=tick>=8?1:0});
+                Check("standing and walking after exit do not rewind form="+form,
+                    location==2&&player.X>=1338&&phase==GamePhase.Playing,"x="+player.X+" y="+player.Y+" phase="+phase);
+            }
+            NewGame("J-5-3");checkpointLocation=0;checkpointX=2000;Die();CompleteDeath();
+            Check("checkpoint respawn consumes earlier loop",phase==GamePhase.Playing&&
+                actors.Single(a=>a.data.type=="LoopGate").triggered&&player.X==2000,"");
+            for(int tick=0;tick<10&&phase==GamePhase.Playing;tick++)Step(new Controls{horizontal=1});
+            Check("checkpoint movement does not rewind",phase==GamePhase.Playing&&player.X>=2000,"x="+player.X);
+            NewGame("1-1");
+        }
         public void RunJapaneseMazeAudit(Action<string,bool,string> record)
         {
             void Check(string n,bool pass,string detail="")=>record("Japanese maze: "+n,pass,detail);

@@ -6,6 +6,13 @@ namespace Mario
 {
     public sealed partial class MarioGame
     {
+        void ConsumeLoopGatesBehindEntrance()
+        {
+            // A pipe/respawn entry begins parsing at its new position. Gates
+            // behind it must not replay just because their trigger is in range.
+            foreach(var gate in actors)
+                if(gate.data.type=="LoopGate"&&gate.x<player.X)gate.triggered=true;
+        }
         // Hammer Bros can backpedal while aiming; patrol velocity is not facing.
         int HammerBroDirection(Actor a)=>PlayerBounds.center.x>a.Bounds.center.x?1:-1;
         void BounceFromStomp(Actor enemy,bool held)
