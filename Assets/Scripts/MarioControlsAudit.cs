@@ -19,6 +19,66 @@ namespace Mario
             player.X=79;player.vx4096=ClassicMotor.RunSpeed;
             Step(new Controls{horizontal=1,run=true});
         }
+        public void RunCrouchJumpAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;
+            void Check(string n,bool p,string d="")=>record("Crouch jump: "+n,p,d);
+            void Setup(string id,int form,bool responsive)
+            {
+                NewGame(id);foreach(var a in actors)a.alive=false;
+                Spawn(new NodeData{type="Floor",group="Solid",x=0,y=0,width=4096,height=32});
+                responsiveControls=responsive;power=form;player.X=40;player.Y=0;player.grounded=true;
+                player.vx4096=player.vy256=0;standing=null;ClearJumpAssist();
+            }
+            try
+            {
+                foreach(string id in new[]{"1-1","J-1-1"})
+                foreach(bool responsive in new[]{false,true})
+                foreach(int form in new[]{2,3})
+                {
+                    string label=id+" form="+form+" responsive="+responsive;
+                    foreach(bool heldDown in new[]{false,true})
+                    {
+                        Setup(id,form,responsive);
+                        // Also exercise pressing down and A together on the ground.
+                        if(heldDown)Step(new Controls{down=true});
+                        Step(new Controls{down=true,jump=true,jumpPressed=true});
+                        Check("takes off crouched "+label+" held="+heldDown,player.crouched&&player.VY>0&&!player.grounded);
+                        bool compact=true;
+                        for(int f=0;f<12;f++)
+                        {Step(new Controls{down=heldDown,jump=true});compact&=player.crouched&&PlayerHeight==16;}
+                        Check("keeps crouch throughout ascent "+label+" held="+heldDown,compact,"height="+PlayerHeight);
+                        RefreshVisuals();Check("airborne artwork stays crouched "+label+" held="+heldDown,PlayerVisualSignature.Contains("crouching"),PlayerVisualSignature);
+                        for(int f=0;f<120&&!player.grounded;f++)Step(new Controls{down=heldDown,jump=true});
+                        Step(new Controls{down=heldDown,jump=true});
+                        Check("landing resolves held posture without repeated jump "+label+" held="+heldDown,
+                            player.grounded&&player.crouched==heldDown&&PlayerHeight==(heldDown?16:32));
+                        Step(default);Check("release on ground stands up "+label+" held="+heldDown,!player.crouched&&PlayerHeight==32);
+                    }
+                    Setup(id,form,responsive);Step(new Controls{jump=true,jumpPressed=true});
+                    for(int f=0;f<8;f++)Step(new Controls{down=true,jump=true});
+                    Check("standing jump cannot change pose in midair "+label,!player.crouched&&PlayerHeight==32);
+                    Setup(id,form,responsive);
+                    Spawn(new NodeData{type="Stone",group="Solid",x=32,y=40,width=48,height=16});
+                    Step(new Controls{down=true});float peak=0;bool outside=true;
+                    for(int f=0;f<30;f++)
+                    {Step(new Controls{down=true,jump=true,jumpPressed=f==0});peak=Mathf.Max(peak,player.Y);outside&=!SolidOverlaps(PlayerBounds);}
+                    Check("low ceiling keeps short hitbox and blocks head "+label,peak>0&&peak<=8&&outside&&player.crouched,"peak="+peak);
+                    if(responsive)
+                    {
+                        Setup(id,form,true);player.Y=1;player.vy256=-512;player.grounded=false;
+                        Step(new Controls{down=true,jump=true,jumpPressed=true});
+                        Check("landing buffer starts a crouched jump "+label,player.crouched&&!player.grounded&&player.VY>0,"height="+PlayerHeight);
+                    }
+                }
+                foreach(bool responsive in new[]{false,true})
+                {
+                    Setup("1-1",1,responsive);Step(new Controls{down=true,jump=true,jumpPressed=true});
+                    Check("small Mario jumps without crouch "+responsive,!player.crouched&&PlayerHeight==16&&player.VY>0);
+                }
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
+        }
         public void RunControlsAudit(Action<string,bool,string> record)
         {
             bool original=responsiveControls;

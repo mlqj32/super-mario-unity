@@ -292,9 +292,7 @@ namespace Mario
             bool wasGrounded=player.grounded;
             if(standing!=null&&standing.alive){player.X+=standing.x-standing.previousX;player.Y+=standing.y-standing.previousY;}
             float oldX=player.X;oldY=player.Y;
-            // Swimming keeps the full body upright, including on the seabed.
-            player.crouched=!area.underwater&&power>1&&input.down&&player.grounded;
-            if(!area.underwater&&!player.crouched&&power>1&&SolidOverlaps(new Rect(player.X,player.Y+16,12,16)))player.crouched=true;
+            UpdatePlayerCrouch(input);
             player.responsive=responsiveControls;
             bool assistedJump=responsiveControls&&TryAssistedJump();
             if(responsiveControls||springRider!=null)input.jumpPressed=false;
@@ -303,6 +301,8 @@ namespace Mario
             if(!responsiveControls&&wasGrounded&&!player.grounded)Sound(area.underwater?"Kick":power>1?"Jump Super":"Jump Small");
             MovePlayer(oldX,oldY,input);
             if(springRider!=null&&standing!=springRider)springRider=null;
+            // Resolve landing posture before a buffered jump takes off again.
+            if(player.grounded)UpdatePlayerCrouch(input);
             FinishAssistedMovement(wasGrounded,assistedJump);
             }
             if(phase!=GamePhase.Playing)return;

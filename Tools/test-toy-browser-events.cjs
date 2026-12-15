@@ -56,6 +56,11 @@ t.button(16).emit('pointercancel',{pointerId:3});eq(t.api.held(),34,'OS touch ca
 t.ids.dpad.emit('pointermove',{pointerId:1,clientX:5,clientY:78});eq(t.api.held(),33,'Captured drag changes direction');
 t.ids.dpad.emit('lostpointercapture',{pointerId:1});eq(t.api.held(),32,'Lost capture releases direction');
 t.button(32).emit('lostpointercapture',{pointerId:2});eq(t.api.held(),0,'Lost action capture releases action');
+t.api.consume();t.ids.dpad.emit('pointerdown',{pointerId:201,clientX:78,clientY:148});
+t.button(16).emit('pointerdown',{pointerId:202});
+eq(t.api.consume(),24,'Down plus A reaches Unity together for crouch jump');
+t.button(16).emit('pointerup',{pointerId:202});eq(t.api.held(),8,'Releasing A keeps down held');
+t.ids.dpad.emit('pointerup',{pointerId:201});eq(t.api.held(),0,'Crouch jump releases both pointers cleanly');
 t.api.consume();t.api.setMode(3);eq(t.ids['fire-label'].textContent,'暂停','Cat B has useful pause label');
 t.button(32).emit('pointerdown',{pointerId:4});eq(t.api.consume(),64,'Cat B pauses instead of unused fire');
 eq(t.button(32).classes.has('pressed'),true,'Cat B still has pressed feedback');

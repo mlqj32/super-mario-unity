@@ -9,6 +9,15 @@ namespace Mario
         const int JumpBufferTicks=9,CoyoteTicks=6;
         int jumpBufferTicks,coyoteTicks,suppressGameplayInputFrame=-1;
 
+        void UpdatePlayerCrouch(Controls input)
+        {
+            if(area.underwater||power<=1){player.crouched=false;return;}
+            // SMB1/SMB2J only read down for crouching while grounded. Keep
+            // the takeoff pose through the entire airborne arc, even on release.
+            if(player.grounded)player.crouched=input.down;
+            if(!player.crouched&&SolidOverlaps(new Rect(player.X,player.Y+16,12,16)))player.crouched=true;
+        }
+
         void ClearJumpAssist(){jumpBufferTicks=coyoteTicks=0;}
         void CaptureJumpIntent(Controls input)
         {
