@@ -41,6 +41,7 @@ An additional read-only reference during development was SMB-Vanilla at https://
 - `Tools/assemble-smb2j-reference.py` builds an offline extraction reference. `Tools/import-smb2j.py` invokes its original area parser with py65, extracts metatile columns, decodes enemy/transport streams, and creates native editable Unity nodes for worlds 1–8. The CHR and metatile palette tables provide the Japanese terrain artwork.
 - The Unity game does not load the assembled program, py65, FDS BIOS, or an emulator. Enemy behavior, collision, platforms, and maze gates are native C# adaptations; this conversion is not a claim of complete cycle accuracy.
 - The disassembly is provided as-is by its authors; Nintendo's original artwork/program data are not being relicensed as public domain.
+- `Tools/import-wind-frames.py` extracts the original `$7a/$7b` wind leaves from `SM2CHAR1.chr` with `GroundPaletteData` sprite palette 1. The native visual cue reuses twelve leaves, following `SimulateWind`; it does not change collision or wind force.
 
 ## Chinese interface font
 

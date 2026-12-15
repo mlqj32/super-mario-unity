@@ -155,6 +155,7 @@ namespace Mario
             stageRoot=new GameObject(level.id+" / area "+level.locations[index].area).transform;stageRoot.SetParent(transform);
             actors.Clear();location=index;area=level.areas[level.locations[index].area];areaWidth=area.width;areaFrame=0;
             waterBackdrop=null;
+            windLeaves=null;
             if(area.NeedsWaterBackdrop)
             {
                 var water=new GameObject("Underwater background");water.transform.SetParent(stageRoot,false);
@@ -298,11 +299,7 @@ namespace Mario
             bool assistedJump=responsiveControls&&TryAssistedJump();
             if(responsiveControls||springRider!=null)input.jumpPressed=false;
             player.Step(input);
-            // Responsive controls must be able to brake in a wind zone: the
-            // environmental offset must not restart movement after input release.
-            if(level.Japanese&&(!responsiveControls||input.horizontal!=0)&&
-                actors.Any(a=>a.data.type=="Wind"&&a.Bounds.Overlaps(PlayerBounds))&&
-                (frame&((frame&128)!=0?1:3))==0)player.X+=1;
+            if(PlayerInWind&&(frame&((frame&128)!=0?1:3))==0)player.X+=1;
             if(!responsiveControls&&wasGrounded&&!player.grounded)Sound(area.underwater?"Kick":power>1?"Jump Super":"Jump Small");
             MovePlayer(oldX,oldY,input);
             if(springRider!=null&&standing!=springRider)springRider=null;
@@ -489,6 +486,7 @@ namespace Mario
         {
             if(gameCamera==null)return;
             if(waterBackdrop!=null)waterBackdrop.transform.localPosition=new Vector3(Mathf.Floor(cameraX),-32,0);
+            RefreshWindVisuals();
             foreach(var platform in actors)
                 if(platform.data.inScale)UpdateScaleRope(platform);
             foreach(var a in actors)

@@ -153,7 +153,7 @@ namespace Mario
             }
             finally{responsiveControls=original;NewGame("1-1");}
         }
-        public void RunSpringDriftAudit(Action<string,bool,string> record)
+        public void RunWindAudit(Action<string,bool,string> record)
         {
             bool original=responsiveControls;int count=0;
             try
@@ -173,38 +173,54 @@ namespace Mario
                     bool launched=player.VY>31;
                     for(int f=0;f<48;f++)Step(new Controls{horizontal=1,run=true});
                     for(int f=0;f<12;f++)Step(new Controls{run=true});
-                    float stoppedX=player.X,maxDrift=0;
+                    float stoppedX=player.X,maxStep=0;
                     for(int f=0;f<400&&phase==GamePhase.Playing&&!player.grounded;f++)
-                    {Step(new Controls{run=true});maxDrift=Mathf.Max(maxDrift,Mathf.Abs(player.X-stoppedX));}
+                    {float oldX=player.X;Step(new Controls{run=true});maxStep=Mathf.Max(maxStep,Mathf.Abs(player.X-oldX));}
+                    float drift=player.X-stoppedX;
                     string label=course.id+" x="+source.x+" form="+form;
-                    record("Spring drift: release stops horizontal travel "+label,launched&&maxDrift<.01f,
-                        "drift="+maxDrift+" vx="+player.VX+" y="+player.Y);
+                    record("Wind: spring release retains only environmental drift "+label,
+                        launched&&player.vx4096==0&&maxStep<=1&&(course.id=="J-7-3"?drift>0:drift==0),
+                        "drift="+drift+" vx="+player.VX+" maxStep="+maxStep);
                 }
-                record("Spring drift: all green springs and forms",count==39,"cases="+count);
-                foreach(int form in new[]{1,2,3})
+                record("Wind: all green springs and forms",count==39,"cases="+count);
+                foreach(bool responsive in new[]{false,true})foreach(int form in new[]{1,2,3})
                 {
-                    NewGame("J-7-3");power=form;invulnerable=10000;
+                    responsiveControls=responsive;NewGame("J-7-3");power=form;invulnerable=10000;
                     player.X=738;player.Y=128;player.vx4096=player.vy256=0;player.grounded=true;cameraX=626;
                     standing=null;ClearJumpAssist();
-                    for(int f=0;f<90;f++)Step(new Controls{run=true});
-                    record("Spring drift: first landing stays still form="+form,
-                        phase==GamePhase.Playing&&player.grounded&&player.X==738&&player.Y==128,
-                        "at="+player.X+","+player.Y);
-                    // The high ledge is inside the real wind zone. Counter-steering
-                    // must still move left, and releasing it must brake again.
+                    int pushes=0;
+                    for(int f=0;f<16;f++)
+                    {int next=frame+1;if((next&((next&128)!=0?1:3))==0)pushes++;Step(new Controls{run=true});}
+                    string label="form="+form+" responsive="+responsive;
+                    record("Wind: neutral input retains original push cadence "+label,
+                        phase==GamePhase.Playing&&player.grounded&&player.X==738+pushes&&player.Y==128,
+                        "x="+player.X+" expected="+(738+pushes));
+                    float before=player.X;
                     for(int f=0;f<18;f++)Step(new Controls{horizontal=-1,run=true});
-                    bool reversed=player.X<738&&player.vx4096<0;
-                    for(int f=0;f<12;f++)Step(new Controls{run=true});
-                    float stopped=player.X;
-                    for(int f=0;f<18&&phase==GamePhase.Playing;f++)Step(new Controls{run=true});
-                    record("Spring drift: counter-steer then release form="+form,
-                        reversed&&player.X==stopped&&player.vx4096==0,"x="+player.X+" stopped="+stopped);
+                    record("Wind: player can counter-steer "+label,player.X<before&&player.vx4096<0,"x="+player.X);
                 }
-                // Keep the legacy movement profile's original wind behavior.
-                responsiveControls=false;NewGame("J-7-3");player.X=738;player.Y=128;
-                player.vx4096=player.vy256=0;player.grounded=true;cameraX=626;standing=null;ClearJumpAssist();
-                for(int f=0;f<16;f++)Step(default);
-                record("Spring drift: legacy wind remains active",player.X>738,"x="+player.X);
+                foreach(var course in Levels)
+                for(int ai=0;ai<course.areas.Length;ai++)
+                foreach(var wind in course.areas[ai].nodes.Where(n=>n.type=="Wind"))
+                {
+                    NewGame(course.id);LoadLocation(Array.FindIndex(course.locations,l=>l.area==ai));
+                    player.X=wind.x+32;player.Y=128;cameraX=player.X-96;RefreshVisuals();
+                    string label=course.id+"/"+ai;
+                    record("Wind: every zone has visible leaves "+label,windLeaves!=null&&windLeaves.Length==12&&
+                        windLeaves.All(r=>r.enabled&&r.sprite!=null&&r.sprite.rect.width==8),"");
+                    var positions=windLeaves.Select(r=>r.transform.localPosition).ToArray();
+                    areaFrame+=8;RefreshVisuals();
+                    record("Wind: leaves animate "+label,windLeaves.Where((r,i)=>r.transform.localPosition!=positions[i]).Count()==12,"");
+                    positions=windLeaves.Select(r=>r.transform.localPosition).ToArray();
+                    PauseGame();for(int f=0;f<8;f++){Step(default);RefreshVisuals();}
+                    record("Wind: pause freezes leaves "+label,windLeaves.Where((r,i)=>r.transform.localPosition==positions[i]).Count()==12,"");
+                    ResumeGame();player.X=wind.x-20;RefreshVisuals();
+                    record("Wind: leaving zone hides leaves "+label,windLeaves.All(r=>!r.enabled),"");
+                    var oldLeaves=windLeaves;LoadLocation(location);
+                    record("Wind: reload releases previous visual pool "+label,oldLeaves.All(r=>r==null)&&windLeaves==null,"");
+                }
+                NewGame("1-1");RefreshVisuals();
+                record("Wind: calm level has no leaves",windLeaves==null,"");
             }
             finally{responsiveControls=original;NewGame("1-1");}
         }

@@ -8,6 +8,33 @@ namespace Mario
     {
         int finishFireworks,finishEmitted,finishClock;
         bool finishPending;
+        SpriteRenderer[] windLeaves;
+        bool PlayerInWind=>level.Japanese&&actors.Any(a=>a.alive&&a.data.type=="Wind"&&a.Bounds.Overlaps(PlayerBounds));
+        void RefreshWindVisuals()
+        {
+            bool visible=PlayerInWind&&(phase==GamePhase.Playing||phase==GamePhase.Paused);
+            if(windLeaves==null)
+            {
+                if(!visible)return;
+                // SMB2J SimulateWind uses twelve 8px leaves, sprite palette 1,
+                // tiles $7a/$7b and a horizontal flip. Reuse a fixed visual pool.
+                windLeaves=new SpriteRenderer[12];
+                for(int i=0;i<windLeaves.Length;i++)
+                {
+                    var leaf=new GameObject("Wind leaf "+i);leaf.transform.SetParent(stageRoot,false);
+                    var renderer=leaf.AddComponent<SpriteRenderer>();
+                    renderer.sprite=PixelLibrary.Sprite(new PixelLibrary.Part{file="Pixels/wind-leaf-"+(i%3==0?"7a":"7b"),width=8,height=8});
+                    renderer.flipX=true;renderer.sortingOrder=3;windLeaves[i]=renderer;
+                }
+            }
+            for(int i=0;i<windLeaves.Length;i++)
+            {
+                var leaf=windLeaves[i];leaf.enabled=visible;if(!visible)continue;
+                float x=Mathf.Repeat(i*59+areaFrame*(2+i%3*.25f),256);
+                float y=184-Mathf.Repeat(i*37+areaFrame*(.5f+i%2*.25f),184);
+                leaf.transform.localPosition=new Vector3(Mathf.Floor(cameraX)+Mathf.Floor(x),Mathf.Floor(y),0);
+            }
+        }
         Actor Effect(string type,float x,float top,float width,float height,string text=null)
         {
             var a=Spawn(new NodeData{type=type,group="Effect",x=x,y=top,width=width,height=height,text=text});a.active=true;return a;

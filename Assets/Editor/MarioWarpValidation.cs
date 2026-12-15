@@ -6,6 +6,30 @@ using UnityEngine;
 public static class MarioWarpValidation
 {
     public static void Run()=>Validate(true);
+    public static void RunWind()
+    {
+        Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+        var root=new GameObject("Wind validation");var game=root.AddComponent<MarioGame>();game.validationMode=true;game.Initialize();
+        int checks=0,errors=0;
+        void Check(string n,bool pass,string detail){checks++;if(!pass)errors++;Debug.Log((pass?"PASS ":"FAIL ")+n+" "+detail);}
+        try
+        {
+            game.RunWindAudit(Check);
+            game.NewGame("J-7-3");game.player.X=738;game.player.Y=128;game.power=2;game.cameraX=626;game.RefreshVisuals();
+            game.gameCamera.Render();var previous=RenderTexture.active;RenderTexture.active=game.gameCamera.targetTexture;
+            var picture=new Texture2D(256,240,TextureFormat.RGBA32,false);
+            try
+            {
+                picture.ReadPixels(new Rect(0,0,256,240),0,0);picture.Apply();
+                System.IO.File.WriteAllBytes(System.IO.Path.Combine(System.IO.Path.GetTempPath(),"mario-wind-preview.png"),picture.EncodeToPNG());
+            }
+            finally{RenderTexture.active=previous;Object.DestroyImmediate(picture);}
+        }
+        finally{Object.DestroyImmediate(root);}
+        Debug.Log($"MARIO_WIND_{(errors==0?"PASS":"FAIL")} checks={checks} errors={errors}");
+        EditorApplication.Exit(errors==0?0:1);
+    }
     public static void RunSprings()
     {
         Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
@@ -13,7 +37,7 @@ public static class MarioWarpValidation
         var root=new GameObject("Spring validation");var game=root.AddComponent<MarioGame>();game.validationMode=true;game.Initialize();
         int checks=0,errors=0;
         void Check(string n,bool pass,string detail){checks++;if(!pass)errors++;Debug.Log((pass?"PASS ":"FAIL ")+n+" "+detail);}
-        try{game.RunSpringAudit(Check);game.RunJapaneseSpringAudit(Check);game.RunAllSpringAudit(Check);game.RunSpringDriftAudit(Check);}
+        try{game.RunSpringAudit(Check);game.RunJapaneseSpringAudit(Check);game.RunAllSpringAudit(Check);game.RunWindAudit(Check);}
         finally{Object.DestroyImmediate(root);}
         Debug.Log($"MARIO_SPRING_{(errors==0?"PASS":"FAIL")} checks={checks} errors={errors}");
         EditorApplication.Exit(errors==0?0:1);
@@ -63,7 +87,7 @@ public static class MarioWarpValidation
             game.RunSpringAudit(Check);
             game.RunJapaneseSpringAudit(Check);
             game.RunAllSpringAudit(Check);
-            game.RunSpringDriftAudit(Check);
+            game.RunWindAudit(Check);
             game.RunControlsAudit(Check);
             game.RunMenuAudit(Check);
             game.RunSettingsAudit(Check);
