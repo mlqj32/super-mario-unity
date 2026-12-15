@@ -114,6 +114,45 @@ namespace Mario
             }
             finally{responsiveControls=original;NewGame("1-1");}
         }
+        public void RunJapaneseSpringAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;
+            try
+            {
+                responsiveControls=true;
+                foreach(string id in new[]{"J-2-1","J-3-1","J-4-1","J-7-3","J-8-2"})
+                foreach(bool boost in new[]{false,true})
+                {
+                    NewGame(id);invulnerable=10000;
+                    var spring=actors.First(a=>a.data.type=="Springboard");
+                    cameraX=Mathf.Max(0,spring.x-96);player.X=spring.x+2;player.Y=spring.Top+1;
+                    player.grounded=false;player.vx4096=0;player.vy256=-512;standing=null;ClearJumpAssist();
+                    for(int tick=0;tick<25&&player.VY<=0;tick++)Step(new Controls{jump=boost});
+                    float expected=boost?(id=="J-4-1"||id=="J-8-2"?12:32):7;
+                    record("Japanese springs: actual spring force "+id+" boosted="+boost,
+                        player.VY>expected-1&&player.VY<=expected,"vy="+player.VY);
+                }
+                foreach(int form in new[]{1,2,3})
+                {
+                    NewGame("J-7-3");power=form;
+                    bool jumped=false,launched=false,landed=false;float peak=player.Y;
+                    for(int tick=0;tick<700&&phase==GamePhase.Playing;tick++)
+                    {
+                        bool jumpNow=!jumped&&player.X>=230;
+                        if(jumpNow)jumped=true;
+                        int direction=player.X<(launched?738:330)?1:0;
+                        Step(new Controls{horizontal=direction,run=true,jump=jumped,jumpPressed=jumpNow});
+                        launched|=player.VY>6;
+                        peak=Mathf.Max(peak,player.Y);
+                        if(player.grounded&&player.X>=720&&player.X<784&&Mathf.Abs(player.Y-128)<.1f)
+                        {landed=true;break;}
+                    }
+                    record("Japanese springs: J-7-3 start to first high ledge form="+form,
+                        landed,"x="+player.X+" y="+player.Y+" peak="+peak+" phase="+phase);
+                }
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
+        }
         IEnumerator SpringSmoke(string output)
         {
             int before=smokeErrors,count=0;var checks=new List<string>();

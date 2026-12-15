@@ -35,7 +35,8 @@ namespace Mario
                 spring.springFrame=0;spring.h=spring.data.height;
                 if(riding)
                 {
-                    player.Y=spring.Top;player.LaunchSpring(spring.springBoost);
+                    bool green=level.Japanese&&(World==2||World==3||World==7);
+                    player.Y=spring.Top;player.LaunchSpring(spring.springBoost,green);
                     springRider=standing=null;ClearJumpAssist();Sound("Jump Super");
                 }
                 spring.springBoost=false;

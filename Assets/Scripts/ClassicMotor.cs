@@ -32,11 +32,12 @@ namespace Mario
             vy256=held?1024:768;jumpGravity=32;fallGravity=112;
             jumpOrigin=y256;jumpCut=false;grounded=false;
         }
-        public void LaunchSpring(bool boosted)
+        public void LaunchSpring(bool boosted,bool green=false)
         {
-            // Red spring reference forces: 7px normal, 12px boosted, gravity 0x70.
+            // SMB2J JumpspringHandler: green springs in worlds 2/3/7 use
+            // signed $e0 (32px upward), red uses $f4 (12px); normal is $f9.
             // Reset the previous fall's cut/origin so it cannot weaken this launch.
-            vy256=(boosted?12:7)*256;jumpGravity=fallGravity=112;
+            vy256=(boosted?(green?32:12):7)*256;jumpGravity=fallGravity=112;
             jumpOrigin=y256;jumpCut=false;grounded=false;
         }
         public bool TryJump(bool allowCoyote=false)

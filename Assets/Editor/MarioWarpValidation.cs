@@ -6,7 +6,20 @@ using UnityEngine;
 public static class MarioWarpValidation
 {
     public static void Run()=>Validate(true);
+    public static void RunSprings()
+    {
+        Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+        var root=new GameObject("Spring validation");var game=root.AddComponent<MarioGame>();game.validationMode=true;game.Initialize();
+        int checks=0,errors=0;
+        void Check(string n,bool pass,string detail){checks++;if(!pass)errors++;Debug.Log((pass?"PASS ":"FAIL ")+n+" "+detail);}
+        try{game.RunSpringAudit(Check);game.RunJapaneseSpringAudit(Check);}
+        finally{Object.DestroyImmediate(root);}
+        Debug.Log($"MARIO_SPRING_{(errors==0?"PASS":"FAIL")} checks={checks} errors={errors}");
+        EditorApplication.Exit(errors==0?0:1);
+    }
     public static void BuildAndroid(){Validate(false);MarioAndroidBuild.Build();}
+    public static void BuildToy(){Validate(false);MarioToyBuild.Build();}
     static void Validate(bool exit)
     {
         Application.SetStackTraceLogType(LogType.Log,StackTraceLogType.None);
@@ -20,6 +33,8 @@ public static class MarioWarpValidation
             game.RunPassageAudit(Check);
             game.RunPresentationAudit(Check);
             game.RunGameplayAudit(Check);
+            game.RunSpringAudit(Check);
+            game.RunJapaneseSpringAudit(Check);
             game.RunControlsAudit(Check);
             game.RunMenuAudit(Check);
             game.RunSettingsAudit(Check);
