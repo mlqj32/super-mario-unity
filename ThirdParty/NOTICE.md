@@ -42,6 +42,7 @@ An additional read-only reference during development was SMB-Vanilla at https://
 - The Unity game does not load the assembled program, py65, FDS BIOS, or an emulator. Enemy behavior, collision, platforms, and maze gates are native C# adaptations; this conversion is not a claim of complete cycle accuracy.
 - The disassembly is provided as-is by its authors; Nintendo's original artwork/program data are not being relicensed as public domain.
 - `Tools/import-wind-frames.py` extracts the original `$7a/$7b` wind leaves from `SM2CHAR1.chr` with `GroundPaletteData` sprite palette 1. The native visual cue reuses twelve leaves, following `SimulateWind`; it does not change collision or wind force.
+- `Tools/generate-stomp-audio.py` renders `Assets/Resources/Audio/Stomp.wav` from `PlaySwimStomp`, `SwimStompEnvelopeData` and `FreqRegLookupTbl`. The offline pulse/sweep renderer approximates analog filtering and initial phase; it is not a bit-exact hardware recording. The existing `Kick.ogg` remains the separate enemy-smack effect.
 
 ## Chinese interface font
 

@@ -30,7 +30,7 @@ namespace Mario
             if(jumpBufferTicks==0||phase!=GamePhase.Playing||inTransport||autoWalk||climbing!=null||springRider!=null)return false;
             if(!player.TryJump(coyoteTicks>0&&!player.swimming&&player.vy256<=0))return false;
             ClearJumpAssist();standing=null;
-            Sound(player.swimming?"Kick":power>1?"Jump Super":"Jump Small");return true;
+            Sound(player.swimming?"Stomp":power>1?"Jump Super":"Jump Small");return true;
         }
         void FinishAssistedMovement(bool wasGrounded,bool jumped)
         {

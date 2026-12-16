@@ -268,7 +268,7 @@ namespace Mario
                     a.vx=kick?(player.X+6<a.x+a.w/2?3.5f:-3.5f):0;
                     a.idleFrames=0;a.cooldown=12;if(kick){score+=400;ShowScore("400",a.x+a.w/2,a.Top);}
                     if(stomp)BounceFromStomp(a,input.jump);
-                    Sound("Kick");
+                    Sound(kick?"Kick":"Stomp");
                 }
                 else if(TouchesDamage(a))Hurt();return;
             }
@@ -277,7 +277,8 @@ namespace Mario
                 BounceFromStomp(a,input.jump);a.cooldown=12;
                 if(t=="Koopa"&&(a.data.jumping||a.data.floating||a.data.action=="horizontal-flight")){score+=100;ShowScore("100",a.x+a.w/2,a.Top);a.data.jumping=a.data.floating=false;a.data.action=null;a.vx=-.5f;}
                 else if(t=="Koopa"||t=="Beetle"){score+=100;ShowScore("100",a.x+a.w/2,a.Top);a.data.type=t=="Koopa"?"Shell":"BeetleShell";a.h=16;a.vx=0;a.age=0;a.idleFrames=0;}
-                else Kill(a);Sound("Kick");
+                else Kill(a);
+                Sound("Stomp");
             }
             else if(TouchesDamage(a))Hurt();
         }

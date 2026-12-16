@@ -298,7 +298,7 @@ namespace Mario
             if(responsiveControls||springRider!=null)input.jumpPressed=false;
             player.Step(input);
             if(PlayerInWind&&(frame&((frame&128)!=0?1:3))==0)player.X+=1;
-            if(!responsiveControls&&wasGrounded&&!player.grounded)Sound(area.underwater?"Kick":power>1?"Jump Super":"Jump Small");
+            if(!responsiveControls&&wasGrounded&&!player.grounded)Sound(area.underwater?"Stomp":power>1?"Jump Super":"Jump Small");
             MovePlayer(oldX,oldY,input);
             if(springRider!=null&&standing!=springRider)springRider=null;
             // Resolve landing posture before a buffered jump takes off again.
@@ -476,11 +476,12 @@ namespace Mario
             bool falling=flip||a.data.type!="Goomba";
             a.state=falling?1000:900;a.age=0;a.vy=flip?3:0;a.vx=flip?1:0;a.active=true;
             if(!flip&&a.data.type=="Goomba"){a.data.type="DeadGoomba";a.data.group="Solid";a.h=8;}
-            Sound(flip?"Kick":"Kick");
+            // Stomp callers own their single sound, including enemies that transform.
+            if(flip)Sound("Kick");
         }
         void PlayMusic()
         {if(music==null||!AudioPlaybackEnabled)return;string name=star>0?"Star":area.underwater?"Underwater":area.setting.Contains("Castle")?"Castle":area.setting.Contains("Underworld")?"Underworld":area.setting.Contains("Sky")?"Sky":"Overworld";music.clip=Resources.Load<AudioClip>("Audio/"+name);music.pitch=timeLeft<=100?1.15f:1;music.Play();}
-        void Sound(string name){if(AudioPlaybackEnabled&&sounds!=null){var clip=Resources.Load<AudioClip>("Audio/"+name);if(clip!=null)sounds.PlayOneShot(clip);}}
+        void Sound(string name){trace?.Invoke("Sound "+name);if(AudioPlaybackEnabled&&sounds!=null){var clip=Resources.Load<AudioClip>("Audio/"+name);if(clip!=null)sounds.PlayOneShot(clip);}}
         void UpdateCamera(){if(gameCamera!=null)gameCamera.transform.position=new Vector3(Mathf.Floor(cameraX)+128,88,-10);}
         public void RefreshVisuals()
         {

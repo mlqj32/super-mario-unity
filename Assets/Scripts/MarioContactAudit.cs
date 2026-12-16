@@ -97,6 +97,7 @@ namespace Mario
             Check("coin pickup retains wider reach",coins==1&&!coin.alive);
             RunFlyingFishStompAudit(record);
             RunStompBounceAudit(record);
+            RunContactSoundAudit(record);
             NewGame("1-1");
         }
         void RunFlyingFishStompAudit(Action<string,bool,string> record)
@@ -144,6 +145,8 @@ namespace Mario
         void RunStompBounceAudit(Action<string,bool,string> record)
         {
             bool original=responsiveControls;
+            var originalTrace=trace;var contactSounds=new List<string>();
+            trace=message=>{if(message.StartsWith("Sound "))contactSounds.Add(message.Substring(6));originalTrace?.Invoke(message);};
             string[] targets={"Goomba","Koopa","Beetle","Shell","BeetleShell","BulletBill","HammerBro",
                 "Blooper","CheepCheep","Lakitu","jumping Koopa","floating Koopa","horizontal Koopa","moving Shell","moving BeetleShell"};
             try
@@ -164,8 +167,11 @@ namespace Mario
                     // Both old origins and sprint/spring gravity must be irrelevant to the new bounce.
                     player.jumpCut=true;player.jumpOrigin=player.y256+(size==2?100:-100)*256;
                     player.jumpGravity=responsive?40:112;player.fallGravity=responsive?144:112;
-                    Step(new Controls{jump=holdTicks>0});
+                    contactSounds.Clear();Step(new Controls{jump=holdTicks>0});
                     string label=$"Stomp: {target} size={size} responsive={responsive} hold={holdTicks}";
+                    string expectedSound=target=="Shell"||target=="BeetleShell"?"Kick":"Stomp";
+                    record(label+" exactly one contact sound",contactSounds.Count==1&&contactSounds[0]==expectedSound,
+                        "expected="+expectedSound+" actual="+string.Join(",",contactSounds));
                     bool winged=target.EndsWith(" Koopa");
                     bool transformed=winged?enemy.data.type=="Koopa"&&!enemy.data.jumping&&!enemy.data.floating&&enemy.data.action==null:
                         type=="Koopa"?enemy.data.type=="Shell":type=="Beetle"?enemy.data.type=="BeetleShell":
@@ -207,7 +213,46 @@ namespace Mario
                         "hits="+hits+" score="+score+" highArcs="+highArcs);
                 }
             }
-            finally{responsiveControls=original;NewGame("1-1");}
+            finally{trace=originalTrace;responsiveControls=original;NewGame("1-1");}
+        }
+        void RunContactSoundAudit(Action<string,bool,string> record)
+        {
+            var originalTrace=trace;bool original=responsiveControls;var emitted=new List<string>();
+            trace=message=>{if(message.StartsWith("Sound "))emitted.Add(message.Substring(6));originalTrace?.Invoke(message);};
+            void Check(string label,string expected)=>record("Contact audio: "+label,
+                emitted.Count==1&&emitted[0]==expected,"expected="+expected+" actual="+string.Join(",",emitted));
+            try
+            {
+                var stomp=Resources.Load<AudioClip>("Audio/Stomp");var kick=Resources.Load<AudioClip>("Audio/Kick");
+                record("Contact audio: distinct playable assets",stomp!=null&&kick!=null&&stomp!=kick&&
+                    stomp.length>.23f&&stomp.length<.26f&&kick.length>0,"");
+                if(stomp!=null)
+                {
+                    var pcm=new float[stomp.samples*stomp.channels];bool loaded=stomp.GetData(pcm,0);float peak=0;
+                    foreach(float sample in pcm)peak=Mathf.Max(peak,Mathf.Abs(sample));
+                    record("Contact audio: audible bounded PCM",loaded&&peak>.25f&&peak<.35f,"peak="+peak);
+                }
+                foreach(string type in new[]{"Shell","BeetleShell"})
+                foreach(int side in new[]{-1,1})
+                {
+                    EffectsArena();var shell=AuditActor(type,160,64);shell.vx=shell.vy=0;
+                    player.X=side<0?150:170;player.Y=64;player.vy256=0;
+                    emitted.Clear();TickActor(shell,default,64);Check(type+" side kick "+side,"Kick");
+                }
+                EffectsArena();var enemy=AuditActor("Goomba",160,64);enemy.vx=enemy.vy=0;
+                player.X=162;player.Y=64;star=300;
+                emitted.Clear();TickActor(enemy,default,64);Check("star defeat","Kick");
+                emitted.Clear();Kill(enemy,true);
+                record("Contact audio: dead enemy cannot repeat sound",emitted.Count==0,"");
+                foreach(bool responsive in new[]{false,true})
+                {
+                    EffectsArena();responsiveControls=responsive;area.underwater=true;player.swimming=true;
+                    player.X=160;player.Y=32;player.grounded=true;player.vy256=0;
+                    emitted.Clear();Step(new Controls{jump=true,jumpPressed=true});
+                    Check("swim shares original stomp sound responsive="+responsive,"Stomp");
+                }
+            }
+            finally{trace=originalTrace;responsiveControls=original;NewGame("1-1");}
         }
         IEnumerator ContactSmoke(string output)
         {
