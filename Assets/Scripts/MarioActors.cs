@@ -22,6 +22,7 @@ namespace Mario
         }
         void TickActor(Actor a,Controls input,float oldPlayerY)
         {
+            float oldActorTop=a.Top;
             string t=a.data.type;a.age++;if(a.cooldown>0)a.cooldown--;if(a.coinTimer>0)a.coinTimer--;
             if(t=="Firework"){if(a.age>=21)a.alive=false;return;}
             if(t=="Bubble"){a.y+=.5f;if(a.y>=176||a.age>=420)a.alive=false;return;}
@@ -249,7 +250,16 @@ namespace Mario
             }
             if(item||a.cooldown>0||!a.alive||!PlayerBounds.Overlaps(a.Bounds))return;
             if(star>0&&t!="Podoboo"&&t!="CastleFireball"&&t!="BowserFire"&&t!="Hammer"){Kill(a,true);return;}
-            bool stomp=!area.underwater&&player.vy256<=0&&oldPlayerY>=a.Top-6&&t!="Piranha"&&t!="Spiny"&&t!="SpinyEgg"&&t!="Podoboo"&&t!="Bowser"&&t!="BowserFire"&&t!="Hammer";
+            bool landing=player.vy256<=0&&oldPlayerY>=a.Top-6;
+            if(t=="CheepCheep"&&a.data.jumping)
+            {
+                // A rising fish can reach Mario's feet while Mario is still
+                // rising. Compare both actors' movement from the same tick;
+                // a fish falling away must not turn a side graze into a stomp.
+                float relativeFall=(player.Y-oldPlayerY)-(a.Top-oldActorTop);
+                landing=relativeFall<=0&&oldPlayerY>=oldActorTop-(player.vy256<=0?6:0);
+            }
+            bool stomp=!area.underwater&&landing&&t!="Piranha"&&t!="Spiny"&&t!="SpinyEgg"&&t!="Podoboo"&&t!="Bowser"&&t!="BowserFire"&&t!="Hammer";
             if(t=="Shell"||t=="BeetleShell")
             {
                 if(stomp||Mathf.Abs(a.vx)<1)

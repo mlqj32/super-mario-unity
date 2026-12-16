@@ -95,8 +95,51 @@ namespace Mario
             }
             ContactFixture();var coin=AuditActor("Coin",160,64);player.X=149;TickActor(coin,default,62);
             Check("coin pickup retains wider reach",coins==1&&!coin.alive);
+            RunFlyingFishStompAudit(record);
             RunStompBounceAudit(record);
             NewGame("1-1");
+        }
+        void RunFlyingFishStompAudit(Action<string,bool,string> record)
+        {
+            bool original=responsiveControls;
+            try
+            {
+                foreach(int size in new[]{1,2,3})
+                foreach(bool responsive in new[]{false,true})
+                foreach(bool held in new[]{false,true})
+                foreach(int direction in new[]{-1,1})
+                foreach(int motion in new[]{0,1,2,3,4})
+                {
+                    EffectsArena();power=size;responsiveControls=responsive;
+                    var fish=AuditActor("CheepCheep",160,64);fish.data.jumping=true;
+                    fish.vx=direction*1.5f;fish.vy=motion<3?5.5f:motion==3?0:-1;
+                    player.X=162;player.Y=fish.Top+.25f;player.vx4096=0;
+                    player.vy256=motion==0?128:motion==1?0:-512;player.grounded=false;
+                    player.jumpOrigin=player.y256;player.jumpCut=false;
+                    Step(new Controls{jump=held});
+                    string label=$"Flying fish: size={size} responsive={responsive} held={held} direction={direction} motion={motion}";
+                    record(label+" feet contact",ContactUnhurt(size)&&fish.state==1000&&score==100&&player.vy256==(held?1024:768),
+                        "phase="+phase+" fish="+fish.state+" vy="+player.vy256);
+                    float start=player.Y;
+                    for(int i=0;i<4;i++)Step(new Controls{jump=held});
+                    record(label+" rebound continues",ContactUnhurt(size)&&player.Y>start+6&&score==100,"");
+                }
+                foreach(int size in new[]{1,2,3})
+                foreach(string contact in new[]{"side","head","water","separating"})
+                {
+                    EffectsArena();power=size;
+                    var fish=AuditActor("CheepCheep",160,64);fish.data.jumping=true;fish.vx=0;
+                    fish.vy=contact=="separating"?-5:contact=="head"?0:5.5f;
+                    player.X=162;player.Y=contact=="head"?fish.y-PlayerHeight+5:fish.Top+(contact=="side"?-10:contact=="separating"?-5:.25f);
+                    player.vx4096=0;player.vy256=contact=="separating"?-128:128;player.grounded=false;
+                    player.jumpOrigin=player.y256;player.jumpCut=false;
+                    if(contact=="water")area.underwater=true;
+                    Step(new Controls{jump=true});
+                    record("Flying fish: "+contact+" size="+size,fish.state<900&&score==0&&
+                        (contact=="separating"?ContactUnhurt(size):!ContactUnhurt(size)),"phase="+phase+" fish="+fish.state);
+                }
+            }
+            finally{responsiveControls=original;NewGame("1-1");}
         }
         void RunStompBounceAudit(Action<string,bool,string> record)
         {
