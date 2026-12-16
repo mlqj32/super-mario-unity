@@ -282,8 +282,13 @@ public static class MarioValidation
         var climbPixels=new HashSet<string>();for(int f=0;f<16;f++){g.frame=f;g.RefreshVisuals();climbPixels.Add(RenderedPixels(g,r));}
         Check("Rendered: climbing alternates two poses",climbPixels.Count==2,"pixelFrames="+climbPixels.Count);
         g.NewGame("2-2");g.LoadLocation(1);g.player.X=100;g.player.Y=80;g.cameraX=0;
-        var swimPixels=new HashSet<string>();for(int f=0;f<32;f++){g.frame=f;g.RefreshVisuals();swimPixels.Add(RenderedPixels(g,r));}
-        Check("Rendered: swimming includes all four stroke poses",swimPixels.Count>=4,"pixelFrames="+swimPixels.Count);
+        var swimPixels=new HashSet<string>();var swimCells=new HashSet<string>();
+        for(int f=0;f<32;f++){g.frame=f;g.RefreshVisuals();swimCells.Add(g.PlayerVisualSignature);swimPixels.Add(RenderedPixels(g,r));}
+        // Small Mario's first and fourth source cells have identical pixels.
+        // Verify all four selected cells and their rendered fidelity, without
+        // requiring a fourth unique image that is absent from the source art.
+        Check("Rendered: swimming includes all four stroke cells",swimCells.Count==4&&swimPixels.Count>=3,
+            "cells="+swimCells.Count+" pixelFrames="+swimPixels.Count);
         g.NewGame("1-4");g.player.X=562;g.player.Y=64;g.cameraX=450;g.invulnerable=1000;g.frame=0;
         Actor flame=null;var flamePixels=new HashSet<string>();var positions=new HashSet<Vector2>();var flameDetails=new List<string>();
         for(int f=0;f<24;f++)

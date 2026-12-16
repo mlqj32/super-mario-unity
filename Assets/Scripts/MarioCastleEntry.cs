@@ -12,8 +12,30 @@ namespace Mario
         void ResetCastleEntry()
         {finishOutside=finishEntered=finishDoorKnown=false;flagBaseY=16;finishWalkTarget=finishDoorY=0;}
 
+        bool ReachedFlagGoal(Actor pole)
+        {
+            if(player.X+12<pole.x)return false;
+            if(player.X<pole.x+12&&player.Y<pole.Top)return true;
+            // A terminal flag is also a finish plane: enhanced jumps/stomps can
+            // clear its tip, after which the one-way camera prevents returning.
+            // Lost Levels has intentional routes behind some flags; preserve them.
+            if(player.Y<pole.y&&!player.grounded)return false;
+            return !actors.Any(a=>a.alive&&a.x>pole.x&&
+                (a.data.type=="PipeEntry"||a.data.type=="PipeSideEntry"||a.data.type=="Vine")&&
+                (a.data.targetLocation>=0||!string.IsNullOrEmpty(a.data.targetMap)));
+        }
+
         void PrepareFlagEntry(Actor pole)
         {
+            if(player.Y>=pole.Top||player.X>=pole.x+12)
+            {
+                // Attach to the actual pole, including recovery from an already
+                // stranded position. Do not slide down an invisible extension.
+                player.Y=Mathf.Clamp(player.Y,pole.y,pole.Top-PlayerHeight);
+                player.X=pole.x-10;
+                cameraX=Mathf.Min(cameraX,Mathf.Max(0,pole.x-112));
+                player.grounded=false;
+            }
             finishOutside=true;finishEntered=false;flagBaseY=pole.y;
             // Large castles also have upper windows/doors. Only consider an
             // entrance at the foot of the flag. Japanese maps retain original

@@ -316,7 +316,9 @@ namespace Mario
                 var a=actors[i];if(!a.alive||a.data.type=="Platform")continue;
                 a.previousX=a.x;a.previousY=a.y;
                 if(a.x<cameraX+272&&a.x+a.w>cameraX-48)a.active=true;
-                if(!a.active)continue;
+                // Goal recovery must still run if a missed pole is behind the
+                // camera (including a restored or repositioned player).
+                if(!a.active&&a.data.type!="FlagPole")continue;
                 TickActor(a,input,oldY);
                 if(phase!=GamePhase.Playing||inTransport)break;
             }

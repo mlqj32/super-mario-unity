@@ -99,8 +99,13 @@ namespace Mario
             if(t=="BulletBillsStart"&&player.X>=a.x)bills=true;
             if(t=="BulletBillsStop"&&player.X>=a.x)bills=false;
             if(t=="LakituStop"&&player.X>=a.x)StopLakituEncounter();
-            if(t=="FlagPole"&&player.X+12>=a.x&&player.X<a.x+12&&player.Y<a.Top)
-            {flagX=a.x;PrepareFlagEntry(a);phase=GamePhase.Flag;phaseFrames=0;int points=player.Y>=144?5000:player.Y>=104?2000:player.Y>=64?800:player.Y>=24?400:100;score+=points;ShowScore(points.ToString(),a.x,player.Y+16);BeginFinishEffects();music.Stop();Sound("Flagpole");return;}
+            if(t=="FlagPole"&&ReachedFlagGoal(a))
+            {
+                int points=player.Y>=144?5000:player.Y>=104?2000:player.Y>=64?800:player.Y>=24?400:100;
+                flagX=a.x;PrepareFlagEntry(a);phase=GamePhase.Flag;phaseFrames=0;
+                score+=points;ShowScore(points.ToString(),a.x,player.Y+16);
+                BeginFinishEffects();music.Stop();Sound("Flagpole");return;
+            }
             if(t=="CastleAxe"&&PlayerBounds.Overlaps(a.Bounds))
             {a.alive=false;phase=GamePhase.Castle;phaseFrames=0;music.Stop();Sound("Bowser Falls");return;}
             if(t=="Coin"&&PlayerBounds.Overlaps(a.Bounds)){a.alive=false;Coin();return;}
