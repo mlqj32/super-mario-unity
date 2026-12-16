@@ -6298,7 +6298,7 @@ MonoBehaviour:
       pass: 0
       fail: 0
       entrance: -1
-      targetLocation: -1
+      targetLocation: 2
       movement: 
       action: 
       link: 

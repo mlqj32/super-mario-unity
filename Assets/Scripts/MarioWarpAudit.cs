@@ -14,10 +14,12 @@ namespace Mario
             {
                 var water=course.areas[ai];if(!water.underwater)continue;
                 int entry=Array.FindIndex(course.locations,l=>l.area==ai);
-                foreach(var pipe in water.nodes.Where(n=>(n.type=="PipeHorizontal"||n.type=="PipeSideEntry")&&
-                    (n.targetLocation>=0||!string.IsNullOrEmpty(n.targetMap))))
+                foreach(var pipe in water.nodes.Where(n=>n.type=="PipeHorizontal"||n.type=="PipeSideEntry"))
                 {
                     entrances++;
+                    bool valid=pipe.targetLocation>=0||!string.IsNullOrEmpty(pipe.targetMap);
+                    check("Water pipes: "+course.id+" area="+ai+" x="+pipe.x+" has destination",valid,"");
+                    if(!valid)continue;
                     foreach(int form in new[]{1,2,3})foreach(int approach in new[]{0,1,2})
                     {
                         cases++;power=form;LoadLevel(course.id,entry);invulnerable=10000;
@@ -38,7 +40,7 @@ namespace Mario
                     }
                 }
             }
-            check("Water pipes: complete underwater exit catalog",entrances==10&&cases==90,"entrances="+entrances+" cases="+cases);
+            check("Water pipes: complete underwater exit catalog",entrances==11&&cases==99,"entrances="+entrances+" cases="+cases);
             NewGame("1-1");
         }
         public void RunPassageAudit(Action<string,bool,string> check)
@@ -50,7 +52,7 @@ namespace Mario
                 var sourceArea=course.areas[ai];
                 int entry=Array.FindIndex(course.locations,l=>l.area==ai);
                 if(entry<0){Debug.Log("PASSAGE_UNUSED_AREA "+course.id+"/"+ai+" exit="+sourceArea.exit);continue;}
-                foreach(var source in sourceArea.nodes.Where(n=>n.contents=="Vine"||
+                foreach(var source in sourceArea.nodes.Where(n=>n.contents=="Vine"||n.type=="PipeHorizontal"||n.type=="PipeSideEntry"||
                     (n.type.StartsWith("Pipe")&&(n.targetLocation>=0||!string.IsNullOrEmpty(n.targetMap)))))
                 foreach(int size in new[]{1,2,3})
                 {
@@ -116,6 +118,51 @@ namespace Mario
                 }
             }
             Debug.Log("MARIO_PASSAGE_COVERAGE entrances="+passages+" skyExits="+exits);
+        }
+        public void RunPipeReturnAudit(Action<string,bool,string> check)
+        {
+            foreach(string id in new[]{"3-1","7-1","7-2"})
+            foreach(int size in new[]{1,2,3})
+            {
+                int inside=id=="3-1"?3:id=="7-1"?2:1,back=id=="7-2"?2:1;
+                NewGame(id);power=size;invulnerable=10000;
+                var entryPipe=actors.Single(a=>a.data.type.StartsWith("Pipe")&&a.data.targetLocation==inside);
+                bool side=entryPipe.data.type=="PipeHorizontal";
+                player.X=side?entryPipe.x-36:entryPipe.x+entryPipe.w/2-6;
+                player.Y=side?entryPipe.y:entryPipe.Top;player.grounded=true;
+                player.vx4096=player.vy256=0;cameraX=Mathf.Max(0,player.X-96);ClearJumpAssist();
+                for(int f=0;f<140&&location!=inside&&phase==GamePhase.Playing;f++)
+                    Step(new Controls{horizontal=side?1:0,down=!side});
+                string label="Pipe return: "+id+" size="+size;
+                check(label+" enter room with input",location==inside&&power==size,"location="+location);
+                if(location!=inside)continue;
+                var exitPipe=actors.Single(a=>a.data.type=="PipeHorizontal");
+                check(label+" room exit has return target",exitPipe.data.targetLocation==back&&exitPipe.data.entrance<0,"target="+exitPipe.data.targetLocation);
+                // Dry rooms enter from above. Drop through the left opening
+                // before walking under the coin-room arch; walking right at
+                // spawn lands on top of 3-1's high brick enclosure instead.
+                // Water traversal is covered separately from its exit approach.
+                if(area.underwater){player.X=exitPipe.x-48;player.Y=exitPipe.y+24;cameraX=player.X-96;}
+                else if(id=="3-1")
+                {
+                    for(int f=0;f<180&&player.Y>.01f&&phase==GamePhase.Playing;f++)
+                        Step(new Controls{horizontal=player.X>28?-1:0});
+                    check(label+" drop through room entrance",player.Y==0&&phase==GamePhase.Playing,"x="+player.X+" y="+player.Y);
+                }
+                player.vx4096=player.vy256=0;standing=null;ClearJumpAssist();
+                for(int f=0;f<500&&location==inside&&phase==GamePhase.Playing;f++)Step(new Controls{horizontal=1});
+                check(label+" exit returns to main route",location==back&&phase==GamePhase.Playing&&power==size,
+                    "location="+location+" x="+player.X+" y="+player.Y);
+                if(location==back)
+                {
+                    var outlet=actors.Single(a=>a.data.entrance==back);
+                    check(label+" emerge at correct pipe",Mathf.Abs(player.X-outlet.x-10)<.1f&&Mathf.Abs(player.Y-outlet.Top)<.1f&&!SolidOverlaps(PlayerBounds),"");
+                    float x=player.X;
+                    for(int f=0;f<20&&phase==GamePhase.Playing;f++)Step(new Controls{horizontal=1});
+                    check(label+" continue after return",phase==GamePhase.Playing&&player.X>x+12&&!inTransport,"");
+                }
+            }
+            NewGame("1-1");
         }
         public void RunWarpAudit(Action<string,bool,string> check)
         {

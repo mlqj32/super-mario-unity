@@ -45,6 +45,15 @@ for(let w=1;w<=8;w++)for(let l=1;l<=4;l++){
  // these stones by 16px, closing the swimming approach for a tall player.
  if(id==='5-2'&&a===m.areas[1])for(const n of nodes)
   if(n.type==='Stone'&&n.x===976&&(n.y===64||n.y===176)&&n.height===80)n.height=64;
+ // Browser maps omit the horizontal return transport in 7-1/7-2 and
+ // mislabel 3-1's return as an arrival marker. Keep the main-route outlet
+ // markers intact; these room exits must link to those locations.
+ const pipeReturn={'3-1':[208,1],'7-1':[208,1],'7-2':[3040,2]}[id];
+ if(pipeReturn&&a===m.areas[1]){
+  const exits=nodes.filter(n=>n.type==='PipeHorizontal'&&n.x===pipeReturn[0]);
+  if(exits.length!==1)throw Error('Missing reference return pipe '+id);
+  exits[0].targetLocation=pipeReturn[1];exits[0].entrance=-1;
+ }
  const sections=(a.sections||[]).map(s=>({parts:['before','stretch','after'].map(k=>({kind:k,width:(s[k]?.width||0)*2,nodes:expand(s[k]?.creation||[],a,m).map(node)}))}));
  // The browser reference checks 4-4 beyond an 80px gap under a low ceiling.
  // Its jump/collision model differs from our native motor. Sample the chosen

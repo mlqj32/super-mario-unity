@@ -12801,8 +12801,8 @@ MonoBehaviour:
       section: 0
       pass: 0
       fail: 0
-      entrance: 1
-      targetLocation: -1
+      entrance: -1
+      targetLocation: 1
       movement: 
       action: 
       link: 

@@ -13478,9 +13478,9 @@
           "section": 0,
           "pass": 0,
           "fail": 0,
-          "entrance": 1,
+          "entrance": -1,
           "contents": "",
-          "targetLocation": -1,
+          "targetLocation": 1,
           "targetMap": "",
           "text": ""
         },
