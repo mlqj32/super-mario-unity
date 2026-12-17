@@ -290,8 +290,12 @@ namespace Mario
             if(input.firePressed&&power==3&&actors.Count(a=>a.alive&&a.data.type=="Fireball")<2)
             {var f=Spawn(new NodeData{type="Fireball",group="Character",x=player.X+8,y=player.Y+PlayerHeight-6,width=8,height=8});f.vx=player.facing*4;f.vy=-2;f.active=true;playerFirePose=8;Sound("Fireball");}
             bool wasGrounded=player.grounded;
+            // Horizontal collision must include the support's carry motion.
+            // Recording oldX after carrying lets a platform place the rider
+            // inside a wall before collision even measures the displacement.
+            float oldX=player.X;
             if(standing!=null&&standing.alive){player.X+=standing.x-standing.previousX;player.Y+=standing.y-standing.previousY;}
-            float oldX=player.X;oldY=player.Y;
+            oldY=player.Y;
             UpdatePlayerCrouch(input);
             player.responsive=responsiveControls;
             bool assistedJump=responsiveControls&&TryAssistedJump();

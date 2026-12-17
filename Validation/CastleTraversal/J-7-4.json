@@ -1,14 +1,13 @@
 {
     "level": "J-7-4",
-    "phase": "Playing",
-    "reason": "fresh input-only replay and castle exit passed",
+    "phase": "Castle",
+    "reason": "input-only replay and castle exit passed",
     "pass": true,
-    "frames": 2416,
+    "frames": 3452,
     "location": 0,
-    "x": 3793.8125,
-    "y": 76.875,
+    "x": 3805.625,
+    "y": 78.890625,
     "events": [
-        "2416: Location J-8-1/0",
         "Exit: J-8-1 Playing"
     ]
 }

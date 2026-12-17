@@ -40506,6 +40506,156 @@
             "detail": "expected=Stomp actual=Stomp"
         },
         {
+            "name": "Platform wall: J-7-4 form=1 responsive=False input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=610.8125 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=1 responsive=False input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=1 responsive=False input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=False input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=610.8125 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=False input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=False input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=False input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=610.8125 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=False input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=False input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=611.75 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=1 responsive=True input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=1 responsive=True input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=1 responsive=True input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=True input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=True input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=2 responsive=True input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=True input=-1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=True input=0",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: J-7-4 form=3 responsive=True input=1",
+            "pass": true,
+            "detail": "clear=True minimumX=464 exitX=637.25 phase=Playing"
+        },
+        {
+            "name": "Platform wall: opposite faces form=1 responsive=False direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=2 responsive=False direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=3 responsive=False direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=1 responsive=False direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
+            "name": "Platform wall: opposite faces form=2 responsive=False direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
+            "name": "Platform wall: opposite faces form=3 responsive=False direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
+            "name": "Platform wall: opposite faces form=1 responsive=True direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=2 responsive=True direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=3 responsive=True direction=-1",
+            "pass": true,
+            "detail": "clear=True x=201.25 y=32"
+        },
+        {
+            "name": "Platform wall: opposite faces form=1 responsive=True direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
+            "name": "Platform wall: opposite faces form=2 responsive=True direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
+            "name": "Platform wall: opposite faces form=3 responsive=True direction=1",
+            "pass": true,
+            "detail": "clear=True x=160 y=0"
+        },
+        {
             "name": "Boundary: Playing pause input suspends simulation",
             "pass": true,
             "detail": ""

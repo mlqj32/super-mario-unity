@@ -15,6 +15,7 @@ namespace Mario
             bool oldAudio=auditAudioPlayback,oldValidation=validationMode;
             try
             {
+                RunPlatformWallAudit(record);
                 foreach(var state in new[]{GamePhase.Playing,GamePhase.Flag,GamePhase.Castle,GamePhase.Clear})
                 {
                     EffectsArena();phase=state;phaseFrames=20;
@@ -90,6 +91,48 @@ namespace Mario
                 auditAudioPlayback=oldAudio;validationMode=oldValidation;usingGamepad=padWasConnected=false;
                 menuNeutralRequired=false;heldMenuDirection=0;NewGame("1-1");
             }
+        }
+        void RunPlatformWallAudit(Action<string,bool,string> record)
+        {
+            bool oldResponsive=responsiveControls;
+            try
+            {
+                foreach(bool responsive in new[]{false,true})
+                foreach(int form in new[]{1,2,3})
+                foreach(int direction in new[]{-1,0,1})
+                {
+                    NewGame("J-7-4");responsiveControls=responsive;power=form;invulnerable=100000;
+                    var platform=actors.First(a=>a.data.type=="Platform"&&a.data.sliding);
+                    platform.x=464;platform.vx=-.75f;player.X=464;player.Y=platform.Top;
+                    player.grounded=true;cameraX=355;bool clear=true;float minimumX=player.X;
+                    // Start at the genuine shaft/platform contact, then let the
+                    // platform carry left before applying input inside the wall.
+                    for(int f=0;f<120;f++)
+                    {
+                        // Brief directional correction, then ride until the
+                        // platform is close enough to the far bank to walk off.
+                        Step(new Controls{horizontal=f==0?0:f<5?direction:f<60?0:1,run=true});
+                        clear&=!SolidOverlaps(PlayerBounds);minimumX=Mathf.Min(minimumX,player.X);
+                    }
+                    record($"Platform wall: J-7-4 form={form} responsive={responsive} input={direction}",
+                        clear&&minimumX>=464&&player.X>480&&phase==GamePhase.Playing,
+                        $"clear={clear} minimumX={minimumX} exitX={player.X} phase={phase}");
+                }
+                foreach(bool responsive in new[]{false,true})
+                foreach(int direction in new[]{-1,1})
+                foreach(int form in new[]{1,2,3})
+                {
+                    EffectsArena();responsiveControls=responsive;power=form;
+                    Spawn(new NodeData{type="Stone",group="Solid",x=direction<0?128:172,y=96,width=32,height=96});
+                    var platform=Spawn(new NodeData{type="Platform",group="Solid",x=160,y=32,width=48,height=8,sliding=true,begin=112,end=240,speed=.75f});
+                    platform.vx=direction*.75f;player.X=160;player.Y=32;player.grounded=true;
+                    bool clear=true;
+                    for(int f=0;f<120;f++){Step(default);clear&=!SolidOverlaps(PlayerBounds);}
+                    record($"Platform wall: opposite faces form={form} responsive={responsive} direction={direction}",
+                        clear&&phase==GamePhase.Playing,$"clear={clear} x={player.X} y={player.Y}");
+                }
+            }
+            finally{responsiveControls=oldResponsive;NewGame("1-1");}
         }
         // Longer repeatable input sequences exercise state and numeric stability,
         // not an automatic proof that every course can be completed.
